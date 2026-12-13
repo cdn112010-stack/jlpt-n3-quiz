@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>JLPT N3 問題5</title>
+<style>
+  * { box-sizing: border-box; }
+  body {
+    font-family: "Microsoft JhengHei", "PingFang TC", "Noto Sans TC", sans-serif;
+    background: #f7f8fa;
+    color: #222;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+  }
+  .container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 20px;
+  }
+  header {
+    background: #1a5276;
+    color: #fff;
+    padding: 20px;
+    border-radius: 8px 8px 0 0;
+    text-align: center;
+  }
+  header h1 { margin: 0; font-size: 1.5rem; }
+  header p { margin: 5px 0 0; opacity: 0.9; font-size: 0.95rem; }
+
+  /* 狀態列 */
+  .status {
+    background: #fff;
+    border: 1px solid #dfe6e9;
+    padding: 12px 16px;
+    margin: 16px 0;
+    border-radius: 6px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 0.95rem;
+  }
+  .badge {
+    display: inline-block;
+    padding: 2px 8px;
+    border-radius: 10px;
+    font-size: 0.85rem;
+    font-weight: bold;
+  }
+  .badge-wait { background: #fcf3cf; color: #b9770e; }
+
+  /* 題目卡片 */
+  .quiz-card {
+    background: #fff;
+    border: 1px solid #dfe6e9;
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 20px;
+  }
+  .quiz-card h3 {
+    margin-top: 0;
+    color: #1a5276;
+    font-size: 1.1rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+  }
+  .target-word {
+    font-size: 1.35rem;
+    font-weight: bold;
+    color: #c0392b;
+  }
+  .reading {
+    font-size: 1rem;
+    color: #7f8c8d;
+    margin-left: 6px;
+  }
+  .pos {
+    font-size: 0.85rem;
+    background: #ebf5fb;
+    color: #1a5276;
+    padding: 2px 8px;
+    border-radius: 4px;
+    margin-left: 8px;
+  }
+  .options label {
+    display: block;
+    padding: 10px 12px;
+    margin: 6px 0;
+    border: 1px solid #dfe6e9;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background 0.2s;
+  }
+  .options label:hover { background: #f1f8ff; }
+  .options input[type="radio"] { margin-right: 10px; }
+
+  /* 按鈕 */
+  .btn-row { margin: 16px 0; display: flex; gap: 10px; flex-wrap: wrap; }
+  button {
+    padding: 10px 18px;
+    font-size: 1rem;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-family: inherit;
+  }
+  .btn-submit { background: #1a5276; color: #fff; }
+  .btn-submit:disabled { opacity: 0.6; cursor: not-allowed; }
+  .btn-next { background: #1e8449; color: #fff; }
+  .btn-restart { background: #7f8c8d; color: #fff; }
+  button:hover { opacity: 0.9; }
+
+  /* 結果區 */
+  .result-section { display: none; margin-top: 20px; }
+  .score-banner {
+    font-size: 1.25rem;
+    font-weight: bold;
+    padding: 14px 18px;
+    border-radius: 8px;
+    margin-bottom: 18px;
+    text-align: center;
+  }
+  .score-good { background: #d5f5e3; color: #1e8449; border: 1px solid #a9dfbf; }
+  .score-bad { background: #fadbd8; color: #c0392b; border: 1px solid #e59888; }
+
+  .analysis-card {
+    background: #fff;
+    border: 1px solid #dfe6e9;
+    border-radius: 8px;
+    padding: 18px;
+    margin-bottom: 16px;
+  }
+  .analysis-card h4 {
+    margin-top: 0;
+    font-size: 1.05rem;
+    color: #1a5276;
+    border-bottom: 2px solid #ebf5fb;
+    padding-bottom: 6px;
+  }
+  .core { margin: 10px 0; padding: 10px 14px; background: #f4f6f7; border-left: 4px solid #1a5276; border-radius: 0 6px 6px 0; font-size: 0.95rem; }
+  .options-detail { margin-top: 12px; }
+  .opt-item {
+    border: 1px solid #e3e7eb;
+    border-radius: 6px;
+    padding: 12px;
+    margin-bottom: 8px;
+    background: #fff;
+  }
+  .opt-item .opt-head { font-weight: bold; display: flex; justify-content: space-between; align-items: center; margin-bottom: 6px; }
+  .opt-judge-ok { color: #1e8449; font-weight: bold; }
+  .opt-judge-ng { color: #c0392b; font-weight: bold; }
+  .opt-reading { font-size: 0.85rem; color: #7f8c8d; margin: 4px 0; }
+  .opt-trans { font-size: 0.9rem; color: #34495e; margin: 4px 0; }
+  .opt-reason { margin-top: 6px; font-size: 0.9rem; }
+  .opt-correct-hint { font-size: 0.85rem; color: #7f8c8d; margin-top: 4px; }
+
+  .hint { font-size: 0.85rem; color: #7f8c8d; margin-top: 8px; text-align: center; }
+  .hidden { display: none !important; }
+
+  @media (max-width: 600px) {
+    .container { padding: 12px; }
+    .quiz-card { padding: 14px; }
+    .analysis-card { padding: 14px; }
+  }
+</style>
+</head>
+<body>
+
+<div class="container">
+  <header>
+    <h1>JLPT N3 問題5</h1>
+    <p>每次抽取 5 題，作答後即可查看完整教學解析。重新開始時會抽取尚未出現過的新題目。</p>
+  </header>
+
+  <div class="status">
+    <span id="status-text">載入題庫中…</span>
+    <span id="badge" class="badge badge-wait">第 1 輪</span>
+  </div>
+
+  <!-- 作答區 -->
+  <div id="quiz-area">
+    <div id="quiz-list"></div>
+    <div class="btn-row">
+      <button class="btn-submit" id="btn-submit" disabled>提交作答</button>
+    </div>
+  </div>
+
+  <!-- 結果區 -->
+  <div id="result-area" class="result-section">
+    <div id="score-banner" class="score-banner"></div>
+    <div id="analysis-list"></div>
+    <div class="btn-row">
+      <button class="btn-next" id="btn-next">下一輪（新題目）</button>
+      <button class="btn-restart" id="btn-restart">重新開始題庫</button>
+    </div>
+    <p class="hint">答對、答錯皆會顯示每題的全部選項解析。</p>
+  </div>
+</div>
+
+<script>
+/* 狀態儲存鍵名 */
+const STORAGE_KEY = 'jlpt_n3_quiz_used';
+const QUIZ_SIZE = 5;
+const BANK_PATH = 'jlpt_n3_usage_bank.json';
+
+let QUESTION_BANK = [];
+let currentQuiz = [];
+let currentRound = 1;
+
+/* 工具：讀取已出題 ID */
+function getUsedIds() {
+  try {
+    const raw = localStorage.getItem(STORAGE_KEY);
+    return raw ? JSON.parse(raw) : [];
+  } catch (e) {
+    return [];
+  }
+}
+function saveUsedIds(ids) {
+  localStorage.setItem(STORAGE_KEY, JSON.stringify(ids));
+}
+
+/* 抽取尚未出現過的題目；不足則重置並新開一輪 */
+function pickQuiz() {
+  const used = getUsedIds();
+  let available = QUESTION_BANK.filter(q => !used.includes(q.id));
+  let round = parseInt(localStorage.getItem('jlpt_n3_round') || '1', 10);
+
+  if (available.length < QUIZ_SIZE) {
+    // 全部練完一輪，重置
+    localStorage.removeItem(STORAGE_KEY);
+    round += 1;
+    localStorage.setItem('jlpt_n3_round', round.toString());
+    available = QUESTION_BANK.slice();
+  }
+
+  // 隨機抽 QUIZ_SIZE 題，並按 id 排序以保持穩定
+  available.sort(() => Math.random() - 0.5);
+  const chosen = available.slice(0, QUIZ_SIZE).sort((a, b) => a.id - b.id);
+
+  // 將本輪 ID 標記為已用
+  const newUsed = [...used, ...chosen.map(q => q.id)];
+  saveUsedIds(newUsed);
+
+  return { quiz: chosen, round };
+}
+
+/* 顯示題目（不顯示正確答案） */
+function renderQuiz(quiz) {
+  const container = document.getElementById('quiz-list');
+  container.innerHTML = '';
+
+  quiz.forEach((q, idx) => {
+    const card = document.createElement('div');
+    card.className = 'quiz-card';
+
+    let optionsHtml = '';
+    q.options.forEach((opt, oi) => {
+      optionsHtml += `
+        <label>
+          <input type="radio" name="q${idx}" value="${oi + 1}">
+          ${oi + 1}. ${opt.sentence}
+        </label>
+      `;
+    });
+
+    card.innerHTML = `
+      <h3>
+        第 ${idx + 1} 題
+        <span class="pos">${q.pos}</span>
+      </h3>
+      <div style="margin: 10px 0;">
+        <span class="target-word">${q.target}</span>
+        <span class="reading">（${q.reading}）</span>
+      </div>
+      <div class="options">${optionsHtml}</div>
+    `;
+    container.appendChild(card);
+  });
+}
+
+/* 初始化：抽題並顯示 */
+function startQuiz() {
+  document.getElementById('quiz-area').style.display = 'block';
+  document.getElementById('result-area').style.display = 'none';
+  document.getElementById('btn-submit').disabled = true;
+  document.getElementById('status-text').textContent = '請作答：每題選一個選項，然後點擊「提交作答」';
+
+  const { quiz, round } = pickQuiz();
+  currentQuiz = quiz;
+  currentRound = round;
+
+  document.getElementById('badge').textContent = `第 ${round} 輪`;
+  renderQuiz(quiz);
+}
+
+/* 監聽選項變更，啟用提交按鈕（全部 5 題都要作答） */
+document.addEventListener('change', (e) => {
+  if (e.target.type === 'radio' && e.target.name && e.target.name.startsWith('q')) {
+    const names = new Set();
+    document.querySelectorAll('input[type="radio"]').forEach(r => {
+      if (r.name.startsWith('q')) names.add(r.name);
+    });
+    let allDone = true;
+    names.forEach(name => {
+      if (!document.querySelector(`input[name="${name}"]:checked`)) allDone = false;
+    });
+    document.getElementById('btn-submit').disabled = !allDone;
+  }
+});
+
+/* 批改並顯示完整解析 */
+document.getElementById('btn-submit').addEventListener('click', () => {
+  const answers = {};
+  currentQuiz.forEach((q, idx) => {
+    const checked = document.querySelector(`input[name="q${idx}"]:checked`);
+    answers[idx + 1] = checked ? parseInt(checked.value, 10) : null;
+  });
+  renderResult(currentQuiz, answers);
+});
+
+function fmt(opt) {
+  return opt.sentence_reading || '';
+}
+
+/* 批改結果頁面 */
+function renderResult(quiz, answers) {
+  let correctCount = 0;
+  const html = [];
+
+  quiz.forEach((q, i) => {
+    const userAns = answers[i + 1];
+    const correctIdx = q.correct_index; // 0-based
+    const isCorrect = userAns === correctIdx + 1;
+    if (isCorrect) correctCount++;
+
+    html.push(`
+      <div class="analysis-card">
+        <h4>
+          【第 ${i + 1} 題】目標單字：${q.target}（${q.reading}）｜${q.pos}
+          ｜你的答案：${userAns || '（未作答）'} / 正確答案：${correctIdx + 1}
+          （${isCorrect ? '⭕ 正確' : '❌ 錯誤'}）
+        </h4>
+
+        <div class="core">
+          <strong>📖 單字與文法核心用法解析：</strong><br>
+          ${q.core_explanation}
+        </div>
+
+        <div class="options-detail">
+          <strong>📝 全選項逐句解析：</strong>
+          ${q.options.map((opt, j) => {
+            const isAnswer = j === correctIdx;
+            const expl = (q.option_explanations && q.option_explanations[j]) || {};
+            const judge = expl.judgment || (isAnswer ? '⭕ 正確' : '❌ 錯誤');
+            const reason = expl.reason || '';
+            const reading = fmt(opt);
+            const trans = opt.translation || '';
+            const cls = isAnswer ? 'opt-judge-ok' : 'opt-judge-ng';
+
+            let hintHtml = '';
+            if (!isAnswer) {
+              const correctSentence = q.options[correctIdx].sentence;
+              hintHtml = `<div class="opt-correct-hint">正確表達應為：「${correctSentence}」。</div>`;
+            }
+
+            return `
+              <div class="opt-item">
+                <div class="opt-head">
+                  選項 ${j + 1}
+                  <span class="${cls}">${judge}</span>
+                </div>
+                <div style="margin-bottom: 4px;">${opt.sentence}</div>
+                <div class="opt-reading">假名標註：${reading}</div>
+                <div class="opt-trans">中文翻譯：${trans}</div>
+                <div class="opt-reason"><strong>解析：</strong>【${judge}】${reason}</div>
+                ${hintHtml}
+              </div>
+            `;
+          }).join('')}
+        </div>
+      </div>
+    `);
+  });
+
+  const scoreCls = correctCount >= 3 ? 'score-good' : 'score-bad';
+  const banner = document.getElementById('score-banner');
+  banner.className = `score-banner ${scoreCls}`;
+  banner.textContent = `本輪得分：${correctCount} / ${quiz.length}`;
+
+  document.getElementById('analysis-list').innerHTML = html.join('');
+  document.getElementById('quiz-area').style.display = 'none';
+  document.getElementById('result-area').style.display = 'block';
+
+  document.getElementById('status-text').textContent = '作答完成，請閱讀完整解析。';
+}
+
+/* 下一輪 */
+document.getElementById('btn-next').addEventListener('click', startQuiz);
+
+/* 重新開始題庫（清除已出題紀錄） */
+document.getElementById('btn-restart').addEventListener('click', () => {
+  if (confirm('確定要重新開始題庫嗎？這會清除已練習過的題目紀錄，從第 1 題重新開始。')) {
+    localStorage.removeItem(STORAGE_KEY);
+    localStorage.setItem('jlpt_n3_round', '1');
+    startQuiz();
+  }
+});
+
+/* 載入題庫並啟動 */
+async function init() {
+  try {
+    const res = await fetch(BANK_PATH);
+    if (!res.ok) throw new Error('無法讀取題庫');
+    QUESTION_BANK = await res.json();
+    startQuiz();
+  } catch (err) {
+    document.getElementById('status-text').textContent =
+      '載入題庫失敗，請確認已啟動本地伺服器（python server.py）並透過 http://localhost:8000 存取。';
+    console.error(err);
+  }
+}
+
+init();
+</script>
+
+</body>
+</html>
