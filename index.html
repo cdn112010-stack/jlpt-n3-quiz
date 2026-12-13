@@ -84,6 +84,16 @@
     border-radius: 4px;
     margin-left: 8px;
   }
+  .diff {
+    font-size: 0.8rem;
+    padding: 1px 6px;
+    border-radius: 4px;
+    font-weight: bold;
+    margin-left: 6px;
+  }
+  .diff-易 { background: #d5f5e3; color: #1e8449; }
+  .diff-中 { background: #fcf3cf; color: #b9770e; }
+  .diff-難 { background: #fadbd8; color: #c0392b; }
   .options label {
     display: block;
     padding: 10px 12px;
@@ -265,10 +275,12 @@ function renderQuiz(quiz) {
       `;
     });
 
+    const diffClass = 'diff-' + (q.difficulty || '');
     card.innerHTML = `
       <h3>
         第 ${idx + 1} 題
         <span class="pos">${q.pos}</span>
+        <span class="diff ${diffClass}">${q.difficulty || ''}</span>
       </h3>
       <div style="margin: 10px 0;">
         <span class="target-word">${q.target}</span>
