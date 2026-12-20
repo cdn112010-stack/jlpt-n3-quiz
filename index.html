@@ -126,7 +126,7 @@
   .quiz-number { display: inline-block; background: #8b0000; color: #fff; padding: 5px 14px; border-radius: 20px; font-size: .85rem; font-weight: bold; margin-bottom: 12px; }
   .target-row { display: flex; align-items: baseline; flex-wrap: wrap; gap: 6px 10px; margin-bottom: 14px; }
   .target-word { font-size: clamp(1.5rem,5vw,2rem); font-weight: bold; color: #8b0000; }
-  .target-reading { font-size: clamp(.95rem,3vw,1.1rem); color: #d2691e; font-style: italic; }
+  .target-reading { font-size: clamp(.95rem,3vw,1.1rem); color: #d2691e; font-style: normal; }
   .target-pos { font-size: .8rem; background: #f5e6d3; color: #8b4513; padding: 3px 10px; border-radius: 4px; }
   .question-text { font-size: clamp(.92rem,2.8vw,1.05rem); margin-bottom: 16px; color: #444; line-height: 1.6; }
 
@@ -137,6 +137,19 @@
   }
   .options label:hover { border-color: #8b0000; background: #fff8e8; }
   .options input[type="radio"] { margin-right: 12px; margin-top: 4px; accent-color: #8b0000; width: 18px; height: 18px; flex-shrink: 0; }
+
+  /* 振り仮名（漢字上方標假名）— N3 問題5 模式 */
+  ruby { ruby-position: over; }
+  ruby rt {
+    font-size: 0.55em;
+    color: #d2691e;
+    font-weight: normal;
+    letter-spacing: 0;
+    line-height: 1;
+  }
+  /* 目標詞底線 */
+  .tw { text-decoration: underline; text-decoration-color: #1a5276; text-decoration-thickness: 2px; text-underline-offset: 3px; }
+  ruby.tw rt { text-decoration: none; }
 
   .btn-row { display: flex; gap: 10px; margin-top: 16px; flex-wrap: wrap; }
   button { padding: 12px 24px; font-size: .98rem; border: none; border-radius: 6px; cursor: pointer; font-family: inherit; font-weight: bold; min-height: 46px; }
@@ -301,7 +314,7 @@ function renderWrongList() {
         <span class="wi-target">${q.target}<span class="wi-reading">（${q.reading}）</span></span>
         <button class="btn-small btn-ghost" onclick="removeWrong(${id})">移除</button>
       </div>
-      <div class="wi-sentence">✅ ${q.options[ci].sentence}</div>
+      <div class="wi-sentence">✅ ${q.options[ci].ruby_html || q.options[ci].sentence}</div>
     `;
     box.appendChild(item);
   });
@@ -359,7 +372,8 @@ function renderQuiz() {
     card.id = 'card-' + idx;
     let optionsHtml = '';
     q.options.forEach((opt, oi) => {
-      optionsHtml += `<label><input type="radio" name="q${idx}" value="${oi + 1}"><span>${oi + 1}. ${opt.sentence}</span></label>`;
+      const disp = opt.ruby_html || opt.sentence;
+      optionsHtml += `<label><input type="radio" name="q${idx}" value="${oi + 1}"><span>${oi + 1}. ${disp}</span></label>`;
     });
     card.innerHTML = `
       <div class="quiz-number">第 ${idx + 1} 題</div>
@@ -424,7 +438,7 @@ function submitAnswer(idx) {
     html += `
       <div class="option-detail">
         <div class="opt-head"><span>選項 ${j + 1}</span><span class="${cls}">${judge}</span></div>
-        <div style="margin-bottom:4px;">${opt.sentence}</div>
+        <div style="margin-bottom:4px;">${opt.ruby_html || opt.sentence}</div>
         <div class="opt-reading">假名標註：${opt.sentence_reading || ''}</div>
         <div class="opt-trans">中文翻譯：${opt.translation || ''}</div>
         <div class="opt-reason"><strong>解析：</strong>【${judge}】${reason}</div>

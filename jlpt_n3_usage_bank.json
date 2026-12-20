@@ -9,22 +9,26 @@
       {
         "sentence": "友達が旅行に出かけるので、犬を一週間預かってあげました。",
         "sentence_reading": "ともだちがりょこうにでかけるので、いぬをいっしゅうかんあずかってあげました。",
-        "translation": "朋友去旅行，所以我幫他照顧狗一週。"
+        "translation": "朋友去旅行，所以我幫他照顧狗一週。",
+        "ruby_html": "<ruby>一週間<rt>いっしゅうかん</rt></ruby><ruby class=\"tw\">預<rt>あず</rt></ruby><span class=\"tw\">か</span><span class=\"tw\">っ</span><span class=\"tw\">て</span>あげました。"
       },
       {
         "sentence": "出かける前に、荷物を駅のロッカーに預かりました。",
         "sentence_reading": "でかけるまえに、にもつをえきのろっかーにあずかりました。",
-        "translation": "出門前，把行李寄放在車站置物櫃。"
+        "translation": "出門前，把行李寄放在車站置物櫃。",
+        "ruby_html": "<ruby>出<rt>で</rt></ruby>かける<ruby>前<rt>まえ</rt></ruby>に、<ruby>荷物<rt>にもつ</rt></ruby>を<ruby>駅<rt>えき</rt></ruby>のロッカーに<ruby class=\"tw\">預<rt>あず</rt></ruby><span class=\"tw\">か</span><span class=\"tw\">り</span>ました。"
       },
       {
         "sentence": "銀行にお金を預かって、毎年利息をもらっています。",
         "sentence_reading": "ぎんこうにおかねをあずかって、まいとしりそくをもらっています。",
-        "translation": "把錢存進銀行，每年領利息。"
+        "translation": "把錢存進銀行，每年領利息。",
+        "ruby_html": "<ruby>銀行<rt>ぎんこう</rt></ruby>にお<ruby>金<rt>かね</rt></ruby>を<ruby class=\"tw\">預<rt>あず</rt></ruby><span class=\"tw\">か</span><span class=\"tw\">っ</span><span class=\"tw\">て</span>、<ruby>毎年利息<rt>まいとしりそく</rt></ruby>をもらっています。"
       },
       {
         "sentence": "分からない問題を先生に預かって、答えを待ちました。",
         "sentence_reading": "わからないもんだいをせんせいにあずかって、こたえをまちました。",
-        "translation": "把不懂的問題（委託）給老師，等待答案。"
+        "translation": "把不懂的問題（委託）給老師，等待答案。",
+        "ruby_html": "<ruby>分<rt>わ</rt></ruby>からない<ruby>問題<rt>もんだい</rt></ruby>を<ruby>先生<rt>せんせい</rt></ruby>に<ruby class=\"tw\">預<rt>あず</rt></ruby><span class=\"tw\">か</span><span class=\"tw\">っ</span><span class=\"tw\">て</span>、<ruby>答<rt>こた</rt></ruby>えを<ruby>待<rt>ま</rt></ruby>ちました。"
       }
     ],
     "correct_index": 0,
@@ -58,22 +62,26 @@
       {
         "sentence": "出張の間、子どもを祖母に預けていきます。",
         "sentence_reading": "しゅっちょうのあいだ、こどもをそぼにあずけていきます。",
-        "translation": "出差期間，把孩子交給祖母照顧。"
+        "translation": "出差期間，把孩子交給祖母照顧。",
+        "ruby_html": "<ruby>出張<rt>しゅっちょう</rt></ruby>の<ruby>間<rt>あいだ</rt></ruby>、<ruby>子<rt>こ</rt></ruby>どもを<ruby>祖母<rt>そぼ</rt></ruby>に<ruby class=\"tw\">預<rt>あず</rt></ruby><span class=\"tw\">け</span><span class=\"tw\">て</span>いきます。"
       },
       {
         "sentence": "駅で拾った財布を、警察に預けてもらいました。",
         "sentence_reading": "えきでひろったさいふを、けいさつにあずけてもらいました。",
-        "translation": "把在車站撿到的錢包，交給警察保管。"
+        "translation": "把在車站撿到的錢包，交給警察保管。",
+        "ruby_html": "<ruby>駅<rt>えき</rt></ruby>で<ruby>拾<rt>ひろ</rt></ruby>った<ruby>財布<rt>さいふ</rt></ruby>を、<ruby>警察<rt>けいさつ</rt></ruby>に<ruby class=\"tw\">預<rt>あず</rt></ruby><span class=\"tw\">け</span><span class=\"tw\">て</span>もらいました。"
       },
       {
         "sentence": "友人から借りた本を、一週間預けています。",
         "sentence_reading": "ゆうじんからかりたほんを、いっしゅうかんあずけています。",
-        "translation": "向朋友借的書，保管了一週。"
+        "translation": "向朋友借的書，保管了一週。",
+        "ruby_html": "<ruby>一週間<rt>いっしゅうかん</rt></ruby><ruby class=\"tw\">預<rt>あず</rt></ruby><span class=\"tw\">け</span><span class=\"tw\">て</span>います。"
       },
       {
         "sentence": "この重要な仕事は、私に預けてください。",
         "sentence_reading": "このじゅうようなしごとは、わたしにあずけてください。",
-        "translation": "這件重要的工作，請交給我。"
+        "translation": "這件重要的工作，請交給我。",
+        "ruby_html": "この<ruby>重要<rt>じゅうよう</rt></ruby>な<ruby>仕事<rt>しごと</rt></ruby>は、<ruby>私<rt>わたし</rt></ruby>に<ruby class=\"tw\">預<rt>あず</rt></ruby><span class=\"tw\">け</span><span class=\"tw\">て</span>ください。"
       }
     ],
     "correct_index": 0,
@@ -107,22 +115,26 @@
       {
         "sentence": "長い審査が済んで、やっとビザがおりました。",
         "sentence_reading": "ながいしんさがすんで、やっとびざがおりました。",
-        "translation": "漫長的審查結束後，終於核准了簽證。"
+        "translation": "漫長的審查結束後，終於核准了簽證。",
+        "ruby_html": "<ruby>長<rt>なが</rt></ruby>い<ruby>審査<rt>しんさ</rt></ruby>が<ruby class=\"tw\">済<rt>す</rt></ruby><span class=\"tw\">ん</span><span class=\"tw\">で</span>、やっとビザがおりました。"
       },
       {
         "sentence": "朝食を済んで、すぐ家を出ました。",
         "sentence_reading": "ちょうしょくをすんで、すぐいえをでました。",
-        "translation": "吃完早餐後，馬上出門了。"
+        "translation": "吃完早餐後，馬上出門了。",
+        "ruby_html": "<ruby>朝食<rt>ちょうしょく</rt></ruby>を<ruby class=\"tw\">済<rt>す</rt></ruby><span class=\"tw\">ん</span><span class=\"tw\">で</span>、すぐ<ruby>家<rt>いえ</rt></ruby>を<ruby>出<rt>で</rt></ruby>ました。"
       },
       {
         "sentence": "雨が済んで、空が晴れました。",
         "sentence_reading": "あめがすんで、そらがはれました。",
-        "translation": "雨（結束）後，天空放晴了。"
+        "translation": "雨（結束）後，天空放晴了。",
+        "ruby_html": "<ruby>雨<rt>あめ</rt></ruby>が<ruby class=\"tw\">済<rt>す</rt></ruby><span class=\"tw\">ん</span><span class=\"tw\">で</span>、<ruby>空<rt>そら</rt></ruby>が<ruby>晴<rt>は</rt></ruby>れました。"
       },
       {
         "sentence": "借金が済んで、やっと安心しました。",
         "sentence_reading": "しゃっきんがすんで、やっとあんしんしました。",
-        "translation": "借款（處理完）後，終於安心了。"
+        "translation": "借款（處理完）後，終於安心了。",
+        "ruby_html": "<ruby>借金<rt>しゃっきん</rt></ruby>が<ruby class=\"tw\">済<rt>す</rt></ruby><span class=\"tw\">ん</span><span class=\"tw\">で</span>、やっと<ruby>安心<rt>あんしん</rt></ruby>しました。"
       }
     ],
     "correct_index": 0,
@@ -156,22 +168,26 @@
       {
         "sentence": "会議の前に、昼食を済ませておきました。",
         "sentence_reading": "かいぎのまえに、ちゅうしょくをすませておきました。",
-        "translation": "會議前，先把午餐吃完了。"
+        "translation": "會議前，先把午餐吃完了。",
+        "ruby_html": "<ruby>会議<rt>かいぎ</rt></ruby>の<ruby>前<rt>まえ</rt></ruby>に、<ruby>昼食<rt>ちゅうしょく</rt></ruby>を<ruby class=\"tw\">済<rt>す</rt></ruby><span class=\"tw\">ま</span><span class=\"tw\">せ</span><span class=\"tw\">て</span>おきました。"
       },
       {
         "sentence": "手続きが済ませて、許可が下りました。",
         "sentence_reading": "てつづきがすませて、きょかがおりました。",
-        "translation": "手續（辦完）後，許可下來了。"
+        "translation": "手續（辦完）後，許可下來了。",
+        "ruby_html": "<ruby>手続<rt>てつづ</rt></ruby>きが<ruby class=\"tw\">済<rt>す</rt></ruby><span class=\"tw\">ま</span><span class=\"tw\">せ</span><span class=\"tw\">て</span>、<ruby>許可<rt>きょか</rt></ruby>が<ruby>下<rt>お</rt></ruby>りました。"
       },
       {
         "sentence": "映画が済ませて、友達と帰りました。",
         "sentence_reading": "えいががすませて、ともだちとかえりました。",
-        "translation": "電影（結束）後和朋友回去了。"
+        "translation": "電影（結束）後和朋友回去了。",
+        "ruby_html": "<ruby>映画<rt>えい</rt></ruby>が<ruby class=\"tw\">済<rt>がす</rt></ruby><span class=\"tw\">ま</span><span class=\"tw\">せ</span><span class=\"tw\">て</span>、<ruby>友達<rt></rt></ruby>と<ruby>帰<rt>もだちとかえ</rt></ruby>りました。"
       },
       {
         "sentence": "壊れた時計を済ませて、また使えました。",
         "sentence_reading": "こわれたとけいをすませて、またつかえました。",
-        "translation": "把壞掉的時計（處理完）後又能用了。"
+        "translation": "把壞掉的時計（處理完）後又能用了。",
+        "ruby_html": "<ruby>壊<rt>こわ</rt></ruby>れた<ruby>時計<rt>とけい</rt></ruby>を<ruby class=\"tw\">済<rt>す</rt></ruby><span class=\"tw\">ま</span><span class=\"tw\">せ</span><span class=\"tw\">て</span>、また<ruby>使<rt>つか</rt></ruby>えました。"
       }
     ],
     "correct_index": 0,
@@ -205,22 +221,26 @@
       {
         "sentence": "誕生日のプレゼントを、友達の家に届けました。",
         "sentence_reading": "たんじょうびのぷれぜんとを、ともだちのいえにとどけました。",
-        "translation": "把生日禮物送到朋友家了。"
+        "translation": "把生日禮物送到朋友家了。",
+        "ruby_html": "<ruby>誕生日<rt>たんじょうび</rt></ruby>のプレゼントを、<ruby>友達<rt>ともだち</rt></ruby>の<ruby>家<rt>いえ</rt></ruby>に<ruby class=\"tw\">届<rt>とど</rt></ruby><span class=\"tw\">け</span>ました。"
       },
       {
         "sentence": "手紙が友達に届けて、とても喜ばれました。",
         "sentence_reading": "てがみがともだちにとどけて、とてもよろこばれました。",
-        "translation": "信（送到）朋友那裡，讓他很開心。"
+        "translation": "信（送到）朋友那裡，讓他很開心。",
+        "ruby_html": "<ruby>手紙<rt>て</rt></ruby>が<ruby>友達<rt>みがともだち</rt></ruby>に<ruby class=\"tw\">届<rt>とど</rt></ruby><span class=\"tw\">け</span><span class=\"tw\">て</span>、とても<ruby>喜<rt>よろこ</rt></ruby>ばれました。"
       },
       {
         "sentence": "締切なので、メールで資料を届けてください。",
         "sentence_reading": "しめきりなので、めーるでしりょうをとどけてください。",
-        "translation": "因為截止了，請用郵件（寄）資料。"
+        "translation": "因為截止了，請用郵件（寄）資料。",
+        "ruby_html": "<ruby>締切<rt>しめきり</rt></ruby>なので、メールで<ruby>資料<rt>しりょう</rt></ruby>を<ruby class=\"tw\">届<rt>とど</rt></ruby><span class=\"tw\">け</span><span class=\"tw\">て</span>ください。"
       },
       {
         "sentence": "お湯が沸いたら、お茶を届けてください。",
         "sentence_reading": "おゆがわいたら、おちゃをとどけてください。",
-        "translation": "水燒開後，請把茶（端）過來。"
+        "translation": "水燒開後，請把茶（端）過來。",
+        "ruby_html": "お<ruby>湯<rt>ゆ</rt></ruby>が<ruby>沸<rt>わ</rt></ruby>いたら、お<ruby>茶<rt>ちゃ</rt></ruby>を<ruby class=\"tw\">届<rt>とど</rt></ruby><span class=\"tw\">け</span><span class=\"tw\">て</span>ください。"
       }
     ],
     "correct_index": 0,
@@ -254,22 +274,26 @@
       {
         "sentence": "注文した本が、明日届く予定です。",
         "sentence_reading": "ちゅうもんしたほんが、あしたとどくよていです。",
-        "translation": "訂購的書預計明天送達。"
+        "translation": "訂購的書預計明天送達。",
+        "ruby_html": "<ruby>明日<rt>あした</rt></ruby><ruby class=\"tw\">届<rt>とど</rt></ruby><span class=\"tw\">く</span><ruby>予定<rt>よてい</rt></ruby>です。"
       },
       {
         "sentence": "彼女に手紙を届くように、住所を聞きました。",
         "sentence_reading": "かのじょにてがみをとどくように、じゅうしょをききました。",
-        "translation": "為了把信（送到）她那裡，問了地址。"
+        "translation": "為了把信（送到）她那裡，問了地址。",
+        "ruby_html": "<ruby>彼女<rt>かのじょ</rt></ruby>に<ruby>手紙<rt>てがみ</rt></ruby>を<ruby class=\"tw\">届<rt>とど</rt></ruby><span class=\"tw\">く</span>ように、<ruby>住所<rt>じゅうしょ</rt></ruby>を<ruby>聞<rt>き</rt></ruby>きました。"
       },
       {
         "sentence": "彼の声が遠くから届けてきました。",
         "sentence_reading": "かれのこえがとおくからとどけてきました。",
-        "translation": "他的聲音從遠處（傳來）了。"
+        "translation": "他的聲音從遠處（傳來）了。",
+        "ruby_html": "<ruby>彼<rt>かれ</rt></ruby>の<ruby>声<rt>こえ</rt></ruby>が<ruby>遠<rt>とお</rt></ruby>くから<ruby class=\"tw\">届<rt>とど</rt></ruby>けてきました。"
       },
       {
         "sentence": "この古い自転車は、もう届きません。",
         "sentence_reading": "このふるいじてんしゃは、もうとどきません。",
-        "translation": "這輛舊腳踏車已經（送不到）了。"
+        "translation": "這輛舊腳踏車已經（送不到）了。",
+        "ruby_html": "この<ruby>古<rt>ふる</rt></ruby>い<ruby>自転車<rt>じてんしゃ</rt></ruby>は、もう<ruby class=\"tw\">届<rt>とど</rt></ruby><span class=\"tw\">き</span>ません。"
       }
     ],
     "correct_index": 0,
@@ -303,22 +327,26 @@
       {
         "sentence": "熱いお茶を冷ましてから、飲んでください。",
         "sentence_reading": "あついおちゃをさましてから、のんでください。",
-        "translation": "熱茶請放涼再喝。"
+        "translation": "熱茶請放涼再喝。",
+        "ruby_html": "<ruby>熱<rt>あつ</rt></ruby>いお<ruby>茶<rt>ちゃ</rt></ruby>を<ruby class=\"tw\">冷<rt>さ</rt></ruby><span class=\"tw\">ま</span><span class=\"tw\">し</span><span class=\"tw\">て</span>から、<ruby>飲<rt>の</rt></ruby>んでください。"
       },
       {
         "sentence": "お茶が冷まして、すっかり冷たくなりました。",
         "sentence_reading": "おちゃがさまして、すっかりつめたくなりました。",
-        "translation": "茶（放涼）後，變得很冷。"
+        "translation": "茶（放涼）後，變得很冷。",
+        "ruby_html": "お<ruby>茶<rt>ちゃ</rt></ruby>が<ruby class=\"tw\">冷<rt>さ</rt></ruby><span class=\"tw\">ま</span><span class=\"tw\">し</span><span class=\"tw\">て</span>、すっかり<ruby>冷<rt>つめ</rt></ruby>たくなりました。"
       },
       {
         "sentence": "氷を入れて、ジュースを冷まします。",
         "sentence_reading": "こおりをいれて、じゅーすをさまします。",
-        "translation": "加冰塊把果汁（弄涼）。"
+        "translation": "加冰塊把果汁（弄涼）。",
+        "ruby_html": "<ruby>氷<rt>こおり</rt></ruby>を<ruby>入<rt>い</rt></ruby>れて、ジュースを<ruby class=\"tw\">冷<rt>さ</rt></ruby><span class=\"tw\">ま</span><span class=\"tw\">し</span>ます。"
       },
       {
         "sentence": "彼の怒りを冷まして、話し合いました。",
         "sentence_reading": "かれのいかりをさまして、はなしあいました。",
-        "translation": "把他的怒氣（冷卻）後，進行了協商。"
+        "translation": "把他的怒氣（冷卻）後，進行了協商。",
+        "ruby_html": "<ruby>彼<rt>かれ</rt></ruby>の<ruby>怒<rt>いか</rt></ruby>りを<ruby class=\"tw\">冷<rt>さ</rt></ruby><span class=\"tw\">ま</span><span class=\"tw\">し</span><span class=\"tw\">て</span>、<ruby>話<rt>はな</rt></ruby>し<ruby>合<rt>あ</rt></ruby>いました。"
       }
     ],
     "correct_index": 0,
@@ -352,22 +380,26 @@
       {
         "sentence": "お茶が冷めてしまったので、もう一度温めました。",
         "sentence_reading": "おちゃがさめてしまったので、もういちどあたためました。",
-        "translation": "茶涼掉了，所以又加熱了一次。"
+        "translation": "茶涼掉了，所以又加熱了一次。",
+        "ruby_html": "お<ruby>茶<rt>ちゃ</rt></ruby>が<ruby class=\"tw\">冷<rt>さ</rt></ruby><span class=\"tw\">め</span><span class=\"tw\">て</span>しまったので、もう<ruby>一度温<rt>いちどあたた</rt></ruby>めました。"
       },
       {
         "sentence": "お茶を冷めてから、砂糖を入れました。",
         "sentence_reading": "おちゃをさめてから、さとうをいれました。",
-        "translation": "把茶（放涼）後加了糖。"
+        "translation": "把茶（放涼）後加了糖。",
+        "ruby_html": "お<ruby>茶<rt>ちゃ</rt></ruby>を<ruby class=\"tw\">冷<rt>さ</rt></ruby><span class=\"tw\">め</span><span class=\"tw\">て</span>から、<ruby>砂糖<rt>さとう</rt></ruby>を<ruby>入<rt>い</rt></ruby>れました。"
       },
       {
         "sentence": "冷蔵庫で牛乳を冷めておきました。",
         "sentence_reading": "れいぞうこでぎゅうにゅうをさめておきました。",
-        "translation": "把牛奶在冰箱裡（冷藏）好了。"
+        "translation": "把牛奶在冰箱裡（冷藏）好了。",
+        "ruby_html": "<ruby>冷蔵庫<rt>れいぞうこ</rt></ruby>で<ruby>牛乳<rt>ぎゅうにゅう</rt></ruby>を<ruby class=\"tw\">冷<rt>さ</rt></ruby><span class=\"tw\">め</span><span class=\"tw\">て</span>おきました。"
       },
       {
         "sentence": "夜になって、外の空気が冷めてきました。",
         "sentence_reading": "よるになって、そとのくうきがさめてきました。",
-        "translation": "到了夜裡，外面空氣（變涼）了。"
+        "translation": "到了夜裡，外面空氣（變涼）了。",
+        "ruby_html": "<ruby>夜<rt>よる</rt></ruby>になって、<ruby>外<rt>そと</rt></ruby>の<ruby>空気<rt>くうき</rt></ruby>が<ruby class=\"tw\">冷<rt>さ</rt></ruby><span class=\"tw\">め</span><span class=\"tw\">て</span>きました。"
       }
     ],
     "correct_index": 0,
@@ -401,22 +433,26 @@
       {
         "sentence": "客が来る前に、部屋を片付けました。",
         "sentence_reading": "きゃくがくるまえに、へやをかたづけました。",
-        "translation": "客人來之前，把房間整理好了。"
+        "translation": "客人來之前，把房間整理好了。",
+        "ruby_html": "<ruby>客<rt>きゃく</rt></ruby>が<ruby>来<rt>く</rt></ruby>る<ruby>前<rt>まえ</rt></ruby>に、<ruby>部屋<rt>へや</rt></ruby>を<ruby class=\"tw\">片付<rt>かたづ</rt></ruby><span class=\"tw\">け</span>ました。"
       },
       {
         "sentence": "部屋が片付けて、気持ちがよかったです。",
         "sentence_reading": "へやがかたづけて、きもちがよかったです。",
-        "translation": "房間（整理好）後，心情很舒服。"
+        "translation": "房間（整理好）後，心情很舒服。",
+        "ruby_html": "<ruby>部屋<rt>へや</rt></ruby>が<ruby class=\"tw\">片付<rt>かたづ</rt></ruby><span class=\"tw\">け</span><span class=\"tw\">て</span>、<ruby>気持<rt>きも</rt></ruby>ちがよかったです。"
       },
       {
         "sentence": "いらない服を片付けて、ゴミ袋に入れました。",
         "sentence_reading": "いらないふくをかたづけて、ごみぶくろにいれました。",
-        "translation": "把不要的衣服（整理）後放進垃圾袋。"
+        "translation": "把不要的衣服（整理）後放進垃圾袋。",
+        "ruby_html": "いらない<ruby>服<rt>ふく</rt></ruby>を<ruby class=\"tw\">片付<rt>かたづ</rt></ruby><span class=\"tw\">け</span><span class=\"tw\">て</span>、ゴミ<ruby>袋<rt>ぶくろ</rt></ruby>に<ruby>入<rt>い</rt></ruby>れました。"
       },
       {
         "sentence": "難しい問題を先生と片付けました。",
         "sentence_reading": "むずかしいもんだいをせんせいとかたづけました。",
-        "translation": "和老師一起（處理）難題。"
+        "translation": "和老師一起（處理）難題。",
+        "ruby_html": "<ruby>難<rt>むずか</rt></ruby>しい<ruby>問題<rt>もんだい</rt></ruby>を<ruby>先生<rt>せんせい</rt></ruby>と<ruby class=\"tw\">片付<rt>かたづ</rt></ruby><span class=\"tw\">け</span>ました。"
       }
     ],
     "correct_index": 0,
@@ -450,22 +486,26 @@
       {
         "sentence": "引っ越しの準備が、すっかり片付きました。",
         "sentence_reading": "ひっこしのじゅんびが、すっかりかたづきました。",
-        "translation": "搬家的準備，已經全部整理好了。"
+        "translation": "搬家的準備，已經全部整理好了。",
+        "ruby_html": "<ruby>引<rt>ひ</rt></ruby>っ<ruby>越<rt>こ</rt></ruby>しの<ruby>準備<rt>じゅんび</rt></ruby>が、すっかり<ruby class=\"tw\">片付<rt>かたづ</rt></ruby><span class=\"tw\">き</span>ました。"
       },
       {
         "sentence": "私が部屋を片付くと、約束しました。",
         "sentence_reading": "わたしがへやをかたづくと、やくそくしました。",
-        "translation": "我答應要把房間（整理好）。"
+        "translation": "我答應要把房間（整理好）。",
+        "ruby_html": "<ruby>私<rt>わたし</rt></ruby>が<ruby>部屋<rt>へや</rt></ruby>を<ruby class=\"tw\">片付<rt>かたづ</rt></ruby>くと、<ruby>約束<rt>やくそく</rt></ruby>しました。"
       },
       {
         "sentence": "雨が片付いて、外に出かけました。",
         "sentence_reading": "あめがかたづいて、そとにでかけました。",
-        "translation": "雨（停）後出門了。"
+        "translation": "雨（停）後出門了。",
+        "ruby_html": "<ruby>雨<rt>あめ</rt></ruby>が<ruby class=\"tw\">片付<rt>かたづ</rt></ruby><span class=\"tw\">い</span><span class=\"tw\">て</span>、<ruby>外<rt>そと</rt></ruby>に<ruby>出<rt>で</rt></ruby>かけました。"
       },
       {
         "sentence": "試験が片付いて、友達と遊びました。",
         "sentence_reading": "しけんがかたづいて、ともだちとあそびました。",
-        "translation": "考試（結束）後和朋友玩了。"
+        "translation": "考試（結束）後和朋友玩了。",
+        "ruby_html": "<ruby>試験<rt>しけん</rt></ruby>が<ruby class=\"tw\">片付<rt>かたづ</rt></ruby><span class=\"tw\">い</span><span class=\"tw\">て</span>、<ruby>友達<rt></rt></ruby>と<ruby>遊<rt>もだちとあそ</rt></ruby>びました。"
       }
     ],
     "correct_index": 0,
@@ -499,22 +539,26 @@
       {
         "sentence": "彼は家族の借金を抱えて、一生懸命働いています。",
         "sentence_reading": "かれはかぞくのしゃっきんをかかえて、いっしょうけんめいはたらいています。",
-        "translation": "他背負著家人的債務，拼命工作。"
+        "translation": "他背負著家人的債務，拼命工作。",
+        "ruby_html": "<ruby>彼<rt>かれ</rt></ruby>は<ruby>家族<rt>かぞく</rt></ruby>の<ruby>借金<rt>しゃっきん</rt></ruby>を<ruby class=\"tw\">抱<rt>かか</rt></ruby><span class=\"tw\">え</span><span class=\"tw\">て</span>、<ruby>一生懸命働<rt>いっしょうけんめいはたら</rt></ruby>いています。"
       },
       {
         "sentence": "赤ちゃんを抱えて、やさしくあやしました。",
         "sentence_reading": "あかちゃんをかかえて、やさしくあやしました。",
-        "translation": "懷抱嬰兒，溫柔地哄他。"
+        "translation": "懷抱嬰兒，溫柔地哄他。",
+        "ruby_html": "<ruby>赤<rt>あか</rt></ruby>ちゃんを<ruby class=\"tw\">抱<rt>かか</rt></ruby><span class=\"tw\">え</span><span class=\"tw\">て</span>、やさしくあやしました。"
       },
       {
         "sentence": "重い荷物を抱えて、階段を上がりました。",
         "sentence_reading": "おもいにもつをかかえて、かいだんをのぼりました。",
-        "translation": "抱著重物爬樓梯。"
+        "translation": "抱著重物爬樓梯。",
+        "ruby_html": "<ruby>重<rt>おも</rt></ruby>い<ruby>荷物<rt>にもつ</rt></ruby>を<ruby class=\"tw\">抱<rt>かか</rt></ruby><span class=\"tw\">え</span><span class=\"tw\">て</span>、<ruby>階段<rt>かいだん</rt></ruby>を<ruby>上<rt>のぼりました</rt></ruby>がりました。"
       },
       {
         "sentence": "友達を抱えて、旅行に行きました。",
         "sentence_reading": "ともだちをかかえて、りょこうにいきました。",
-        "translation": "（帶著）朋友去旅行了。"
+        "translation": "（帶著）朋友去旅行了。",
+        "ruby_html": "<ruby>友達<rt>ともだち</rt></ruby>を<ruby class=\"tw\">抱<rt>かか</rt></ruby><span class=\"tw\">え</span><span class=\"tw\">て</span>、<ruby>旅行<rt>りょこう</rt></ruby>に<ruby>行<rt>い</rt></ruby>きました。"
       }
     ],
     "correct_index": 0,
@@ -548,22 +592,26 @@
       {
         "sentence": "机の幅を測って、置けるか確認しました。",
         "sentence_reading": "つくえのはばをはかって、おけるかかくにんしました。",
-        "translation": "量了桌子的寬度，確認能否放下。"
+        "translation": "量了桌子的寬度，確認能否放下。",
+        "ruby_html": "<ruby>机<rt>つくえ</rt></ruby>の<ruby>幅<rt>はば</rt></ruby>を<ruby class=\"tw\">測<rt>はか</rt></ruby><span class=\"tw\">っ</span><span class=\"tw\">て</span>、<ruby>置<rt>お</rt></ruby>けるか<ruby>確認<rt>かくにん</rt></ruby>しました。"
       },
       {
         "sentence": "体重計に乗って、体重を測りました。",
         "sentence_reading": "たいじゅうけいにのって、たいじゅうをはかりました。",
-        "translation": "站上體重計量了體重。"
+        "translation": "站上體重計量了體重。",
+        "ruby_html": "<ruby>体重計<rt>たいじゅうけい</rt></ruby>に<ruby>乗<rt>の</rt></ruby>って、<ruby>体重<rt>たいじゅう</rt></ruby>を<ruby class=\"tw\">測<rt>はか</rt></ruby><span class=\"tw\">り</span>ました。"
       },
       {
         "sentence": "ストップウォッチで、走る時間を測りました。",
         "sentence_reading": "すとっぷうぉっちで、はしるじかんをはかりました。",
-        "translation": "用碼表量了跑步時間。"
+        "translation": "用碼表量了跑步時間。",
+        "ruby_html": "ストップウォッチで、<ruby>走<rt>はし</rt></ruby>る<ruby>時間<rt>じかん</rt></ruby>を<ruby class=\"tw\">測<rt>はか</rt></ruby><span class=\"tw\">り</span>ました。"
       },
       {
         "sentence": "薬の分量を測って、飲みました。",
         "sentence_reading": "くすりのぶんりょうをはかって、のみました。",
-        "translation": "量了藥的分量後吃了。"
+        "translation": "量了藥的分量後吃了。",
+        "ruby_html": "<ruby>薬<rt>くすり</rt></ruby>の<ruby>分量<rt>ぶんりょう</rt></ruby>を<ruby class=\"tw\">測<rt>はか</rt></ruby><span class=\"tw\">っ</span><span class=\"tw\">て</span>、<ruby>飲<rt>の</rt></ruby>みました。"
       }
     ],
     "correct_index": 0,
@@ -597,22 +645,26 @@
       {
         "sentence": "レシピの分量を量って、材料を混ぜました。",
         "sentence_reading": "れしぴのぶんりょうをはかって、ざいりょうをまぜました。",
-        "translation": "量了食譜的分量後，把材料混在一起。"
+        "translation": "量了食譜的分量後，把材料混在一起。",
+        "ruby_html": "レシピの<ruby>分量<rt>ぶんりょう</rt></ruby>を<ruby class=\"tw\">量<rt>はか</rt></ruby><span class=\"tw\">っ</span><span class=\"tw\">て</span>、<ruby>材料<rt>ざいりょう</rt></ruby>を<ruby>混<rt>ま</rt></ruby>ぜました。"
       },
       {
         "sentence": "部屋の広さを量って、カーテンを選びました。",
         "sentence_reading": "へやのひろさをはかって、かーてんをえらびました。",
-        "translation": "量了房間的面積後選了窗簾。"
+        "translation": "量了房間的面積後選了窗簾。",
+        "ruby_html": "<ruby>部屋<rt>へや</rt></ruby>の<ruby>広<rt>ひろ</rt></ruby>さを<ruby class=\"tw\">量<rt>はか</rt></ruby><span class=\"tw\">っ</span><span class=\"tw\">て</span>、カーテンを<ruby>選<rt>えら</rt></ruby>びました。"
       },
       {
         "sentence": "時計で走る時間を量りました。",
-        "sentence_reading": "とけいはしるじかんをはかりました。",
-        "translation": "用時計量了跑步時間。"
+        "sentence_reading": "とけいではしるじかんをはかりました。",
+        "translation": "用時計量了跑步時間。",
+        "ruby_html": "<ruby>時計<rt>とけい</rt></ruby>で<ruby>走<rt>はし</rt></ruby>る<ruby>時間<rt>じかん</rt></ruby>を<ruby class=\"tw\">量<rt>はか</rt></ruby><span class=\"tw\">り</span>ました。"
       },
       {
         "sentence": "体温計で、熱を量りました。",
         "sentence_reading": "たいおんけいで、ねつをはかりました。",
-        "translation": "用體溫計量了體溫。"
+        "translation": "用體溫計量了體溫。",
+        "ruby_html": "<ruby>体温計<rt>たいおんけい</rt></ruby>で、<ruby>熱<rt>ねつ</rt></ruby>を<ruby class=\"tw\">量<rt>はか</rt></ruby><span class=\"tw\">り</span>ました。"
       }
     ],
     "correct_index": 0,
@@ -646,22 +698,26 @@
       {
         "sentence": "タイム計で、マラソンの時間を計りました。",
         "sentence_reading": "たいむけいで、まらそのじかんをはかりました。",
-        "translation": "用計時器量了馬拉松時間。"
+        "translation": "用計時器量了馬拉松時間。",
+        "ruby_html": "タイム<ruby>計<rt>けい</rt></ruby>で、マラソンの<ruby>時間<rt>じかん</rt></ruby>を<ruby class=\"tw\">計<rt>はか</rt></ruby><span class=\"tw\">り</span>ました。"
       },
       {
         "sentence": "定規で机の長さを計りました。",
         "sentence_reading": "じょうぎでつくえのながさをはかりました。",
-        "translation": "用尺量了桌子的長度。"
+        "translation": "用尺量了桌子的長度。",
+        "ruby_html": "<ruby>定規<rt>じょうぎ</rt></ruby>で<ruby>机<rt>つくえ</rt></ruby>の<ruby>長<rt>なが</rt></ruby>さを<ruby class=\"tw\">計<rt>はか</rt></ruby><span class=\"tw\">り</span>ました。"
       },
       {
         "sentence": "体重計で体重を計りました。",
         "sentence_reading": "たいじゅうけいでたいじゅうをはかりました。",
-        "translation": "用體重計量了體重。"
+        "translation": "用體重計量了體重。",
+        "ruby_html": "<ruby>体重計<rt>たいじゅうけい</rt></ruby>で<ruby>体重<rt>たいじゅう</rt></ruby>を<ruby class=\"tw\">計<rt>はか</rt></ruby><span class=\"tw\">り</span>ました。"
       },
       {
         "sentence": "スプーンで砂糖を計って、ケーキを作りました。",
         "sentence_reading": "すぷーんでさとうをはかって、けーきをつくりました。",
-        "translation": "用湯匙量了糖做蛋糕。"
+        "translation": "用湯匙量了糖做蛋糕。",
+        "ruby_html": "スプーンで<ruby>砂糖<rt>さとう</rt></ruby>を<ruby class=\"tw\">計<rt>はか</rt></ruby><span class=\"tw\">っ</span><span class=\"tw\">て</span>、ケーキを<ruby>作<rt>つく</rt></ruby>りました。"
       }
     ],
     "correct_index": 0,
@@ -695,22 +751,26 @@
       {
         "sentence": "無駄な経費を省いて、会社の利益を増やしました。",
         "sentence_reading": "むだなけいひをはぶいて、かいしゃのりえきをふやしました。",
-        "translation": "省掉不必要的經費，增加了公司利潤。"
+        "translation": "省掉不必要的經費，增加了公司利潤。",
+        "ruby_html": "<ruby>無駄<rt>むだ</rt></ruby>な<ruby>経費<rt>けいひ</rt></ruby>を<ruby class=\"tw\">省<rt>はぶ</rt></ruby><span class=\"tw\">い</span><span class=\"tw\">て</span>、<ruby>会社<rt>かいしゃ</rt></ruby>の<ruby>利益<rt>りえき</rt></ruby>を<ruby>増<rt>ふ</rt></ruby>やしました。"
       },
       {
         "sentence": "古い衣服を省いて、ゴミとして出しました。",
         "sentence_reading": "ふるいいふくをはぶいて、ごみとしてだしました。",
-        "translation": "把舊衣服（省掉）後當垃圾丟出去了。"
+        "translation": "把舊衣服（省掉）後當垃圾丟出去了。",
+        "ruby_html": "<ruby>古<rt>ふる</rt></ruby>い<ruby>衣服<rt>いふく</rt></ruby>を<ruby class=\"tw\">省<rt>はぶ</rt></ruby><span class=\"tw\">い</span><span class=\"tw\">て</span>、ゴミとして<ruby>出<rt>だ</rt></ruby>しました。"
       },
       {
         "sentence": "彼を省いて、会議を始めました。",
         "sentence_reading": "かれをはぶいて、かいぎをはじめました。",
-        "translation": "把我們（省略）他後開始了會議。"
+        "translation": "把我們（省略）他後開始了會議。",
+        "ruby_html": "<ruby>彼<rt>かれ</rt></ruby>を<ruby class=\"tw\">省<rt>はぶ</rt></ruby><span class=\"tw\">い</span><span class=\"tw\">て</span>、<ruby>会議<rt>かいぎ</rt></ruby>を<ruby>始<rt>はじ</rt></ruby>めました。"
       },
       {
         "sentence": "間違ったデータを省きました。",
         "sentence_reading": "まちがったでーたをはぶきました。",
-        "translation": "把錯誤的資料（省略）了。"
+        "translation": "把錯誤的資料（省略）了。",
+        "ruby_html": "<ruby>間違<rt>まちが</rt></ruby>ったデータを<ruby class=\"tw\">省<rt>はぶ</rt></ruby><span class=\"tw\">き</span>ました。"
       }
     ],
     "correct_index": 0,
@@ -744,22 +804,26 @@
       {
         "sentence": "あと一問で満点だったので、惜しいです。",
         "sentence_reading": "あといっもんでまんてんだったので、おしいです。",
-        "translation": "再答對一題就滿分了，很可惜。"
+        "translation": "再答對一題就滿分了，很可惜。",
+        "ruby_html": "あと<ruby>一問<rt>いっもん</rt></ruby>で<ruby>満点<rt>まんてん</rt></ruby>だったので、<ruby class=\"tw\">惜<rt>お</rt></ruby><span class=\"tw\">し</span><span class=\"tw\">い</span>です。"
       },
       {
         "sentence": "この時計は惜しいので、大切に使っています。",
         "sentence_reading": "このとけいはおしいので、たいせつにつかっています。",
-        "translation": "這支手錶很（可惜），所以小心使用。"
+        "translation": "這支手錶很（可惜），所以小心使用。",
+        "ruby_html": "この<ruby>時計<rt>とけい</rt></ruby>は<ruby class=\"tw\">惜<rt>お</rt></ruby><span class=\"tw\">し</span><span class=\"tw\">い</span>ので、<ruby>大切<rt>たいせつ</rt></ruby>に<ruby>使<rt>つか</rt></ruby>っています。"
       },
       {
         "sentence": "価格が惜しいので、買うのをやめました。",
         "sentence_reading": "かかくがおしいので、かうのをやめました。",
-        "translation": "價格（可惜），所以不買了。"
+        "translation": "價格（可惜），所以不買了。",
+        "ruby_html": "<ruby>価格<rt>かかく</rt></ruby>が<ruby class=\"tw\">惜<rt>お</rt></ruby><span class=\"tw\">し</span><span class=\"tw\">い</span>ので、<ruby>買<rt>か</rt></ruby>うのをやめました。"
       },
       {
         "sentence": "故郷が惜しくて、涙が出ました。",
         "sentence_reading": "こきょうがおしくて、なみだがでました。",
-        "translation": "（捨不得）故鄉，流下了眼淚。"
+        "translation": "（捨不得）故鄉，流下了眼淚。",
+        "ruby_html": "<ruby>故郷<rt>こきょう</rt></ruby>が<ruby class=\"tw\">惜<rt>お</rt></ruby><span class=\"tw\">し</span><span class=\"tw\">く</span>て、<ruby>涙<rt>なみだ</rt></ruby>が<ruby>出<rt>で</rt></ruby>ました。"
       }
     ],
     "correct_index": 0,
@@ -793,22 +857,26 @@
       {
         "sentence": "その男は、ずっと後をつけてくるので怪しいです。",
         "sentence_reading": "そのおとこは、ずっとうしろをつけてくるのであやしいです。",
-        "translation": "那個男人一直跟在後面，很可疑。"
+        "translation": "那個男人一直跟在後面，很可疑。",
+        "ruby_html": "その<ruby>男<rt>おとこ</rt></ruby>は、ずっと<ruby>後<rt>うしろ</rt></ruby>をつけてくるので<ruby class=\"tw\">怪<rt>あや</rt></ruby><span class=\"tw\">し</span><span class=\"tw\">い</span>です。"
       },
       {
         "sentence": "彼の話は怪しい、と信じませんでした。",
         "sentence_reading": "かれのはなしはあやしい、としんじませんでした。",
-        "translation": "他的話（可疑），所以不相信。"
+        "translation": "他的話（可疑），所以不相信。",
+        "ruby_html": "<ruby>彼<rt>かれ</rt></ruby>の<ruby>話<rt></rt></ruby>は<ruby class=\"tw\">怪<rt>なしはあや</rt></ruby><span class=\"tw\">し</span><span class=\"tw\">い</span>、と<ruby>信<rt>しん</rt></ruby>じませんでした。"
       },
       {
         "sentence": "彼女は怪しい、と怒り出しました。",
         "sentence_reading": "かのじょはあやしい、とおこりだしました。",
-        "translation": "她（可疑）地發怒了。"
+        "translation": "她（可疑）地發怒了。",
+        "ruby_html": "<ruby>彼女<rt>かのじょ</rt></ruby>は<ruby class=\"tw\">怪<rt>あや</rt></ruby><span class=\"tw\">し</span><span class=\"tw\">い</span>、と<ruby>怒<rt>おこ</rt></ruby>り<ruby>出<rt>だ</rt></ruby>しました。"
       },
       {
         "sentence": "怪しみが強くて、眠れませんでした。",
         "sentence_reading": "あやしみがつよくて、ねむれませんでした。",
-        "translation": "（可疑性）很強，睡不著。"
+        "translation": "（可疑性）很強，睡不著。",
+        "ruby_html": "<ruby class=\"tw\">怪<rt>あや</rt></ruby>しみが<ruby>強<rt>つよ</rt></ruby>くて、<ruby>眠<rt>ねむ</rt></ruby>れませんでした。"
       }
     ],
     "correct_index": 0,
@@ -842,22 +910,26 @@
       {
         "sentence": "大事な試合に負けて、悔しい思いをしました。",
         "sentence_reading": "だいじなしあいにまけて、くやしいおもいをしました。",
-        "translation": "重要比賽輸了，覺得很不甘心。"
+        "translation": "重要比賽輸了，覺得很不甘心。",
+        "ruby_html": "<ruby>大事<rt>だいじ</rt></ruby>な<ruby>試合<rt>しあい</rt></ruby>に<ruby>負<rt>ま</rt></ruby>けて、<ruby class=\"tw\">悔<rt>くや</rt></ruby><span class=\"tw\">し</span><span class=\"tw\">い</span><ruby>思<rt>おも</rt></ruby>いをしました。"
       },
       {
         "sentence": "祖母が亡くなって、悔しい日々が続いています。",
         "sentence_reading": "そぼがなくなって、くやしいひびがつづいています。",
-        "translation": "祖母過世後，（不甘）的日子持續著。"
+        "translation": "祖母過世後，（不甘）的日子持續著。",
+        "ruby_html": "<ruby>祖母<rt>そぼ</rt></ruby>が<ruby>亡<rt>な</rt></ruby>くなって、<ruby class=\"tw\">悔<rt>くや</rt></ruby><span class=\"tw\">し</span><span class=\"tw\">い</span><ruby>日<rt>ひびがつづいています</rt></ruby>々が<ruby>続<rt></rt></ruby>いています。"
       },
       {
         "sentence": "彼は悔しいを感じて、泣きました。",
         "sentence_reading": "かれはくやしいをかんじて、なきました。",
-        "translation": "他感到（悔しい）後哭了。"
+        "translation": "他感到（悔しい）後哭了。",
+        "ruby_html": "<ruby>彼<rt>かれ</rt></ruby>は<ruby class=\"tw\">悔<rt>くや</rt></ruby><span class=\"tw\">し</span><span class=\"tw\">い</span>を<ruby>感<rt>かん</rt></ruby>じて、<ruby>泣<rt>な</rt></ruby>きました。"
       },
       {
         "sentence": "悔しみで、眠れない夜を過ごしました。",
         "sentence_reading": "くやしみで、ねむれないよるをすごしました。",
-        "translation": "因（不甘）度過了失眠的夜晚。"
+        "translation": "因（不甘）度過了失眠的夜晚。",
+        "ruby_html": "<ruby class=\"tw\">悔<rt>くや</rt></ruby>しみで、<ruby>眠<rt>ねむ</rt></ruby>れない<ruby>夜<rt>よる</rt></ruby>を<ruby>過<rt>す</rt></ruby>ごしました。"
       }
     ],
     "correct_index": 0,
@@ -891,22 +963,26 @@
       {
         "sentence": "激しい雨が降って、川が増水しました。",
         "sentence_reading": "はげしいあめがふって、かわがぞうすいしました。",
-        "translation": "大雨傾盆，河水暴漲。"
+        "translation": "大雨傾盆，河水暴漲。",
+        "ruby_html": "<ruby class=\"tw\">激<rt>はげ</rt></ruby><span class=\"tw\">し</span><span class=\"tw\">い</span><ruby>雨<rt>あめ</rt></ruby>が<ruby>降<rt>ふ</rt></ruby>って、<ruby>川<rt>かわ</rt></ruby>が<ruby>増水<rt>ぞうすい</rt></ruby>しました。"
       },
       {
         "sentence": "彼は声が激しくて、皆が驚きました。",
         "sentence_reading": "かれはこえがはげしくて、みながおどろきました。",
-        "translation": "他聲音（激烈），大家都嚇一跳。"
+        "translation": "他聲音（激烈），大家都嚇一跳。",
+        "ruby_html": "<ruby>彼<rt>かれ</rt></ruby>は<ruby>声<rt>こえ</rt></ruby>が<ruby class=\"tw\">激<rt>はげ</rt></ruby><span class=\"tw\">し</span><span class=\"tw\">く</span>て、<ruby>皆<rt>みな</rt></ruby>が<ruby>驚<rt>おどろ</rt></ruby>きました。"
       },
       {
         "sentence": "風邪が激しくて、学校を休みました。",
         "sentence_reading": "かぜがはげしくて、がっこうをやすみました。",
-        "translation": "感冒（激烈），所以請假了。"
+        "translation": "感冒（激烈），所以請假了。",
+        "ruby_html": "<ruby>風邪<rt>かぜ</rt></ruby>が<ruby class=\"tw\">激<rt>はげ</rt></ruby><span class=\"tw\">し</span><span class=\"tw\">く</span>て、<ruby>学校<rt>がっこう</rt></ruby>を<ruby>休<rt>やす</rt></ruby>みました。"
       },
       {
         "sentence": "彼は激しいを感じて、部屋を出ました。",
         "sentence_reading": "かれははげしいをかんじて、へやをでました。",
-        "translation": "他感到（激烈）後離開了房間。"
+        "translation": "他感到（激烈）後離開了房間。",
+        "ruby_html": "<ruby>彼<rt>かれ</rt></ruby>は<ruby class=\"tw\">激<rt>はげ</rt></ruby><span class=\"tw\">し</span><span class=\"tw\">い</span>を<ruby>感<rt>かん</rt></ruby>じて、<ruby>部屋<rt>へや</rt></ruby>を<ruby>出<rt>で</rt></ruby>ました。"
       }
     ],
     "correct_index": 0,
@@ -940,22 +1016,26 @@
       {
         "sentence": "祖父は穏やかな性格で、めったに怒りません。",
         "sentence_reading": "そふはおだやかなせいかくで、めったにおこりません。",
-        "translation": "祖父性格溫和，很少生氣。"
+        "translation": "祖父性格溫和，很少生氣。",
+        "ruby_html": "<ruby>祖父<rt>そふ</rt></ruby>は<ruby class=\"tw\">穏<rt>おだ</rt></ruby><span class=\"tw\">や</span><span class=\"tw\">か</span><span class=\"tw\">な</span><ruby>性格<rt>せいかく</rt></ruby>で、めったに<ruby>怒<rt>おこ</rt></ruby>りません。"
       },
       {
         "sentence": "雨が穏やかに降って、散歩に出かけました。",
         "sentence_reading": "あめがおだやかにふって、さんぽにでかけました。",
-        "translation": "雨（溫和）地下著，出門散步。"
+        "translation": "雨（溫和）地下著，出門散步。",
+        "ruby_html": "<ruby>雨<rt>あめ</rt></ruby>が<ruby class=\"tw\">穏<rt>おだ</rt></ruby><span class=\"tw\">や</span><span class=\"tw\">か</span>に<ruby>降<rt>ふ</rt></ruby>って、<ruby>散歩<rt>さんぽ</rt></ruby>に<ruby>出<rt>で</rt></ruby>かけました。"
       },
       {
         "sentence": "海が穏やかに波打って、小舟が揺れていました。",
         "sentence_reading": "うみがおだやかになみうって、ぼーとがゆれていました。",
-        "translation": "海面（溫和）地起伏，小船搖晃著。"
+        "translation": "海面（溫和）地起伏，小船搖晃著。",
+        "ruby_html": "<ruby>海<rt>うみ</rt></ruby>が<ruby class=\"tw\">穏<rt>おだ</rt></ruby><span class=\"tw\">や</span><span class=\"tw\">か</span>に<ruby>波打<rt>なみう</rt></ruby>って、<ruby>小舟<rt>ぼーと</rt></ruby>が<ruby>揺<rt>ゆ</rt></ruby>れていました。"
       },
       {
         "sentence": "彼は穏やかを取り戻して、笑いました。",
         "sentence_reading": "かれはおだやかをとりもどして、わらいました。",
-        "translation": "他找回了（平靜）後笑了。"
+        "translation": "他找回了（平靜）後笑了。",
+        "ruby_html": "<ruby>彼<rt>かれ</rt></ruby>は<ruby class=\"tw\">穏<rt>おだ</rt></ruby><span class=\"tw\">や</span><span class=\"tw\">か</span>を<ruby>取<rt>と</rt></ruby>り<ruby>戻<rt>もど</rt></ruby>して、<ruby>笑<rt>わら</rt></ruby>いました。"
       }
     ],
     "correct_index": 0,
@@ -989,22 +1069,26 @@
       {
         "sentence": "先生の注意を、素直に受け入れました。",
         "sentence_reading": "せんせいのちゅういを、すなおにうけいれました。",
-        "translation": "坦然接受了老師的叮嚀。"
+        "translation": "坦然接受了老師的叮嚀。",
+        "ruby_html": "<ruby>先生<rt>せんせい</rt></ruby>の<ruby>注意<rt>ちゅうい</rt></ruby>を、<ruby class=\"tw\">素直<rt>すなお</rt></ruby><span class=\"tw\">に</span><ruby>受<rt>う</rt></ruby>け<ruby>入<rt>い</rt></ruby>れました。"
       },
       {
         "sentence": "桜の花が素直に咲いて、きれいでした。",
         "sentence_reading": "さくらのはながすなおにさいて、きれいでした。",
-        "translation": "櫻花（坦率）地盛開，很漂亮。"
+        "translation": "櫻花（坦率）地盛開，很漂亮。",
+        "ruby_html": "<ruby>桜<rt>さくら</rt></ruby>の<ruby>花<rt>はな</rt></ruby>が<ruby class=\"tw\">素直<rt>すなお</rt></ruby><span class=\"tw\">に</span><ruby>咲<rt>さ</rt></ruby>いて、きれいでした。"
       },
       {
         "sentence": "彼女は素直な嘘をついて、ごまかしました。",
         "sentence_reading": "かのじょはすなおなうそをついて、ごまかしました。",
-        "translation": "她（坦率地）說謊矇混過去。"
+        "translation": "她（坦率地）說謊矇混過去。",
+        "ruby_html": "<ruby>彼女<rt>かのじょ</rt></ruby>は<ruby class=\"tw\">素直<rt>す</rt></ruby><span class=\"tw\">な</span><ruby>嘘<rt>おなうそ</rt></ruby>をついて、ごまかしました。"
       },
       {
         "sentence": "彼は素直を失って、誰も信じません。",
         "sentence_reading": "かれはすなおをうしなって、だれもしんじません。",
-        "translation": "他失去了（坦率），誰也不相信。"
+        "translation": "他失去了（坦率），誰也不相信。",
+        "ruby_html": "<ruby>彼<rt>かれ</rt></ruby>は<ruby class=\"tw\">素直<rt>すなお</rt></ruby>を<ruby>失<rt>うしな</rt></ruby>って、<ruby>誰<rt>だれ</rt></ruby>も<ruby>信<rt>しん</rt></ruby>じません。"
       }
     ],
     "correct_index": 0,
@@ -1038,22 +1122,26 @@
       {
         "sentence": "彼は手が器用で、自分で家具を作ります。",
         "sentence_reading": "かれはてがきようで、じぶんでかぐをつくります。",
-        "translation": "他手很巧，自己製作家具。"
+        "translation": "他手很巧，自己製作家具。",
+        "ruby_html": "<ruby>彼<rt>かれ</rt></ruby>は<ruby>手<rt>て</rt></ruby>が<ruby class=\"tw\">器用<rt>きよう</rt></ruby>で、<ruby>自分<rt>じぶん</rt></ruby>で<ruby>家具<rt>かぐ</rt></ruby>を<ruby>作<rt>つく</rt></ruby>ります。"
       },
       {
         "sentence": "この道具は器用に使えて、便利です。",
         "sentence_reading": "このどうぐはきようにつかえて、べんりです。",
-        "translation": "這工具（靈巧地）能用，很方便。"
+        "translation": "這工具（靈巧地）能用，很方便。",
+        "ruby_html": "この<ruby>道具<rt>どうぐ</rt></ruby>は<ruby class=\"tw\">器用<rt>きよう</rt></ruby><span class=\"tw\">に</span><ruby>使<rt>つか</rt></ruby>えて、<ruby>便利<rt>べんり</rt></ruby>です。"
       },
       {
         "sentence": "彼女は器用を披露して、皆を驚かせました。",
         "sentence_reading": "かのじょはきようをひろうして、みなをおどろかせました。",
-        "translation": "她展示了（靈巧），讓大家驚訝。"
+        "translation": "她展示了（靈巧），讓大家驚訝。",
+        "ruby_html": "<ruby>彼女<rt>かのじょ</rt></ruby>は<ruby class=\"tw\">器用<rt>きよう</rt></ruby>を<ruby>披露<rt>ひろう</rt></ruby>して、<ruby>皆<rt>みな</rt></ruby>を<ruby>驚<rt>おどろ</rt></ruby>かせました。"
       },
       {
         "sentence": "雨が器用に降って、傘が要りません。",
         "sentence_reading": "あめがきようにふって、かさがいりません。",
-        "translation": "雨（靈巧）地下著，不需要傘。"
+        "translation": "雨（靈巧）地下著，不需要傘。",
+        "ruby_html": "<ruby>雨<rt>あめ</rt></ruby>が<ruby class=\"tw\">器用<rt>きよう</rt></ruby><span class=\"tw\">に</span><ruby>降<rt>ふ</rt></ruby>って、<ruby>傘<rt>かさ</rt></ruby>が<ruby>要<rt>い</rt></ruby>りません。"
       }
     ],
     "correct_index": 0,
@@ -1087,22 +1175,26 @@
       {
         "sentence": "手続きが面倒なので、ネットで済ませました。",
         "sentence_reading": "てつづきがめんどうなので、ねっとですませました。",
-        "translation": "手續很麻煩，所以用網路辦完了。"
+        "translation": "手續很麻煩，所以用網路辦完了。",
+        "ruby_html": "<ruby>手続<rt>てつづ</rt></ruby>きが<ruby class=\"tw\">面倒<rt>めんどう</rt></ruby><span class=\"tw\">な</span>ので、ネットで<ruby>済<rt>す</rt></ruby>ませました。"
       },
       {
         "sentence": "祖母は、毎日私の面倒を見てくれました。",
         "sentence_reading": "そぼは、まいにちわたしのめんどうをみてくれました。",
-        "translation": "祖母每天照顧我。"
+        "translation": "祖母每天照顧我。",
+        "ruby_html": "<ruby>祖母<rt>そぼ</rt></ruby>は、<ruby>毎日私<rt>まいにちわたし</rt></ruby>の<ruby class=\"tw\">面倒<rt>めんどう</rt></ruby>を<ruby>見<rt>み</rt></ruby>てくれました。"
       },
       {
         "sentence": "彼は面倒を感じず、すぐ引き受けました。",
         "sentence_reading": "かれはめんどうをかんじず、すぐひきうけました。",
-        "translation": "他沒感到（麻煩），立刻接受了。"
+        "translation": "他沒感到（麻煩），立刻接受了。",
+        "ruby_html": "<ruby>彼<rt>かれ</rt></ruby>は<ruby class=\"tw\">面倒<rt>めんどう</rt></ruby>を<ruby>感<rt>かん</rt></ruby>じず、すぐ<ruby>引<rt>ひ</rt></ruby>き<ruby>受<rt>う</rt></ruby>けました。"
       },
       {
         "sentence": "難しい問題が面倒に解けました。",
         "sentence_reading": "むずかしいもんだいがめんどうにとけました。",
-        "translation": "難題（麻煩）地解開了。"
+        "translation": "難題（麻煩）地解開了。",
+        "ruby_html": "<ruby>難<rt>むずか</rt></ruby>しい<ruby>問題<rt>もんだい</rt></ruby>が<ruby class=\"tw\">面倒<rt>めんどう</rt></ruby>に<ruby>解<rt>と</rt></ruby>けました。"
       }
     ],
     "correct_index": 0,
@@ -1136,22 +1228,26 @@
       {
         "sentence": "この地方は水が豊かで、米作りが盛んです。",
         "sentence_reading": "このちほうはみずがゆたかで、こめづくりがさかんです。",
-        "translation": "這地方水資源豐富，稻作興盛。"
+        "translation": "這地方水資源豐富，稻作興盛。",
+        "ruby_html": "この<ruby>地方<rt>ちほう</rt></ruby>は<ruby>水<rt>みず</rt></ruby>が<ruby class=\"tw\">豊<rt>ゆた</rt></ruby><span class=\"tw\">か</span>で、<ruby>米作<rt>こめづく</rt></ruby>りが<ruby>盛<rt>さか</rt></ruby>んです。"
       },
       {
         "sentence": "彼女は豊かに笑って、場を明るくしました。",
         "sentence_reading": "かのじょはゆたかにわらって、ばをあかるくしました。",
-        "translation": "她（豐富）地笑著，讓氣氛明亮。"
+        "translation": "她（豐富）地笑著，讓氣氛明亮。",
+        "ruby_html": "<ruby>彼女<rt>かのじょ</rt></ruby>は<ruby class=\"tw\">豊<rt>ゆた</rt></ruby><span class=\"tw\">か</span><span class=\"tw\">に</span><ruby>笑<rt>わら</rt></ruby>って、<ruby>場<rt>ば</rt></ruby>を<ruby>明<rt>あか</rt></ruby>るくしました。"
       },
       {
         "sentence": "彼は豊かなを持って、暮らしています。",
         "sentence_reading": "かれはゆたかなをもって、くらしています。",
-        "translation": "他持有（豐富）生活著。"
+        "translation": "他持有（豐富）生活著。",
+        "ruby_html": "<ruby>彼<rt>かれ</rt></ruby>は<ruby class=\"tw\">豊<rt>ゆた</rt></ruby><span class=\"tw\">か</span><span class=\"tw\">な</span>を<ruby>持<rt>も</rt></ruby>って、<ruby>暮<rt>く</rt></ruby>らしています。"
       },
       {
         "sentence": "道が豊かに狭くなり、歩きにくいです。",
         "sentence_reading": "みちがゆたかにせまくなり、あるきにくいです。",
-        "translation": "道路（豐盛）地變窄，很難走。"
+        "translation": "道路（豐盛）地變窄，很難走。",
+        "ruby_html": "<ruby>道<rt>みち</rt></ruby>が<ruby class=\"tw\">豊<rt>ゆた</rt></ruby><span class=\"tw\">か</span><span class=\"tw\">に</span><ruby>狭<rt>せま</rt></ruby>くなり、<ruby>歩<rt>ある</rt></ruby>きにくいです。"
       }
     ],
     "correct_index": 0,
@@ -1185,22 +1281,26 @@
       {
         "sentence": "彼の記憶は確かで、詳しく説明してくれました。",
         "sentence_reading": "かれのきおくはたしかで、くわしくせつめいしてくれました。",
-        "translation": "他的記憶可靠，幫忙詳細說明。"
+        "translation": "他的記憶可靠，幫忙詳細說明。",
+        "ruby_html": "<ruby>彼<rt>かれ</rt></ruby>の<ruby>記憶<rt>きおく</rt></ruby>は<ruby class=\"tw\">確<rt>たし</rt></ruby><span class=\"tw\">か</span>で、<ruby>詳<rt>くわ</rt></ruby>しく<ruby>説明<rt>せつめい</rt></ruby>してくれました。"
       },
       {
         "sentence": "確かに、彼は昨日来ませんでした。",
         "sentence_reading": "たしかに、かれはきのうきませんでした。",
-        "translation": "的確，他昨天沒來。"
+        "translation": "的確，他昨天沒來。",
+        "ruby_html": "<ruby class=\"tw\">確<rt>たし</rt></ruby><span class=\"tw\">か</span><span class=\"tw\">に</span>、<ruby>彼<rt>かれ</rt></ruby>は<ruby>昨日来<rt>きのうき</rt></ruby>ませんでした。"
       },
       {
         "sentence": "彼は確かなを持っています。",
         "sentence_reading": "かれはたしかなをもっています。",
-        "translation": "他持有（可靠）。"
+        "translation": "他持有（可靠）。",
+        "ruby_html": "<ruby>彼<rt>かれ</rt></ruby>は<ruby class=\"tw\">確<rt>たし</rt></ruby><span class=\"tw\">か</span><span class=\"tw\">な</span>を<ruby>持<rt>も</rt></ruby>っています。"
       },
       {
         "sentence": "この情報は確かにです。",
         "sentence_reading": "このじょうほうはたしかにです。",
-        "translation": "這情報是（的確）的。"
+        "translation": "這情報是（的確）的。",
+        "ruby_html": "この<ruby>情報<rt>じょうほう</rt></ruby>は<ruby class=\"tw\">確<rt>たし</rt></ruby><span class=\"tw\">か</span><span class=\"tw\">に</span>です。"
       }
     ],
     "correct_index": 0,
@@ -1234,22 +1334,26 @@
       {
         "sentence": "おもしろい話を聞いて、思わず笑いました。",
         "sentence_reading": "おもしろいはなしをきいて、おもわずわらいました。",
-        "translation": "聽了有趣的故事，不由得笑了。"
+        "translation": "聽了有趣的故事，不由得笑了。",
+        "ruby_html": "おもしろい<ruby>話<rt>はなし</rt></ruby>を<ruby>聞<rt>き</rt></ruby>いて、<ruby class=\"tw\">思<rt>おも</rt></ruby><span class=\"tw\">わ</span><span class=\"tw\">ず</span><ruby>笑<rt>わら</rt></ruby>いました。"
       },
       {
         "sentence": "うっかり、財布を思わず落としました。",
         "sentence_reading": "うっかり、さいふをおもわずおとしました。",
-        "translation": "粗心，不由得把錢包掉了。"
+        "translation": "粗心，不由得把錢包掉了。",
+        "ruby_html": "うっかり、<ruby>財布<rt>さいふ</rt></ruby>を<ruby class=\"tw\">思<rt>おも</rt></ruby><span class=\"tw\">わ</span><span class=\"tw\">ず</span><ruby>落<rt>お</rt></ruby>としました。"
       },
       {
         "sentence": "彼は思わずを、笑いました。",
         "sentence_reading": "かれはおもわずを、わらいました。",
-        "translation": "他（用）不由得笑了。"
+        "translation": "他（用）不由得笑了。",
+        "ruby_html": "<ruby>彼<rt>かれ</rt></ruby>は<ruby class=\"tw\">思<rt>おも</rt></ruby><span class=\"tw\">わ</span><span class=\"tw\">ず</span>を、<ruby>笑<rt>わら</rt></ruby>いました。"
       },
       {
         "sentence": "ダイエット中、思わずケーキを買いました。",
         "sentence_reading": "だいえっとちゅう、おもわずけーきをかいました。",
-        "translation": "減肥中，不由得買了蛋糕。"
+        "translation": "減肥中，不由得買了蛋糕。",
+        "ruby_html": "ダイエット<ruby>中<rt>ちゅう</rt></ruby>、<ruby class=\"tw\">思<rt>おも</rt></ruby><span class=\"tw\">わ</span><span class=\"tw\">ず</span>ケーキを<ruby>買<rt>か</rt></ruby>いました。"
       }
     ],
     "correct_index": 0,
@@ -1283,22 +1387,26 @@
       {
         "sentence": "ダイエット中なのに、ついケーキを食べてしまいました。",
         "sentence_reading": "だいえっとちゅうなのに、ついけーきをたべてしまいました。",
-        "translation": "減肥中卻忍不住吃了蛋糕。"
+        "translation": "減肥中卻忍不住吃了蛋糕。",
+        "ruby_html": "ダイエット<ruby>中<rt>ちゅう</rt></ruby>なのに、<span class=\"tw\">つ</span><span class=\"tw\">い</span>ケーキを<ruby>食<rt>た</rt></ruby>べてしまいました。"
       },
       {
         "sentence": "おもしろい話を聞いて、つい笑いました。",
         "sentence_reading": "おもしろいはなしをきいて、ついわらいました。",
-        "translation": "聽了有趣故事，忍不住笑了。"
+        "translation": "聽了有趣故事，忍不住笑了。",
+        "ruby_html": "おもしろい<ruby>話<rt>はなし</rt></ruby>を<ruby>聞<rt>き</rt></ruby>いて、<span class=\"tw\">つ</span><span class=\"tw\">い</span><ruby>笑<rt>わら</rt></ruby>いました。"
       },
       {
         "sentence": "彼はわざと、つい遅刻しました。",
         "sentence_reading": "かれはわざと、ついちこくしました。",
-        "translation": "他故意又忍不住遲到了。"
+        "translation": "他故意又忍不住遲到了。",
+        "ruby_html": "<ruby>彼<rt>かれ</rt></ruby>はわざと、<span class=\"tw\">つ</span><span class=\"tw\">い</span><ruby>遅刻<rt>ちこく</rt></ruby>しました。"
       },
       {
         "sentence": "約束を守って、つい称賛されました。",
         "sentence_reading": "やくそくをまもって、ついしょうさんされました。",
-        "translation": "遵守約定，忍不住被稱讚。"
+        "translation": "遵守約定，忍不住被稱讚。",
+        "ruby_html": "<ruby>約束<rt>やくそく</rt></ruby>を<ruby>守<rt>まも</rt></ruby>って、<span class=\"tw\">つ</span><span class=\"tw\">い</span><ruby>称賛<rt>しょうさん</rt></ruby>されました。"
       }
     ],
     "correct_index": 0,
@@ -1332,22 +1440,26 @@
       {
         "sentence": "子供がわざと間違えて、先生をからかいました。",
         "sentence_reading": "こどもがわざとまちがえて、せんせいをからかいました。",
-        "translation": "小孩故意答錯，捉弄老師。"
+        "translation": "小孩故意答錯，捉弄老師。",
+        "ruby_html": "<ruby>子供<rt>こども</rt></ruby>が<span class=\"tw\">わ</span><span class=\"tw\">ざ</span><span class=\"tw\">と</span><ruby>間違<rt>まちが</rt></ruby>えて、<ruby>先生<rt>せんせい</rt></ruby>をからかいました。"
       },
       {
         "sentence": "遠いところから、わざと来てくれてありがとう。",
         "sentence_reading": "とおいところから、わざときてくれてありがとう。",
-        "translation": "謝謝你特地從遠處來。"
+        "translation": "謝謝你特地從遠處來。",
+        "ruby_html": "<ruby>遠<rt>とお</rt></ruby>いところから、<span class=\"tw\">わ</span><span class=\"tw\">ざ</span><span class=\"tw\">と</span><ruby>来<rt>き</rt></ruby>てくれてありがとう。"
       },
       {
         "sentence": "時間がなくて、わざと走って駅へ向かいました。",
         "sentence_reading": "じかんがなくて、わざとはしってえきへむかいました。",
-        "translation": "沒時間了，特意跑步前往車站。"
+        "translation": "沒時間了，特意跑步前往車站。",
+        "ruby_html": "<ruby>時間<rt>じかん</rt></ruby>がなくて、<span class=\"tw\">わ</span><span class=\"tw\">ざ</span><span class=\"tw\">と</span><ruby>走<rt>はし</rt></ruby>って<ruby>駅<rt>えき</rt></ruby>へ<ruby>向<rt>む</rt></ruby>かいました。"
       },
       {
         "sentence": "部屋が暗いので、わざと電気をつけました。",
         "sentence_reading": "へやがくらいので、わざとでんきをつけました。",
-        "translation": "房間很暗，所以故意開了燈。"
+        "translation": "房間很暗，所以故意開了燈。",
+        "ruby_html": "<ruby>部屋<rt>へや</rt></ruby>が<ruby>暗<rt>くら</rt></ruby>いので、<span class=\"tw\">わ</span><span class=\"tw\">ざ</span><span class=\"tw\">と</span><ruby>電気<rt>でんき</rt></ruby>をつけました。"
       }
     ],
     "correct_index": 0,
@@ -1381,22 +1493,26 @@
       {
         "sentence": "彼は丈夫で、めったに風邪をひきません。",
         "sentence_reading": "かれはじょうぶで、めったにかぜをひきません。",
-        "translation": "他很強壯，很少感冒。"
+        "translation": "他很強壯，很少感冒。",
+        "ruby_html": "<ruby>彼<rt>かれ</rt></ruby>は<ruby>丈夫<rt>じょうぶ</rt></ruby>で、<span class=\"tw\">め</span><span class=\"tw\">っ</span><span class=\"tw\">た</span><span class=\"tw\">に</span><ruby>風邪<rt>かぜ</rt></ruby>をひきません。"
       },
       {
         "sentence": "祖母はめったに、風邪をひきました。",
         "sentence_reading": "そぼはめったに、かぜをひきました。",
-        "translation": "祖母很少感冒了。"
+        "translation": "祖母很少感冒了。",
+        "ruby_html": "<ruby>祖母<rt>そぼ</rt></ruby>は<span class=\"tw\">め</span><span class=\"tw\">っ</span><span class=\"tw\">た</span><span class=\"tw\">に</span>、<ruby>風邪<rt>かぜ</rt></ruby>をひきました。"
       },
       {
         "sentence": "彼女はめったに、映画を見ます。",
         "sentence_reading": "かのじょはめったに、えいがをみます。",
-        "translation": "她很少看電影。"
+        "translation": "她很少看電影。",
+        "ruby_html": "<ruby>彼女<rt>かのじょ</rt></ruby>は<span class=\"tw\">め</span><span class=\"tw\">っ</span><span class=\"tw\">た</span><span class=\"tw\">に</span>、<ruby>映画<rt>えいが</rt></ruby>を<ruby>見<rt>み</rt></ruby>ます。"
       },
       {
         "sentence": "毎日、めったに、運動しています。",
         "sentence_reading": "まいにち、めったに、うんどうしています。",
-        "translation": "每天很少運動。"
+        "translation": "每天很少運動。",
+        "ruby_html": "<ruby>毎日<rt>まいにち</rt></ruby>、<span class=\"tw\">め</span><span class=\"tw\">っ</span><span class=\"tw\">た</span><span class=\"tw\">に</span>、<ruby>運動<rt>うんどう</rt></ruby>しています。"
       }
     ],
     "correct_index": 0,
@@ -1430,22 +1546,26 @@
       {
         "sentence": "三時間待って、ようやく電車が来ました。",
         "sentence_reading": "さんじかんまって、ようやくでんしゃがきました。",
-        "translation": "等了三小時，電車終於來了。"
+        "translation": "等了三小時，電車終於來了。",
+        "ruby_html": "<ruby>三時間待<rt>さんじかんま</rt></ruby>って、<span class=\"tw\">よ</span><span class=\"tw\">う</span><span class=\"tw\">や</span><span class=\"tw\">く</span><ruby>電車<rt>でんしゃ</rt></ruby>が<ruby>来<rt>き</rt></ruby>ました。"
       },
       {
         "sentence": "すぐ、ようやく、買えました。",
         "sentence_reading": "すぐ、ようやく、かえました。",
-        "translation": "立刻終於買到了。"
+        "translation": "立刻終於買到了。",
+        "ruby_html": "すぐ、<span class=\"tw\">よ</span><span class=\"tw\">う</span><span class=\"tw\">や</span><span class=\"tw\">く</span>、<ruby>買<rt>か</rt></ruby>えました。"
       },
       {
         "sentence": "簡単に、ようやく問題が解けました。",
         "sentence_reading": "かんたんに、ようやくもんだいがとけました。",
-        "translation": "輕鬆地終於解開了問題。"
+        "translation": "輕鬆地終於解開了問題。",
+        "ruby_html": "<ruby>簡単<rt>かんたん</rt></ruby>に、<span class=\"tw\">よ</span><span class=\"tw\">う</span><span class=\"tw\">や</span><span class=\"tw\">く</span><ruby>問題<rt>もんだい</rt></ruby>が<ruby>解<rt>と</rt></ruby>けました。"
       },
       {
         "sentence": "彼はようやくを、待っていました。",
         "sentence_reading": "かれはようやくを、まっていました。",
-        "translation": "他（用）終於等著。"
+        "translation": "他（用）終於等著。",
+        "ruby_html": "<ruby>彼<rt>かれ</rt></ruby>は<span class=\"tw\">よ</span><span class=\"tw\">う</span><span class=\"tw\">や</span><span class=\"tw\">く</span>を、<ruby>待<rt>ま</rt></ruby>っていました。"
       }
     ],
     "correct_index": 0,
@@ -1479,22 +1599,26 @@
       {
         "sentence": "その新曲は、たちまち人気になりました。",
         "sentence_reading": "そのしんきょくは、たちまちにんきになりました。",
-        "translation": "那首新歌轉眼間就大受歡迎。"
+        "translation": "那首新歌轉眼間就大受歡迎。",
+        "ruby_html": "その<ruby>新曲<rt>しんきょく</rt></ruby>は、<span class=\"tw\">た</span><span class=\"tw\">ち</span><span class=\"tw\">ま</span><span class=\"tw\">ち</span><ruby>人気<rt>にんき</rt></ruby>になりました。"
       },
       {
         "sentence": "三年かけて、たちまち有名になりました。",
         "sentence_reading": "さんねんかけて、たちまちゆうめいになりました。",
-        "translation": "花了三年，立刻出名了。"
+        "translation": "花了三年，立刻出名了。",
+        "ruby_html": "<ruby>三年<rt>さんねん</rt></ruby>かけて、<span class=\"tw\">た</span><span class=\"tw\">ち</span><span class=\"tw\">ま</span><span class=\"tw\">ち</span><ruby>有名<rt>ゆうめい</rt></ruby>になりました。"
       },
       {
         "sentence": "ゆっくり、たちまち問題が解決しました。",
         "sentence_reading": "ゆっくり、たちまちもんだいがかいけつしました。",
-        "translation": "慢慢地立刻解決了問題。"
+        "translation": "慢慢地立刻解決了問題。",
+        "ruby_html": "ゆっくり、<span class=\"tw\">た</span><span class=\"tw\">ち</span><span class=\"tw\">ま</span><span class=\"tw\">ち</span><ruby>問題<rt>もんだい</rt></ruby>が<ruby>解決<rt>かいけつ</rt></ruby>しました。"
       },
       {
         "sentence": "彼はたちまちを、有名にしました。",
         "sentence_reading": "かれはたちまちを、ゆうめいにしました。",
-        "translation": "他（用）立刻變有名。"
+        "translation": "他（用）立刻變有名。",
+        "ruby_html": "<ruby>彼<rt>かれ</rt></ruby>は<span class=\"tw\">た</span><span class=\"tw\">ち</span><span class=\"tw\">ま</span><span class=\"tw\">ち</span>を、<ruby>有名<rt>ゆうめい</rt></ruby>にしました。"
       }
     ],
     "correct_index": 0,
@@ -1528,22 +1652,26 @@
       {
         "sentence": "うっかり、傘を電車に忘れてきました。",
         "sentence_reading": "うっかり、かさをでんしゃにわすれてきました。",
-        "translation": "粗心大意，把傘忘在電車上了。"
+        "translation": "粗心大意，把傘忘在電車上了。",
+        "ruby_html": "<span class=\"tw\">う</span><span class=\"tw\">っ</span><span class=\"tw\">か</span><span class=\"tw\">り</span>、<ruby>傘<rt>かさ</rt></ruby>を<ruby>電車<rt>でんしゃ</rt></ruby>に<ruby>忘<rt>わす</rt></ruby>れてきました。"
       },
       {
         "sentence": "思わず、傘をうっかり忘れてきました。",
         "sentence_reading": "おもわず、かさをうっかりわすれてきました。",
-        "translation": "不由得，粗心把傘忘了。"
+        "translation": "不由得，粗心把傘忘了。",
+        "ruby_html": "<ruby>思<rt>おも</rt></ruby>わず、<ruby>傘<rt>かさ</rt></ruby>を<span class=\"tw\">う</span><span class=\"tw\">っ</span><span class=\"tw\">か</span><span class=\"tw\">り</span><ruby>忘<rt>わす</rt></ruby>れてきました。"
       },
       {
         "sentence": "彼はわざと、うっかり遅刻しました。",
         "sentence_reading": "かれはわざと、うっかりちこくしました。",
-        "translation": "他故意又粗心地遲到了。"
+        "translation": "他故意又粗心地遲到了。",
+        "ruby_html": "<ruby>彼<rt>かれ</rt></ruby>はわざと、<span class=\"tw\">う</span><span class=\"tw\">っ</span><span class=\"tw\">か</span><span class=\"tw\">り</span><ruby>遅刻<rt>ちこく</rt></ruby>しました。"
       },
       {
         "sentence": "彼女はうっかりを、忘れました。",
         "sentence_reading": "かのじょはうっかりを、わすれました。",
-        "translation": "她（用）粗心忘了。"
+        "translation": "她（用）粗心忘了。",
+        "ruby_html": "<ruby>彼女<rt>かのじょ</rt></ruby>は<span class=\"tw\">う</span><span class=\"tw\">っ</span><span class=\"tw\">か</span><span class=\"tw\">り</span>を、<ruby>忘<rt>わす</rt></ruby>れました。"
       }
     ],
     "correct_index": 0,
@@ -1577,22 +1705,26 @@
       {
         "sentence": "最近、若者の間に資格を取る傾向が見られます。",
         "sentence_reading": "さいきん、わかもののあいだにしかくをとるけいこうがみられます。",
-        "translation": "最近年輕人之間可見考證照的傾向。"
+        "translation": "最近年輕人之間可見考證照的傾向。",
+        "ruby_html": "<ruby>最近<rt>さいきん</rt></ruby>、<ruby>若者<rt>わかも</rt></ruby>の<ruby>間<rt>のあいだ</rt></ruby>に<ruby>資格<rt>しかく</rt></ruby>を<ruby>取<rt>と</rt></ruby>る<ruby class=\"tw\">傾向<rt>けいこう</rt></ruby>が<ruby>見<rt>み</rt></ruby>られます。"
       },
       {
         "sentence": "彼は傾向を持って、行動しています。",
         "sentence_reading": "かれはけいこうをもって、こうどうしています。",
-        "translation": "他持有（傾向）行動著。"
+        "translation": "他持有（傾向）行動著。",
+        "ruby_html": "<ruby>彼<rt>かれ</rt></ruby>は<ruby class=\"tw\">傾向<rt>けいこう</rt></ruby>を<ruby>持<rt>も</rt></ruby>って、<ruby>行動<rt>こうどう</rt></ruby>しています。"
       },
       {
         "sentence": "傾向で商品を選んで、失敗しました。",
         "sentence_reading": "けいこうでしょうひんをえらんで、しっぱいしました。",
-        "translation": "靠（傾向）選商品失敗了。"
+        "translation": "靠（傾向）選商品失敗了。",
+        "ruby_html": "<ruby class=\"tw\">傾向<rt>けいこう</rt></ruby>で<ruby>商品<rt>しょうひん</rt></ruby>を<ruby>選<rt>えら</rt></ruby>んで、<ruby>失敗<rt>しっぱい</rt></ruby>しました。"
       },
       {
         "sentence": "彼女は傾向な人です。",
         "sentence_reading": "かのじょはけいこうなひとです。",
-        "translation": "她是（傾向的）人。"
+        "translation": "她是（傾向的）人。",
+        "ruby_html": "<ruby>彼女<rt>かのじょ</rt></ruby>は<ruby class=\"tw\">傾向<rt>けいこう</rt></ruby>な<ruby>人<rt>ひと</rt></ruby>です。"
       }
     ],
     "correct_index": 0,
@@ -1626,22 +1758,26 @@
       {
         "sentence": "円安は、輸入品の価格に影響を与えました。",
         "sentence_reading": "えんやすは、ゆにゅうひんのかかくにえいきょうをあたえました。",
-        "translation": "日圓貶值對進口品價格產生了影響。"
+        "translation": "日圓貶值對進口品價格產生了影響。",
+        "ruby_html": "<ruby>円安<rt>えんやす</rt></ruby>は、<ruby>輸入品<rt>ゆにゅうひん</rt></ruby>の<ruby>価格<rt>かかく</rt></ruby>に<ruby class=\"tw\">影響<rt>えいきょう</rt></ruby>を<ruby>与<rt>あた</rt></ruby>えました。"
       },
       {
         "sentence": "天気が影響して、遅刻しました。",
         "sentence_reading": "てんきがえいきょうして、ちこくしました。",
-        "translation": "天氣（影響）後遲到了。"
+        "translation": "天氣（影響）後遲到了。",
+        "ruby_html": "<ruby>天気<rt>てんき</rt></ruby>が<ruby class=\"tw\">影響<rt>えいきょう</rt></ruby>して、<ruby>遅刻<rt>ちこく</rt></ruby>しました。"
       },
       {
         "sentence": "彼は影響な人です。",
         "sentence_reading": "かれはえいきょうなひとです。",
-        "translation": "他是（影響的）人。"
+        "translation": "他是（影響的）人。",
+        "ruby_html": "<ruby>彼<rt>かれ</rt></ruby>は<ruby class=\"tw\">影響<rt>えいきょう</rt></ruby>な<ruby>人<rt>ひと</rt></ruby>です。"
       },
       {
         "sentence": "この薬は影響を与えますか。",
         "sentence_reading": "このくすりはえいきょうをあたえますか。",
-        "translation": "這藥會產生影響嗎？"
+        "translation": "這藥會產生影響嗎？",
+        "ruby_html": "この<ruby>薬<rt>くすり</rt></ruby>は<ruby class=\"tw\">影響<rt>えいきょう</rt></ruby>を<ruby>与<rt>あた</rt></ruby>えますか。"
       }
     ],
     "correct_index": 0,
@@ -1675,22 +1811,26 @@
       {
         "sentence": "彼女は料理に工夫を凝らして、おいしく作りました。",
         "sentence_reading": "かのじょはりょうりにこうふをこらして、おいしくつくりました。",
-        "translation": "她在料理上費盡巧思，做得很好吃。"
+        "translation": "她在料理上費盡巧思，做得很好吃。",
+        "ruby_html": "<ruby>彼女<rt>かのじょ</rt></ruby>は<ruby>料理<rt>りょうり</rt></ruby>に<ruby class=\"tw\">工夫<rt>こうふ</rt></ruby>を<ruby>凝<rt>こ</rt></ruby>らして、おいしく<ruby>作<rt>つく</rt></ruby>りました。"
       },
       {
         "sentence": "彼は工夫な方法を試しました。",
         "sentence_reading": "かれはこうふなほうほうをためしました。",
-        "translation": "他嘗試了（工夫的）方法。"
+        "translation": "他嘗試了（工夫的）方法。",
+        "ruby_html": "<ruby>彼<rt>かれ</rt></ruby>は<ruby class=\"tw\">工夫<rt>こうふ</rt></ruby>な<ruby>方法<rt>ほうほう</rt></ruby>を<ruby>試<rt>ため</rt></ruby>しました。"
       },
       {
         "sentence": "道に工夫して、歩きやすくしました。",
         "sentence_reading": "みちにこうふして、あるきやすくしました。",
-        "translation": "對道路（費心思）變得好走。"
+        "translation": "對道路（費心思）變得好走。",
+        "ruby_html": "<ruby>道<rt>みち</rt></ruby>に<ruby class=\"tw\">工夫<rt>こうふ</rt></ruby>して、<ruby>歩<rt>ある</rt></ruby>きやすくしました。"
       },
       {
         "sentence": "彼女は工夫を披露して、皆を驚かせました。",
         "sentence_reading": "かのじょはこうふをひろうして、みなをおどろかせました。",
-        "translation": "她展示了（巧思），讓大家驚訝。"
+        "translation": "她展示了（巧思），讓大家驚訝。",
+        "ruby_html": "<ruby>彼女<rt>かのじょ</rt></ruby>は<ruby class=\"tw\">工夫<rt>こうふ</rt></ruby>を<ruby>披露<rt>ひろう</rt></ruby>して、<ruby>皆<rt>みな</rt></ruby>を<ruby>驚<rt>おどろ</rt></ruby>かせました。"
       }
     ],
     "correct_index": 0,
@@ -1724,22 +1864,26 @@
       {
         "sentence": "彼女には、何か事情があるようです。",
         "sentence_reading": "かのじょには、なにかじじょうがあるようです。",
-        "translation": "她似乎有什麼內情。"
+        "translation": "她似乎有什麼內情。",
+        "ruby_html": "<ruby>彼女<rt>かのじょ</rt></ruby>には、<ruby>何<rt>なに</rt></ruby>か<ruby class=\"tw\">事情<rt>じじょう</rt></ruby>があるようです。"
       },
       {
         "sentence": "彼は事情を知って、納得しました。",
         "sentence_reading": "かれはじじょうをしって、なっとくしました。",
-        "translation": "他知道了（內情）後接受了。"
+        "translation": "他知道了（內情）後接受了。",
+        "ruby_html": "<ruby>彼<rt>かれ</rt></ruby>は<ruby class=\"tw\">事情<rt>じじょう</rt></ruby>を<ruby>知<rt>し</rt></ruby>って、<ruby>納得<rt>なっとく</rt></ruby>しました。"
       },
       {
         "sentence": "彼女は事情な人です。",
         "sentence_reading": "かのじょはじじょうなひとです。",
-        "translation": "她是（內情的）人。"
+        "translation": "她是（內情的）人。",
+        "ruby_html": "<ruby>彼女<rt>かのじょ</rt></ruby>は<ruby class=\"tw\">事情<rt>じじょう</rt></ruby>な<ruby>人<rt>ひと</rt></ruby>です。"
       },
       {
         "sentence": "彼に事情して、理由を聞きました。",
         "sentence_reading": "かれにじじょうして、りゆうをききました。",
-        "translation": "向他（內情）後問了理由。"
+        "translation": "向他（內情）後問了理由。",
+        "ruby_html": "<ruby>彼<rt>かれ</rt></ruby>に<ruby class=\"tw\">事情<rt>じじょう</rt></ruby>して、<ruby>理由<rt>りゆう</rt></ruby>を<ruby>聞<rt>き</rt></ruby>きました。"
       }
     ],
     "correct_index": 0,
@@ -1773,22 +1917,26 @@
       {
         "sentence": "初めて会った時の印象が、今も残っています。",
         "sentence_reading": "はじめてあったときのいんしょうが、いまものこっています。",
-        "translation": "初次見面的印象，至今仍記得。"
+        "translation": "初次見面的印象，至今仍記得。",
+        "ruby_html": "<ruby>初<rt>はじ</rt></ruby>めて<ruby>会<rt>あ</rt></ruby>った<ruby>時<rt>とき</rt></ruby>の<ruby class=\"tw\">印象<rt>いんしょう</rt></ruby>が、<ruby>今<rt>いま</rt></ruby>も<ruby>残<rt>のこ</rt></ruby>っています。"
       },
       {
         "sentence": "彼は良い印象を与えました。",
         "sentence_reading": "かれはよいいんしょうをあたえました。",
-        "translation": "他給了好印象。"
+        "translation": "他給了好印象。",
+        "ruby_html": "<ruby>彼<rt>かれ</rt></ruby>は<ruby>良<rt>よ</rt></ruby>い<ruby class=\"tw\">印象<rt>いんしょう</rt></ruby>を<ruby>与<rt>あた</rt></ruby>えました。"
       },
       {
         "sentence": "彼女は印象な話をしました。",
         "sentence_reading": "かのじょはいんしょうなはなしをしました。",
-        "translation": "她說了（印象的）話。"
+        "translation": "她說了（印象的）話。",
+        "ruby_html": "<ruby>彼女<rt>かのじょ</rt></ruby>は<ruby class=\"tw\">印象<rt>いんしょう</rt></ruby>な<ruby>話<rt>はなし</rt></ruby>をしました。"
       },
       {
         "sentence": "その光景は印象になりました。",
         "sentence_reading": "そのこうけいはいんしょうになりました。",
-        "translation": "那景象變成了（印象）。"
+        "translation": "那景象變成了（印象）。",
+        "ruby_html": "その<ruby>光景<rt>こうけい</rt></ruby>は<ruby class=\"tw\">印象<rt>いんしょう</rt></ruby>になりました。"
       }
     ],
     "correct_index": 0,
@@ -1822,22 +1970,26 @@
       {
         "sentence": "海外で働く機会があれば、挑戦してみたいです。",
         "sentence_reading": "かいがいではたらくきかいがあれば、ちょうせんしてみたいです。",
-        "translation": "若有海外工作的機會，想挑戰看看。"
+        "translation": "若有海外工作的機會，想挑戰看看。",
+        "ruby_html": "<ruby>海外<rt>かいがい</rt></ruby>で<ruby>働<rt>はたら</rt></ruby>く<ruby class=\"tw\">機会<rt>きかい</rt></ruby>があれば、<ruby>挑戦<rt>ちょうせん</rt></ruby>してみたいです。"
       },
       {
         "sentence": "彼は機会を待って、チャンスを逃しました。",
         "sentence_reading": "かれはきかいをまって、ちゃんすをのがしました。",
-        "translation": "他等待（機會），錯過了時機。"
+        "translation": "他等待（機會），錯過了時機。",
+        "ruby_html": "<ruby>彼<rt>かれ</rt></ruby>は<ruby class=\"tw\">機会<rt>きかい</rt></ruby>を<ruby>待<rt>ま</rt></ruby>って、チャンスを<ruby>逃<rt>のが</rt></ruby>しました。"
       },
       {
         "sentence": "彼女は機会な時を逃しました。",
         "sentence_reading": "かのじょはきかいなときをのがしました。",
-        "translation": "她錯過了（機會的）時刻。"
+        "translation": "她錯過了（機會的）時刻。",
+        "ruby_html": "<ruby>彼女<rt>かのじょ</rt></ruby>は<ruby class=\"tw\">機会<rt>きかい</rt></ruby>な<ruby>時<rt>とき</rt></ruby>を<ruby>逃<rt>のが</rt></ruby>しました。"
       },
       {
         "sentence": "機会で、旅行に行きました。",
         "sentence_reading": "きかいで、りょこうにいきました。",
-        "translation": "靠（機會）去旅行了。"
+        "translation": "靠（機會）去旅行了。",
+        "ruby_html": "<ruby class=\"tw\">機会<rt>きかい</rt></ruby>で、<ruby>旅行<rt>りょこう</rt></ruby>に<ruby>行<rt>い</rt></ruby>きました。"
       }
     ],
     "correct_index": 0,
@@ -1871,22 +2023,26 @@
       {
         "sentence": "時間に余裕を持って、早めに出発しました。",
         "sentence_reading": "じかんによゆうをもって、はやめにしゅっぱつしました。",
-        "translation": "留有時間餘裕，提早出發了。"
+        "translation": "留有時間餘裕，提早出發了。",
+        "ruby_html": "<ruby>時間<rt>じかん</rt></ruby>に<ruby class=\"tw\">余裕<rt>よゆう</rt></ruby>を<ruby>持<rt>も</rt></ruby>って、<ruby>早<rt>はや</rt></ruby>めに<ruby>出発<rt>しゅっぱつ</rt></ruby>しました。"
       },
       {
         "sentence": "彼は余裕を感じて、安心しました。",
         "sentence_reading": "かれはよゆうをかんじて、あんしんしました。",
-        "translation": "他感到（餘裕）後安心了。"
+        "translation": "他感到（餘裕）後安心了。",
+        "ruby_html": "<ruby>彼<rt>かれ</rt></ruby>は<ruby class=\"tw\">余裕<rt>よゆう</rt></ruby>を<ruby>感<rt>かん</rt></ruby>じて、<ruby>安心<rt>あんしん</rt></ruby>しました。"
       },
       {
         "sentence": "彼女は余裕な予定を立てました。",
         "sentence_reading": "かのじょはよゆうなよていをたてました。",
-        "translation": "她訂了（餘裕的）計畫。"
+        "translation": "她訂了（餘裕的）計畫。",
+        "ruby_html": "<ruby>彼女<rt>かのじょ</rt></ruby>は<ruby class=\"tw\">余裕<rt>よゆう</rt></ruby>な<ruby>予定<rt>よてい</rt></ruby>を<ruby>立<rt>た</rt></ruby>てました。"
       },
       {
         "sentence": "余裕で、仕事を終えました。",
         "sentence_reading": "よゆうで、しごとをおえました。",
-        "translation": "用（餘裕）做完了工作。"
+        "translation": "用（餘裕）做完了工作。",
+        "ruby_html": "<ruby class=\"tw\">余裕<rt>よゆう</rt></ruby>で、<ruby>仕事<rt>しごと</rt></ruby>を<ruby>終<rt>お</rt></ruby>えました。"
       }
     ],
     "correct_index": 0,
@@ -1920,22 +2076,26 @@
       {
         "sentence": "油断大敵です。最後まで気を抜かないでください。",
         "sentence_reading": "ゆだんはてきです。さいごまできをぬかないでください。",
-        "translation": "粗心是大敵。到最後都別鬆懈。"
+        "translation": "粗心是大敵。到最後都別鬆懈。",
+        "ruby_html": "<ruby class=\"tw\">油断<rt>ゆだん</rt></ruby><ruby>大敵<rt>はてき</rt></ruby>です。"
       },
       {
         "sentence": "彼は油断をして、失敗しました。",
         "sentence_reading": "かれはゆだんをして、しっぱいしました。",
-        "translation": "他（粗心）後失敗了。"
+        "translation": "他（粗心）後失敗了。",
+        "ruby_html": "<ruby>彼<rt>かれ</rt></ruby>は<ruby class=\"tw\">油断<rt>ゆだん</rt></ruby>をして、<ruby>失敗<rt>しっぱい</rt></ruby>しました。"
       },
       {
         "sentence": "油断な人に注意してください。",
         "sentence_reading": "ゆだんなひとにちゅういしてください。",
-        "translation": "請注意（粗心的）人。"
+        "translation": "請注意（粗心的）人。",
+        "ruby_html": "<ruby class=\"tw\">油断<rt>ゆだん</rt></ruby>な<ruby>人<rt>ひと</rt></ruby>に<ruby>注意<rt>ちゅうい</rt></ruby>してください。"
       },
       {
         "sentence": "彼女は油断な性格です。",
         "sentence_reading": "かのじょはゆだんなせいかくです。",
-        "translation": "她是（粗心的）性格。"
+        "translation": "她是（粗心的）性格。",
+        "ruby_html": "<ruby>彼女<rt>かのじょ</rt></ruby>は<ruby class=\"tw\">油断<rt>ゆだん</rt></ruby>な<ruby>性格<rt>せいかく</rt></ruby>です。"
       }
     ],
     "correct_index": 0,
