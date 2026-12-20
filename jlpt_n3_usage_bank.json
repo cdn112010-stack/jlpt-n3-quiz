@@ -181,7 +181,7 @@
         "sentence": "映画が済ませて、友達と帰りました。",
         "sentence_reading": "えいががすませて、ともだちとかえりました。",
         "translation": "電影（結束）後和朋友回去了。",
-        "ruby_html": "<ruby>映画<rt>えい</rt></ruby>が<ruby class=\"tw\">済<rt>がす</rt></ruby><span class=\"tw\">ま</span><span class=\"tw\">せ</span><span class=\"tw\">て</span>、<ruby>友達<rt></rt></ruby>と<ruby>帰<rt>もだちとかえ</rt></ruby>りました。"
+        "ruby_html": "<ruby>映画<rt>えいが</rt></ruby>が<ruby class=\"tw\">済<rt>す</rt></ruby><span class=\"tw\">ま</span><span class=\"tw\">せ</span><span class=\"tw\">て</span>、<ruby>友達<rt>ともだち</rt></ruby>と<ruby>帰<rt>かえ</rt></ruby>りました。"
       },
       {
         "sentence": "壊れた時計を済ませて、また使えました。",
@@ -228,7 +228,7 @@
         "sentence": "手紙が友達に届けて、とても喜ばれました。",
         "sentence_reading": "てがみがともだちにとどけて、とてもよろこばれました。",
         "translation": "信（送到）朋友那裡，讓他很開心。",
-        "ruby_html": "<ruby>手紙<rt>て</rt></ruby>が<ruby>友達<rt>みがともだち</rt></ruby>に<ruby class=\"tw\">届<rt>とど</rt></ruby><span class=\"tw\">け</span><span class=\"tw\">て</span>、とても<ruby>喜<rt>よろこ</rt></ruby>ばれました。"
+        "ruby_html": "<ruby>手紙<rt>てがみ</rt></ruby>が<ruby>友達<rt>ともだち</rt></ruby>に<ruby class=\"tw\">届<rt>とど</rt></ruby><span class=\"tw\">け</span><span class=\"tw\">て</span>、とても<ruby>喜<rt>よろこ</rt></ruby>ばれました。"
       },
       {
         "sentence": "締切なので、メールで資料を届けてください。",
@@ -505,7 +505,7 @@
         "sentence": "試験が片付いて、友達と遊びました。",
         "sentence_reading": "しけんがかたづいて、ともだちとあそびました。",
         "translation": "考試（結束）後和朋友玩了。",
-        "ruby_html": "<ruby>試験<rt>しけん</rt></ruby>が<ruby class=\"tw\">片付<rt>かたづ</rt></ruby><span class=\"tw\">い</span><span class=\"tw\">て</span>、<ruby>友達<rt></rt></ruby>と<ruby>遊<rt>もだちとあそ</rt></ruby>びました。"
+        "ruby_html": "<ruby>試験<rt>しけん</rt></ruby>が<ruby class=\"tw\">片付<rt>かたづ</rt></ruby><span class=\"tw\">い</span><span class=\"tw\">て</span>、<ruby>友達<rt>ともだち</rt></ruby>と<ruby>遊<rt>あそ</rt></ruby>びました。"
       }
     ],
     "correct_index": 0,
@@ -864,7 +864,7 @@
         "sentence": "彼の話は怪しい、と信じませんでした。",
         "sentence_reading": "かれのはなしはあやしい、としんじませんでした。",
         "translation": "他的話（可疑），所以不相信。",
-        "ruby_html": "<ruby>彼<rt>かれ</rt></ruby>の<ruby>話<rt></rt></ruby>は<ruby class=\"tw\">怪<rt>なしはあや</rt></ruby><span class=\"tw\">し</span><span class=\"tw\">い</span>、と<ruby>信<rt>しん</rt></ruby>じませんでした。"
+        "ruby_html": "<ruby>彼<rt>かれ</rt></ruby>の<ruby>話<rt>はなし</rt></ruby>は<ruby class=\"tw\">怪<rt>あや</rt></ruby><span class=\"tw\">し</span><span class=\"tw\">い</span>、と<ruby>信<rt>しん</rt></ruby>じませんでした。"
       },
       {
         "sentence": "彼女は怪しい、と怒り出しました。",
@@ -917,7 +917,7 @@
         "sentence": "祖母が亡くなって、悔しい日々が続いています。",
         "sentence_reading": "そぼがなくなって、くやしいひびがつづいています。",
         "translation": "祖母過世後，（不甘）的日子持續著。",
-        "ruby_html": "<ruby>祖母<rt>そぼ</rt></ruby>が<ruby>亡<rt>な</rt></ruby>くなって、<ruby class=\"tw\">悔<rt>くや</rt></ruby><span class=\"tw\">し</span><span class=\"tw\">い</span><ruby>日<rt>ひびがつづいています</rt></ruby>々が<ruby>続<rt></rt></ruby>いています。"
+        "ruby_html": "<ruby>祖母<rt>そぼ</rt></ruby>が<ruby>亡<rt>な</rt></ruby>くなって、<ruby class=\"tw\">悔<rt>くや</rt></ruby><span class=\"tw\">し</span><span class=\"tw\">い</span><ruby>日々<rt>ひび</rt></ruby>が<ruby>続<rt>つづ</rt></ruby>いています。"
       },
       {
         "sentence": "彼は悔しいを感じて、泣きました。",
@@ -1804,33 +1804,33 @@
   {
     "id": 35,
     "target": "工夫",
-    "reading": "こうふ",
+    "reading": "くふう",
     "pos": "名詞",
     "difficulty": "難",
     "options": [
       {
         "sentence": "彼女は料理に工夫を凝らして、おいしく作りました。",
-        "sentence_reading": "かのじょはりょうりにこうふをこらして、おいしくつくりました。",
+        "sentence_reading": "かのじょはりょうりにくふうをこらして、おいしくつくりました。",
         "translation": "她在料理上費盡巧思，做得很好吃。",
-        "ruby_html": "<ruby>彼女<rt>かのじょ</rt></ruby>は<ruby>料理<rt>りょうり</rt></ruby>に<ruby class=\"tw\">工夫<rt>こうふ</rt></ruby>を<ruby>凝<rt>こ</rt></ruby>らして、おいしく<ruby>作<rt>つく</rt></ruby>りました。"
+        "ruby_html": "<ruby>彼女<rt>かのじょ</rt></ruby>は<ruby>料理<rt>りょうり</rt></ruby>に<ruby class=\"tw\">工夫<rt>くふう</rt></ruby>を<ruby>凝<rt>こ</rt></ruby>らして、おいしく<ruby>作<rt>つく</rt></ruby>りました。"
       },
       {
         "sentence": "彼は工夫な方法を試しました。",
-        "sentence_reading": "かれはこうふなほうほうをためしました。",
+        "sentence_reading": "かれはくふうなほうほうをためしました。",
         "translation": "他嘗試了（工夫的）方法。",
-        "ruby_html": "<ruby>彼<rt>かれ</rt></ruby>は<ruby class=\"tw\">工夫<rt>こうふ</rt></ruby>な<ruby>方法<rt>ほうほう</rt></ruby>を<ruby>試<rt>ため</rt></ruby>しました。"
+        "ruby_html": "<ruby>彼<rt>かれ</rt></ruby>は<ruby class=\"tw\">工夫<rt>くふう</rt></ruby>な<ruby>方法<rt>ほうほう</rt></ruby>を<ruby>試<rt>ため</rt></ruby>しました。"
       },
       {
         "sentence": "道に工夫して、歩きやすくしました。",
-        "sentence_reading": "みちにこうふして、あるきやすくしました。",
+        "sentence_reading": "みちにくふうして、あるきやすくしました。",
         "translation": "對道路（費心思）變得好走。",
-        "ruby_html": "<ruby>道<rt>みち</rt></ruby>に<ruby class=\"tw\">工夫<rt>こうふ</rt></ruby>して、<ruby>歩<rt>ある</rt></ruby>きやすくしました。"
+        "ruby_html": "<ruby>道<rt>みち</rt></ruby>に<ruby class=\"tw\">工夫<rt>くふう</rt></ruby>して、<ruby>歩<rt>ある</rt></ruby>きやすくしました。"
       },
       {
         "sentence": "彼女は工夫を披露して、皆を驚かせました。",
-        "sentence_reading": "かのじょはこうふをひろうして、みなをおどろかせました。",
+        "sentence_reading": "かのじょはくふうをひろうして、みなをおどろかせました。",
         "translation": "她展示了（巧思），讓大家驚訝。",
-        "ruby_html": "<ruby>彼女<rt>かのじょ</rt></ruby>は<ruby class=\"tw\">工夫<rt>こうふ</rt></ruby>を<ruby>披露<rt>ひろう</rt></ruby>して、<ruby>皆<rt>みな</rt></ruby>を<ruby>驚<rt>おどろ</rt></ruby>かせました。"
+        "ruby_html": "<ruby>彼女<rt>かのじょ</rt></ruby>は<ruby class=\"tw\">工夫<rt>くふう</rt></ruby>を<ruby>披露<rt>ひろう</rt></ruby>して、<ruby>皆<rt>みな</rt></ruby>を<ruby>驚<rt>おどろ</rt></ruby>かせました。"
       }
     ],
     "correct_index": 0,
