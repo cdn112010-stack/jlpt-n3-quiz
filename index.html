@@ -3,112 +3,337 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>JLPT N3 問題 5（用法）練習系統</title>
+<title>JLPT N3 問題 5（用法）練習</title>
 <style>
   * { box-sizing: border-box; }
   html, body {
     margin: 0; padding: 0;
     font-family: "Noto Serif JP", "Noto Sans JP", "Yu Mincho", "Microsoft JhengHei", "PingFang TC", serif;
     color: #2c3e50; min-height: 100vh; -webkit-text-size-adjust: 100%;
-    background: #f6efe4;
+    background: #f7f3ea;
   }
+
+  /* ===== 和風慶典背景：低對比、清爽柔和 ===== */
   .bg {
-    position: fixed; inset: 0; z-index: -3; pointer-events: none;
+    position: fixed; inset: 0; z-index: -4; pointer-events: none;
     background:
-      radial-gradient(ellipse at 12% 15%, rgba(255,183,197,.55) 0%, transparent 40%),
-      radial-gradient(ellipse at 88% 10%, rgba(255,218,185,.50) 0%, transparent 36%),
-      radial-gradient(ellipse at 50% 95%, rgba(212,175,55,.28) 0%, transparent 48%),
-      #f6efe4;
+      radial-gradient(ellipse at 14% 12%, rgba(255, 205, 214, .30) 0%, transparent 42%),
+      radial-gradient(ellipse at 86% 10%, rgba(203, 224, 240, .28) 0%, transparent 40%),
+      radial-gradient(ellipse at 50% 96%, rgba(240, 220, 175, .22) 0%, transparent 48%),
+      #f7f3ea;
   }
+  /* 和紙纖維 */
+  .bg::before {
+    content: ""; position: absolute; inset: 0; opacity: .35;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.07'/%3E%3C/svg%3E");
+  }
+  /* 麻葉紋（.asanoha）淡雅點綴 */
+  .asanoha {
+    position: fixed; inset: 0; z-index: -3; pointer-events: none; opacity: .15;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='60' viewBox='0 0 60 60'%3E%3Cg fill='none' stroke='%23a68a64' stroke-width='1'%3E%3Cpath d='M30 0 L30 60 M0 30 L60 30 M0 0 L60 60 M60 0 L0 60'/%3E%3Cpath d='M30 0 L15 15 L30 30 L45 15 Z M30 30 L15 45 L30 60 L45 45 Z M0 30 L15 15 L30 30 L15 45 Z M30 30 L45 15 L60 30 L45 45 Z'/%3E%3C/g%3E%3C/svg%3E");
+  }
+  /* 青海波（底部） */
   .seigaiha {
-    position: fixed; left: 0; right: 0; bottom: 0; height: 200px; z-index: -2; opacity: .7;
-    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='60' viewBox='0 0 120 60'%3E%3Cg fill='none' stroke='%23b0c4de' stroke-width='1.5' opacity='0.5'%3E%3Cpath d='M0 60 A60 60 0 0 1 120 60'/%3E%3Cpath d='M0 60 A45 45 0 0 1 90 60'/%3E%3Cpath d='M30 60 A45 45 0 0 1 120 60'/%3E%3C/g%3E%3C/svg%3E");
+    position: fixed; left: 0; right: 0; bottom: 0; height: 210px; z-index: -3; opacity: .52;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='60' viewBox='0 0 120 60'%3E%3Cg fill='none' stroke='%238fb3cc' stroke-width='1.4'%3E%3Cpath d='M0 60 A60 60 0 0 1 120 60'/%3E%3Cpath d='M0 60 A45 45 0 0 1 90 60'/%3E%3Cpath d='M30 60 A45 45 0 0 1 120 60'/%3E%3Cpath d='M0 60 A30 30 0 0 1 60 60'/%3E%3Cpath d='M60 60 A30 30 0 0 1 120 60'/%3E%3C/g%3E%3C/svg%3E");
     background-repeat: repeat-x;
   }
-  .frame {
-    position: fixed; inset: 0; border: 10px solid transparent; z-index: -1; pointer-events: none; opacity: .5;
-    border-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='100' height='100'%3E%3Cpath d='M0 0 L100 0 L100 100 L0 100 Z' fill='none' stroke='%23d4af37' stroke-width='3'/%3E%3C/svg%3E") 30 stretch;
+  /* 富士山剪影 */
+  .fuji { position: fixed; left: 50%; bottom: 90px; transform: translateX(-50%); width: 460px; max-width: 78vw; z-index: -2; opacity: .18; pointer-events: none; }
+  /* 鳥居剪影（左上） */
+  .torii { position: fixed; left: 3%; top: 38px; width: 120px; z-index: -2; opacity: .16; pointer-events: none; }
+  /* 祭典燈籠（右上） */
+  .lantern { position: fixed; right: 3.5%; top: 26px; width: 66px; z-index: -2; opacity: .26; pointer-events: none; }
+  /* 花火（右下淡雅） */
+  .hanabi { position: fixed; right: 5%; bottom: 40px; width: 165px; z-index: -2; opacity: .20; pointer-events: none; }
+  /* 飄落櫻花（低密度、低透明度） */
+  .petal { position: fixed; top: -24px; color: #efb8c3; font-size: 15px; z-index: -1; pointer-events: none; animation: fall linear infinite; opacity: .58; }
+  @keyframes fall {
+    0% { transform: translateY(-24px) rotate(0deg); opacity: 0; }
+    12% { opacity: .58; } 88% { opacity: .58; }
+    100% { transform: translateY(104vh) rotate(320deg); opacity: 0; }
   }
-  .container { max-width: 900px; margin: 0 auto; padding: 22px 20px 100px; }
-  header { text-align: center; margin-bottom: 20px; }
-  header h1 { font-size: clamp(1.7rem,5vw,2.3rem); color: #8b0000; margin: 0; letter-spacing: 2px; }
-  header p { color: #8b6b52; font-size: .92rem; margin: 6px 0 0; }
-  .toolbar { display: flex; justify-content: center; gap: 10px; flex-wrap: wrap; margin-bottom: 20px; }
-  button { font-family: inherit; font-weight: bold; cursor: pointer; border-radius: 6px; min-height: 44px; padding: 10px 18px; font-size: .92rem; border: 2px solid #8b4513; background: rgba(255,255,255,.9); color: #8b4513; }
-  button:hover { opacity: .88; }
-  .btn-primary { background: #8b0000; color: #fff; border-color: #8b0000; }
-  .btn-kana { background: #ebf5fb; color: #1a5276; border-color: #1a5276; }
-  .btn-submit { background: #8b0000; color: #fff; border-color: #8b0000; flex: 1; }
-  .btn-submit:disabled { opacity: .5; cursor: not-allowed; }
-  .status { text-align: center; color: #8b4513; font-size: .9rem; margin-bottom: 18px; }
+  /* 答題卡片和風角落裝飾（不干擾例句） */
+  .quiz-card::before {
+    content: ""; position: absolute; top: 0; left: 0; right: 0; height: 4px;
+    background: linear-gradient(90deg, #d9b48a 0%, #e8c9c9 35%, #bcd3e2 70%, #d9b48a 100%);
+    opacity: .75;
+  }
+  .quiz-card::after {
+    content: "❀"; position: absolute; top: 12px; right: 16px;
+    color: #d8a6b0; font-size: 1.35rem; opacity: .55; pointer-events: none;
+  }
 
+  .container { max-width: 900px; margin: 0 auto; padding: 24px 20px 100px; }
+
+  /* ===== 頂部導覽 ===== */
+  .nav {
+    display: flex; align-items: center; justify-content: space-between; gap: 10px;
+    flex-wrap: wrap; margin-bottom: 22px;
+  }
+  .brand { display: flex; align-items: center; gap: 10px; cursor: pointer; }
+  .seal {
+    display: inline-flex; align-items: center; justify-content: center;
+    width: 34px; height: 34px; background: #9b3030; color: #fff;
+    border-radius: 4px; font-weight: bold; font-size: 1rem;
+  }
+  .brand-txt { font-size: 1.1rem; font-weight: bold; color: #7f2b2b; letter-spacing: 1px; }
+  .nav-btns { display: flex; gap: 8px; flex-wrap: wrap; }
+  button {
+    font-family: inherit; font-weight: bold; cursor: pointer;
+    border-radius: 8px; min-height: 44px; padding: 9px 16px; font-size: .9rem;
+    border: 1.5px solid #c7b293; background: rgba(255,255,255,.88); color: #6b4f35;
+    transition: background .18s, border-color .18s;
+  }
+  button:hover { background: #fff; border-color: #9b3030; }
+  .btn-primary { background: #9b3030; color: #fff; border-color: #9b3030; }
+  .btn-primary:hover { background: #822626; }
+  .btn-kana { background: rgba(235, 245, 251, .92); color: #2b647f; border-color: #9cc2d6; }
+  .count-pill { background: #9b3030; color: #fff; padding: 1px 8px; border-radius: 10px; font-size: .8rem; margin-left: 5px; }
+
+  /* ===== 首頁 ===== */
+  .home-hero {
+    text-align: center; background: rgba(255,255,255,.86);
+    border: 1.5px solid #dfd2bc; border-radius: 16px;
+    padding: clamp(26px, 5vw, 46px) 22px; margin-bottom: 26px;
+    box-shadow: 0 6px 20px rgba(120, 90, 60, .06);
+  }
+  .home-hero .ornament { color: #c49a6c; letter-spacing: 10px; font-size: 1.2rem; margin-bottom: 10px; }
+  .home-hero h1 { font-size: clamp(1.8rem, 5vw, 2.5rem); color: #7f2b2b; margin: 0; letter-spacing: 3px; }
+  .home-hero p { color: #7a6a56; margin: 10px 0 0; font-size: .96rem; line-height: 1.7; }
+  .home-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 18px; }
+  .home-card {
+    text-align: left; background: rgba(255,255,255,.92);
+    border: 1.5px solid #dfd2bc; border-radius: 14px;
+    padding: 22px; cursor: pointer; font-family: inherit; color: #2c3e50;
+    box-shadow: 0 4px 14px rgba(120, 90, 60, .06); transition: all .2s;
+    min-height: 46px;
+  }
+  .home-card:hover { border-color: #9b3030; background: #fff; transform: translateY(-2px); }
+  .hc-icon { font-size: 1.6rem; margin-bottom: 8px; display: block; }
+  .hc-title { font-size: 1.15rem; font-weight: bold; color: #7f2b2b; margin-bottom: 6px; }
+  .hc-desc { font-size: .88rem; color: #756757; line-height: 1.65; }
+  .hc-meta { margin-top: 12px; font-size: .8rem; color: #9a7d5c; border-top: 1px solid #eadfce; padding-top: 9px; }
+
+  /* ===== 題目卡片（乾淨純白、低干擾） ===== */
+  .status { text-align: center; color: #8a6f52; font-size: .88rem; margin-bottom: 16px; }
   .quiz-card {
-    background: rgba(255,255,255,.94); border: 2px solid #c19a6b; border-radius: 12px;
-    padding: clamp(14px,3vw,22px); margin-bottom: 20px;
-    box-shadow: 0 6px 14px rgba(120,80,40,.12);
+    background: rgba(255,255,255,.96); border: 1.5px solid #e0d5c2; border-radius: 12px;
+    padding: clamp(14px, 3vw, 22px); margin-bottom: 18px;
+    box-shadow: 0 3px 12px rgba(120, 90, 60, .05);
   }
-  .quiz-num { display: inline-block; background: #8b0000; color: #fff; padding: 4px 12px; border-radius: 20px; font-size: .85rem; font-weight: bold; margin-bottom: 10px; }
-  .target { font-size: clamp(1.5rem,5vw,1.9rem); color: #8b0000; font-weight: bold; }
-  .target-reading { font-size: 1rem; color: #d2691e; margin-left: 8px; font-style: normal; }
-  .target-pos { font-size: .8rem; background: #f5e6d3; color: #8b4513; padding: 2px 8px; border-radius: 4px; margin-left: 8px; }
-  .instruction { font-size: .95rem; color: #444; margin: 12px 0; line-height: 1.6; }
+  .quiz-num { display: inline-block; background: #9b3030; color: #fff; padding: 4px 12px; border-radius: 18px; font-size: .82rem; font-weight: bold; margin-bottom: 10px; }
+  .target { font-size: clamp(1.45rem, 5vw, 1.85rem); color: #7f2b2b; font-weight: bold; }
+  .target-reading { font-size: 1rem; color: #c07b3a; margin-left: 8px; font-style: normal; }
+  .target-pos { font-size: .8rem; background: #f3ebde; color: #8a6b4b; padding: 2px 9px; border-radius: 4px; margin-left: 8px; }
+  .instruction { font-size: .93rem; color: #5b5145; margin: 12px 0; line-height: 1.6; }
   .options label {
-    display: flex; align-items: flex-start; background: #fff; border: 1.5px solid #dcc5a3;
+    display: flex; align-items: flex-start; background: #fff; border: 1.5px solid #e5dccb;
     border-radius: 8px; padding: 10px 12px; margin: 7px 0; cursor: pointer;
-    line-height: 1.6; font-size: clamp(.92rem,2.7vw,1rem); min-height: 46px;
+    line-height: 1.75; font-size: clamp(.92rem, 2.7vw, 1rem); min-height: 46px;
   }
-  .options label:hover { border-color: #8b0000; background: #fff8e8; }
-  .options input[type="radio"] { margin-right: 10px; margin-top: 4px; accent-color: #8b0000; width: 18px; height: 18px; flex-shrink: 0; }
-  .kana-line { font-size: .85rem; color: #b9770e; background: #fff9ec; border-left: 3px solid #d4af37; padding: 4px 10px; margin: 2px 0 8px 28px; display: none; word-break: break-word; }
+  .options label:hover { border-color: #b76b6b; background: #fffaf7; }
+  .options input[type="radio"] { margin-right: 10px; margin-top: 5px; accent-color: #9b3030; width: 18px; height: 18px; flex-shrink: 0; }
+  /* 目標詞底線：清楚但不刺眼 */
+  .target-word-underline {
+    text-decoration: underline;
+    text-decoration-color: #2f6f9f;
+    text-decoration-thickness: 2px;
+    text-underline-offset: 4px;
+    font-weight: 600;
+  }
+  .kana-line {
+    font-size: .85rem; color: #a9712f; background: #fffaf0;
+    border-left: 3px solid #e6c896; padding: 5px 10px; margin: 2px 0 8px 28px;
+    display: none; word-break: break-word; line-height: 1.6;
+  }
   .kana-line.show { display: block; }
-  .btn-row { display: flex; gap: 10px; margin-top: 14px; flex-wrap: wrap; }
-  .btn-row button { flex: 1; min-width: 130px; }
+  .btn-row { display: flex; gap: 9px; margin-top: 14px; flex-wrap: wrap; }
+  .btn-row button { flex: 1; min-width: 120px; }
 
-  .result { margin-top: 14px; padding: 14px; background: #fdf6e3; border: 2px solid #dcc5a3; border-radius: 10px; display: none; }
-  .verdict { font-size: 1.2rem; font-weight: bold; margin-bottom: 10px; }
-  .ok { color: #1e8449; } .ng { color: #c0392b; }
-  .core { background: #fff; border-left: 5px solid #8b4513; padding: 10px 12px; margin: 8px 0; line-height: 1.7; font-size: .94rem; }
-  .opt-detail { background: #fff; border: 1px solid #dcc5a3; border-radius: 8px; padding: 10px 12px; margin: 8px 0; font-size: .92rem; line-height: 1.65; }
+  .result { margin-top: 14px; padding: 14px; background: #fdfaf3; border: 1.5px solid #e5dccb; border-radius: 10px; display: none; }
+  .verdict { font-size: 1.15rem; font-weight: bold; margin-bottom: 10px; }
+  .ok { color: #27744a; } .ng { color: #a73d3d; }
+  .core { background: #fff; border-left: 4px solid #b58f63; padding: 10px 12px; margin: 8px 0; line-height: 1.75; font-size: .93rem; }
+  .opt-detail { background: #fff; border: 1px solid #e5dccb; border-radius: 8px; padding: 10px 12px; margin: 8px 0; font-size: .91rem; line-height: 1.7; }
   .opt-head { display: flex; justify-content: space-between; font-weight: bold; margin-bottom: 5px; flex-wrap: wrap; gap: 6px; }
-  .opt-kana { color: #b9770e; font-size: .85rem; margin: 3px 0; }
-  .opt-trans { color: #34495e; margin: 3px 0; }
+  .opt-kana { color: #a9712f; font-size: .85rem; margin: 3px 0; }
+  .opt-trans { color: #4b5a68; margin: 3px 0; }
   .opt-reason { margin-top: 5px; }
-  .score-banner { text-align: center; font-size: 1.35rem; font-weight: bold; padding: 16px; border-radius: 10px; margin: 20px 0; display: none; }
-  .score-good { background: #d4edda; color: #155724; border: 2px solid #28a745; }
-  .score-bad { background: #f8d7da; color: #721c24; border: 2px solid #dc3545; }
+  .score-banner { text-align: center; font-size: 1.3rem; font-weight: bold; padding: 16px; border-radius: 10px; margin: 20px 0; display: none; }
+  .score-good { background: #e6f4ea; color: #20663f; border: 1.5px solid #8fc7a3; }
+  .score-bad { background: #fbeaea; color: #8f3535; border: 1.5px solid #dca4a4; }
+
+  /* ===== 錯題本 ===== */
+  .wrong-item {
+    background: rgba(255,255,255,.96); border: 1.5px solid #e0d5c2;
+    border-radius: 12px; padding: 16px; margin-bottom: 14px;
+  }
+  .wi-head { display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap; margin-bottom: 10px; }
+  .wi-target { font-size: 1.2rem; font-weight: bold; color: #7f2b2b; }
+  .wi-meta { font-size: .86rem; color: #6b5c4a; margin-bottom: 8px; }
+  .wrong-empty { text-align: center; padding: 46px 20px; background: rgba(255,255,255,.86); border: 1.5px solid #e0d5c2; border-radius: 12px; color: #8a6f52; line-height: 1.8; }
+  .hidden { display: none !important; }
+
   @media (max-width: 600px) {
-    .container { padding: 14px 10px 80px; }
-    .btn-row button { flex: 1 1 100%; }
+    .container { padding: 14px 10px 70px; }
+    .nav { justify-content: center; }
+    .btn-row button, .home-card { flex: 1 1 100%; }
     .kana-line { margin-left: 0; }
+    .fuji, .torii, .lantern, .hanabi { opacity: .12; }
+    .quiz-card::after { font-size: 1.1rem; }
   }
 </style>
 </head>
 <body>
-<div class="bg"></div><div class="seigaiha"></div><div class="frame"></div>
+
+<div class="bg"></div><div class="asanoha"></div><div class="seigaiha"></div>
+
+<!-- 富士山 -->
+<svg class="fuji" viewBox="0 0 420 160" xmlns="http://www.w3.org/2000/svg">
+  <path d="M20 150 L170 30 Q200 8 230 30 L380 150 Z" fill="#8b5a5a"/>
+  <path d="M158 52 Q200 20 242 52 L222 42 Q200 28 178 42 Z" fill="#fff"/>
+</svg>
+<!-- 鳥居 -->
+<svg class="torii" viewBox="0 0 100 120" xmlns="http://www.w3.org/2000/svg">
+  <path d="M5 15 Q50 5 95 15 L95 25 Q50 16 5 25 Z" fill="#a54a4a"/>
+  <rect x="12" y="30" width="76" height="8" fill="#a54a4a"/>
+  <rect x="20" y="30" width="10" height="90" fill="#a54a4a"/>
+  <rect x="70" y="30" width="10" height="90" fill="#a54a4a"/>
+</svg>
+<!-- 祭典燈籠 -->
+<svg class="lantern" viewBox="0 0 60 100" xmlns="http://www.w3.org/2000/svg">
+  <rect x="24" y="5" width="12" height="6" fill="#8a6b4b"/>
+  <ellipse cx="30" cy="45" rx="22" ry="34" fill="#f0b8b0" stroke="#b56a62" stroke-width="2"/>
+  <path d="M10 35 Q30 40 50 35 M8 45 Q30 50 52 45 M10 55 Q30 60 50 55" fill="none" stroke="#c9857c" stroke-width="1.5"/>
+  <rect x="24" y="79" width="12" height="6" fill="#8a6b4b"/>
+  <line x1="30" y1="85" x2="30" y2="96" stroke="#8a6b4b" stroke-width="2"/>
+</svg>
+<!-- 花火 -->
+<svg class="hanabi" viewBox="0 0 150 150" xmlns="http://www.w3.org/2000/svg">
+  <g stroke="#c9a36a" stroke-width="1.5" fill="none" stroke-linecap="round">
+    <path d="M75 75 L75 15 M75 75 L117 33 M75 75 L135 75 M75 75 L117 117 M75 75 L75 135 M75 75 L33 117 M75 75 L15 75 M75 75 L33 33"/>
+    <path d="M75 75 L95 22 M75 75 L128 55 M75 75 L128 95 M75 75 L95 128 M75 75 L55 128 M75 75 L22 95 M75 75 L22 55 M75 75 L55 22" stroke-width="1"/>
+  </g>
+  <circle cx="75" cy="75" r="4" fill="#d9b47e"/>
+</svg>
+
 <div class="container">
-  <header>
-    <h1>JLPT N3 問題 5（用法）</h1>
-    <p>有下列詞語的用法題，請從 1・2・3・4 中選出最自然正確的一句</p>
-  </header>
-  <div class="toolbar">
-    <button class="btn-primary" id="btn-next-round">🔄 重新開始（換新 5 題）</button>
-    <button class="btn-kana" id="btn-kana-all">👁 顯示全部假名</button>
+
+  <!-- 全域導覽列 -->
+  <div class="nav">
+    <div class="brand" onclick="showScreen('home')">
+      <span class="seal">問5</span><span class="brand-txt">JLPT N3 問題 5（用法）</span>
+    </div>
+    <div class="nav-btns" id="nav-btns"></div>
   </div>
-  <div class="status" id="status">載入題庫中…</div>
-  <div id="quiz-container"></div>
-  <div id="score-banner" class="score-banner"></div>
+
+  <!-- 首頁 -->
+  <div id="screen-home">
+    <div class="home-hero">
+      <div class="ornament">✿ ❀ ✿</div>
+      <h1>JLPT N3 問題 5（用法）</h1>
+      <p>次の言葉の使い方として最もよいものを、1・2・3・4から一つ選びなさい。</p>
+    </div>
+    <div class="home-grid">
+      <button class="home-card" onclick="startRound()">
+        <span class="hc-icon">📝</span>
+        <div class="hc-title">N3 問題五（用法）</div>
+        <div class="hc-desc">開始每次 5 題的答題回合，例句附可切換假名、目標詞底線，送出後即時顯示完整解析。</div>
+        <div class="hc-meta">題庫 200 題 ・ 每次 5 題 ・ 可任意順序作答</div>
+      </button>
+      <button class="home-card" onclick="openWrongBook()">
+        <span class="hc-icon">📕</span>
+        <div class="hc-title">錯題本<span class="count-pill" id="home-wrong-count">0</span></div>
+        <div class="hc-desc">查看答錯題目的目標單字、錯誤選項、正確答案、假名標註與完整解析，並可重新練習。</div>
+        <div class="hc-meta">待複習錯題：<span id="home-wrong-meta">0</span> 題 ・ 儲存於瀏覽器</div>
+      </button>
+    </div>
+  </div>
+
+  <!-- 答題頁 -->
+  <div id="screen-quiz" class="hidden">
+    <div class="status" id="quiz-status"></div>
+    <div id="quiz-container"></div>
+    <div id="score-banner" class="score-banner"></div>
+  </div>
+
+  <!-- 錯題本頁 -->
+  <div id="screen-wrong" class="hidden">
+    <div class="status" id="wrong-status"></div>
+    <div id="wrong-container"></div>
+  </div>
+
 </div>
 
 <script>
 const BANK_PATH = 'n3_usage_bank.json';
-const STORAGE_KEY = 'jlpt_n3_200_used';
+const WRONG_KEY = 'jlpt_n3_wrong_200';
+const USED_KEY  = 'jlpt_n3_used_200';
 const QUIZ_SIZE = 5;
 
 let bank = [], currentQuiz = [], graded = {}, answers = {}, kanaShown = {};
+let wrongPractice = false;
+let screen = 'home';
 
-function getUsed() { try { return JSON.parse(localStorage.getItem(STORAGE_KEY) || '[]'); } catch (e) { return []; } }
-function saveUsed(ids) { localStorage.setItem(STORAGE_KEY, JSON.stringify(ids)); }
+/* ---------- localStorage ---------- */
+function getWrong() { try { return JSON.parse(localStorage.getItem(WRONG_KEY) || '[]'); } catch (e) { return []; } }
+function saveWrong(list) { localStorage.setItem(WRONG_KEY, JSON.stringify(list)); updateCounts(); }
+function getUsed() { try { return JSON.parse(localStorage.getItem(USED_KEY) || '[]'); } catch (e) { return []; } }
+function saveUsed(ids) { localStorage.setItem(USED_KEY, JSON.stringify(ids)); }
+function updateCounts() {
+  const n = getWrong().length;
+  const hc = document.getElementById('home-wrong-count');
+  const hm = document.getElementById('home-wrong-meta');
+  const nv = document.getElementById('nav-wrong-count');
+  if (hc) hc.textContent = n;
+  if (hm) hm.textContent = n;
+  if (nv) nv.textContent = n;
+}
 
+function addWrong(q, userAns) {
+  const list = getWrong();
+  const idx = list.findIndex(x => x.id === q.id);
+  const entry = { id: q.id, userAns: userAns, ts: Date.now() };
+  if (idx >= 0) list[idx] = entry; else list.push(entry);
+  saveWrong(list);
+}
+function removeWrong(id) { saveWrong(getWrong().filter(x => x.id !== id)); }
+
+/* ---------- 畫面切換 ---------- */
+function renderNav() {
+  const b = document.getElementById('nav-btns');
+  let html = '';
+  if (screen !== 'home') html += '<button onclick="showScreen(\'home\')">← 返回首頁</button>';
+  html += '<button onclick="openWrongBook()">📕 錯題本<span class="count-pill" id="nav-wrong-count">' + getWrong().length + '</span></button>';
+  if (screen === 'quiz') {
+    html += '<button class="btn-kana" id="nav-kana-all" onclick="toggleKanaAll()">👁 顯示全部假名</button>';
+    html += '<button onclick="nextRound()">🔄 重新出一輪</button>';
+  }
+  if (screen === 'wrong') html += '<button class="btn-primary" onclick="practiceWrong()">✏️ 重新練習錯題</button>';
+  b.innerHTML = html;
+}
+
+function showScreen(name) {
+  screen = name;
+  ['home','quiz','wrong'].forEach(s => document.getElementById('screen-' + s).classList.toggle('hidden', s !== name));
+  renderNav();
+  updateCounts();
+  if (name === 'wrong') renderWrongBook();
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+
+/* ---------- 例句渲染（含目標詞底線） ---------- */
+function markedSentence(o) {
+  const s = o.sentence;
+  const sp = o.target_span;
+  if (!sp || sp.start < 0 || sp.end > s.length) return s;
+  return s.slice(0, sp.start) +
+    '<span class="target-word-underline">' + s.slice(sp.start, sp.end) + '</span>' +
+    s.slice(sp.end);
+}
+
+/* ---------- 抽題 ---------- */
 function pickQuiz() {
   const used = getUsed();
   let available = bank.filter(q => !used.includes(q.id));
@@ -118,19 +343,42 @@ function pickQuiz() {
   return chosen;
 }
 
-function render() {
+function startRound() {
+  wrongPractice = false;
+  currentQuiz = pickQuiz();
+  renderQuiz('[假名已隱藏]　N3 問題五（用法）・每次 5 題');
+  showScreen('quiz');
+}
+
+function nextRound() {
+  wrongPractice = false;
+  currentQuiz = pickQuiz();
+  renderQuiz('[假名已隱藏]　已練習 ' + getUsed().length + ' / ' + bank.length + ' 題');
+  showScreen('quiz');
+}
+
+function practiceWrong() {
+  const list = getWrong();
+  if (!list.length) { alert('錯題本目前是空的！'); return; }
+  wrongPractice = true;
+  currentQuiz = list.map(x => bank.find(q => q.id === x.id)).filter(Boolean).slice(0, 12);
+  renderQuiz('[假名已隱藏]　錯題重新練習・共 ' + currentQuiz.length + ' 題');
+  showScreen('quiz');
+}
+
+function renderQuiz(statusText) {
   const box = document.getElementById('quiz-container');
   box.innerHTML = '';
   graded = {}; answers = {}; kanaShown = {};
   document.getElementById('score-banner').style.display = 'none';
-  document.getElementById('btn-kana-all').textContent = '👁 顯示全部假名';
+  document.getElementById('quiz-status').textContent = statusText;
 
   currentQuiz.forEach((q, idx) => {
     const card = document.createElement('div');
     card.className = 'quiz-card';
     card.id = 'card-' + idx;
     const opts = q.options.map((o, oi) => `
-      <label><input type="radio" name="q${idx}" value="${oi+1}"><span>${oi+1}. ${o.sentence}</span></label>
+      <label><input type="radio" name="q${idx}" value="${oi+1}"><span>${oi+1}. ${markedSentence(o)}</span></label>
       <div class="kana-line" id="kana-${idx}-${oi}">假名：${o.sentence_reading}</div>
     `).join('');
     card.innerHTML = `
@@ -140,27 +388,28 @@ function render() {
       <div class="options">${opts}</div>
       <div class="btn-row">
         <button class="btn-kana" id="btn-kana-${idx}" onclick="toggleKana(${idx})">顯示假名</button>
-        <button class="btn-submit" id="btn-submit-${idx}" onclick="submit(${idx})">送出</button>
+        <button class="btn-primary" id="btn-submit-${idx}" onclick="submitAnswer(${idx})">送出</button>
       </div>
       <div class="result" id="result-${idx}"></div>`;
     box.appendChild(card);
   });
-  updateStatus();
+  updateQuizStatus();
 }
 
-function updateStatus() {
+function updateQuizStatus() {
   const done = Object.keys(graded).length;
-  document.getElementById('status').textContent = `[假名已隱藏]　已作答 ${done} / ${QUIZ_SIZE} 題　・　已練習 ${getUsed().length} / ${bank.length} 題`;
+  document.getElementById('quiz-status').textContent =
+    '[假名已隱藏]　已作答 ' + done + ' / ' + currentQuiz.length + ' 題' +
+    (wrongPractice ? '　（錯題練習）' : '　・　已練習 ' + getUsed().length + ' / ' + bank.length + ' 題');
 }
 
 function toggleKana(idx) {
   kanaShown[idx] = !kanaShown[idx];
-  for (let i = 0; i < 4; i++) {
-    document.getElementById(`kana-${idx}-${i}`).classList.toggle('show', kanaShown[idx]);
-  }
+  for (let i = 0; i < 4; i++) document.getElementById(`kana-${idx}-${i}`).classList.toggle('show', kanaShown[idx]);
   document.getElementById(`btn-kana-${idx}`).textContent = kanaShown[idx] ? '隱藏假名' : '顯示假名';
   const all = currentQuiz.every((_, j) => kanaShown[j]);
-  document.getElementById('btn-kana-all').textContent = all ? '🙈 隱藏全部假名' : '👁 顯示全部假名';
+  const nav = document.getElementById('nav-kana-all');
+  if (nav) nav.textContent = all ? '🙈 隱藏全部假名' : '👁 顯示全部假名';
 }
 
 function toggleKanaAll() {
@@ -168,7 +417,26 @@ function toggleKanaAll() {
   currentQuiz.forEach((_, j) => { if (!!kanaShown[j] !== next) toggleKana(j); });
 }
 
-function submit(idx) {
+function analysisHTML(q, userAns) {
+  const ci = q.correct_index;
+  const isCorrect = userAns === ci + 1;
+  let html = `<div class="verdict ${isCorrect ? 'ok' : 'ng'}">${isCorrect ? '⭕ 正確' : '❌ 錯誤'}　｜　你的答案：${userAns || '未作答'}　／　正確答案：${ci + 1}</div>
+    <div class="core"><strong>📖 單字讀音、詞性與核心用法：</strong><br>${q.target}（${q.reading}）｜${q.pos}<br>${q.core_explanation}</div>
+    <div style="margin-top:8px;"><strong>📝 全選項逐句解析（附假名與繁體中文翻譯）：</strong></div>`;
+  q.options.forEach((o, j) => {
+    const isAns = j === ci;
+    const ex = q.option_explanations[j] || {};
+    html += `<div class="opt-detail">
+      <div class="opt-head"><span>選項 ${j + 1}：${markedSentence(o)}</span><span class="${isAns ? 'ok' : 'ng'}">${isAns ? '⭕ 正確' : '❌ 錯誤'}</span></div>
+      <div class="opt-kana">假名標註：${o.sentence_reading}</div>
+      <div class="opt-trans">中文翻譯：${o.translation}</div>
+      <div class="opt-reason"><strong>解析：</strong>${ex.reason || ''}</div>
+    </div>`;
+  });
+  return html;
+}
+
+function submitAnswer(idx) {
   if (graded[idx]) return;
   const q = currentQuiz[idx];
   const sel = document.querySelector(`input[name="q${idx}"]:checked`);
@@ -177,52 +445,107 @@ function submit(idx) {
   document.querySelectorAll(`input[name="q${idx}"]`).forEach(r => r.disabled = true);
   document.getElementById(`btn-submit-${idx}`).disabled = true;
 
-  const ci = q.correct_index;
-  const isCorrect = userAns === ci + 1;
+  const isCorrect = userAns === q.correct_index + 1;
   graded[idx] = true;
+  if (isCorrect) {
+    if (wrongPractice || getWrong().some(x => x.id === q.id)) removeWrong(q.id);
+  } else {
+    addWrong(q, userAns);
+  }
 
-  let html = `<div class="verdict ${isCorrect ? 'ok' : 'ng'}">${isCorrect ? '⭕ 正確' : '❌ 錯誤'}　｜　你的答案：${userAns || '未作答'}　／　正確答案：${ci + 1}</div>
-    <div class="core"><strong>📖 單字讀音・詞性與核心用法：</strong><br>${q.target}（${q.reading}）｜${q.pos}<br>${q.core_explanation}</div>
-    <div style="margin-top:8px;"><strong>📝 全選項逐句解析（附假名與繁體中文翻譯）：</strong></div>`;
-
-  q.options.forEach((o, j) => {
-    const isAns = j === ci;
-    const ex = q.option_explanations[j] || {};
-    const judge = isAns ? '⭕ 正確' : '❌ 錯誤';
-    const cls = isAns ? 'ok' : 'ng';
-    html += `<div class="opt-detail">
-      <div class="opt-head"><span>選項 ${j + 1}：${o.sentence}</span><span class="${cls}">${judge}</span></div>
-      <div class="opt-kana">假名標註：${o.sentence_reading}</div>
-      <div class="opt-trans">中文翻譯：${o.translation}</div>
-      <div class="opt-reason"><strong>解析：</strong>${ex.reason || ''}</div>
-    </div>`;
-  });
-
-  document.getElementById('result-' + idx).innerHTML = html;
+  document.getElementById('result-' + idx).innerHTML = analysisHTML(q, userAns);
   document.getElementById('result-' + idx).style.display = 'block';
-  updateStatus();
-  if (Object.keys(graded).length === QUIZ_SIZE) showScore();
+  updateQuizStatus();
+  updateCounts();
+  if (Object.keys(graded).length === currentQuiz.length) showScore();
 }
 
 function showScore() {
   let ok = 0;
   currentQuiz.forEach((q, i) => { if (answers[i] === q.correct_index + 1) ok++; });
   const b = document.getElementById('score-banner');
-  b.className = 'score-banner ' + (ok >= 3 ? 'score-good' : 'score-bad');
-  b.textContent = `本輪得分：${ok} / ${QUIZ_SIZE}`;
+  b.className = 'score-banner ' + (ok >= Math.ceil(currentQuiz.length / 2) ? 'score-good' : 'score-bad');
+  b.textContent = `本輪得分：${ok} / ${currentQuiz.length}` +
+    (wrongPractice ? '　（答對的錯題已自動移出错題本）' : '　（答錯題目已自動收錄錯題本）');
   b.style.display = 'block';
   b.scrollIntoView({ behavior: 'smooth', block: 'center' });
 }
 
-function init() {
-  fetch(BANK_PATH, { cache: 'no-cache' })
-    .then(r => { if (!r.ok) throw new Error('題庫讀取失敗'); return r.json(); })
-    .then(d => { bank = d; currentQuiz = pickQuiz(); render(); })
-    .catch(e => { document.getElementById('status').textContent = '載入失敗：' + e.message; });
+/* ---------- 錯題本 ---------- */
+function openWrongBook() { showScreen('wrong'); }
+
+function renderWrongBook() {
+  const box = document.getElementById('wrong-container');
+  const list = getWrong();
+  document.getElementById('wrong-status').textContent = '📕 錯題本　・　待複習 ' + list.length + ' 題';
+  if (!list.length) {
+    box.innerHTML = '<div class="wrong-empty">目前沒有錯題，加油！🌸<br>答錯的題目會自動收錄於此。</div>';
+    return;
+  }
+  box.innerHTML = '';
+  list.forEach(entry => {
+    const q = bank.find(x => x.id === entry.id);
+    if (!q) return;
+    const item = document.createElement('div');
+    item.className = 'wrong-item';
+    item.id = 'wrong-item-' + q.id;
+    const opts = q.options.map((o, oi) => `
+      <label><input type="radio" name="w${q.id}" value="${oi+1}"><span>${oi+1}. ${markedSentence(o)}</span></label>
+      <div class="kana-line" id="wkana-${q.id}-${oi}">假名：${o.sentence_reading}</div>
+    `).join('');
+    item.innerHTML = `
+      <div class="wi-head">
+        <span class="wi-target">${q.target}<span class="target-reading">（${q.reading}）</span><span class="target-pos">${q.pos}</span></span>
+        <button onclick="removeWrongAndRefresh(${q.id})">✓ 標記已熟記（移出）</button>
+      </div>
+      <div class="wi-meta">你上次選了 <strong>${entry.userAns || '未作答'}</strong>　／　正確答案 <strong>${q.correct_index + 1}</strong></div>
+      <div class="instruction">次の言葉の使い方として最もよいものを、1・2・3・4から一つ選びなさい。</div>
+      <div class="options">${opts}</div>
+      <div class="btn-row">
+        <button class="btn-kana" onclick="toggleWrongKana(${q.id})">顯示假名</button>
+        <button class="btn-primary" onclick="showWrongAnalysis(${q.id})">查看完整解析</button>
+      </div>
+      <div class="result" id="wresult-${q.id}"></div>`;
+    box.appendChild(item);
+  });
 }
-document.getElementById('btn-next-round').onclick = () => { currentQuiz = pickQuiz(); render(); window.scrollTo({top:0,behavior:'smooth'}); };
-document.getElementById('btn-kana-all').onclick = toggleKanaAll;
-init();
+
+function toggleWrongKana(id) {
+  const lines = document.querySelectorAll(`[id^="wkana-${id}-"]`);
+  const show = !Array.from(lines)[0].classList.contains('show');
+  lines.forEach(l => l.classList.toggle('show', show));
+  const btn = document.querySelector(`#wrong-item-${id} .btn-kana`);
+  if (btn) btn.textContent = show ? '隱藏假名' : '顯示假名';
+}
+
+function showWrongAnalysis(id) {
+  const q = bank.find(x => x.id === id);
+  const entry = getWrong().find(x => x.id === id);
+  const box = document.getElementById('wresult-' + id);
+  if (box.style.display === 'block') { box.style.display = 'none'; return; }
+  box.innerHTML = analysisHTML(q, entry ? entry.userAns : null);
+  box.style.display = 'block';
+}
+
+function removeWrongAndRefresh(id) { removeWrong(id); renderWrongBook(); }
+
+/* ---------- 初始化 ---------- */
+(function createPetals() {
+  for (let i = 0; i < 12; i++) {
+    const p = document.createElement('div');
+    p.className = 'petal'; p.textContent = '🌸';
+    p.style.left = Math.random() * 100 + 'vw';
+    p.style.fontSize = (12 + Math.random() * 8) + 'px';
+    p.style.animationDuration = (11 + Math.random() * 9) + 's';
+    p.style.animationDelay = (-Math.random() * 12) + 's';
+    document.body.appendChild(p);
+  }
+})();
+
+fetch(BANK_PATH, { cache: 'no-cache' })
+  .then(r => { if (!r.ok) throw new Error('題庫讀取失敗'); return r.json(); })
+  .then(d => { bank = d; showScreen('home'); })
+  .catch(e => { document.getElementById('screen-home').innerHTML = '<div class="wrong-empty">載入失敗：' + e.message + '<br>請確認 n3_usage_bank.json 與 index.html 在同一目錄。</div>'; });
 </script>
 </body>
 </html>
