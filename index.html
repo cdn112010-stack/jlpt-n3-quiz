@@ -356,7 +356,8 @@ function fallbackSpan(sentence, target, pos) {
   const particles = 'をがにはでともへや';
   const stops = ['ください','いきます','います','てもらいました','てあげました',
     'てきました','ておきました','てしまいました','ました','ません','ます',
-    'ので','のに','ながら','から','まで','より','ない','そう','よう'];
+    'こと','よう','まま','なり','なので','ので','のに','ながら','から','まで','より',
+    'ない','そう','なります','なって'];
   if (pos === '名詞' || pos === '副詞' || pos.includes('な形容詞') || pos.includes('サ変')) {
     let i = sentence.indexOf(target);
     if (i >= 0) return { start: i, end: i + target.length };
