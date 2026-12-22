@@ -3,482 +3,226 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>JLPT N3 問題5 | 日語用法練習</title>
+<title>JLPT N3 問題 5（用法）練習系統</title>
 <style>
   * { box-sizing: border-box; }
   html, body {
     margin: 0; padding: 0;
-    font-family: "Noto Serif JP", "Noto Sans JP", "Yu Mincho", "Microsoft JhengHei", "PingFang TC", "Hiragino Mincho ProN", serif;
-    color: #2c3e50;
-    min-height: 100vh;
-    -webkit-text-size-adjust: 100%;
+    font-family: "Noto Serif JP", "Noto Sans JP", "Yu Mincho", "Microsoft JhengHei", "PingFang TC", serif;
+    color: #2c3e50; min-height: 100vh; -webkit-text-size-adjust: 100%;
+    background: #f6efe4;
   }
-
-  /* ===== 題目外背景：和紙 + 櫻花 + 金箔 ===== */
   .bg {
-    position: fixed;
-    inset: 0;
-    z-index: -3;
-    pointer-events: none;
+    position: fixed; inset: 0; z-index: -3; pointer-events: none;
     background:
-      radial-gradient(ellipse at 12% 15%, rgba(255, 183, 197, 0.55) 0%, transparent 40%),
-      radial-gradient(ellipse at 88% 10%, rgba(255, 218, 185, 0.50) 0%, transparent 36%),
-      radial-gradient(ellipse at 50% 95%, rgba(212, 175, 55, 0.28) 0%, transparent 48%),
-      radial-gradient(ellipse at 6% 85%, rgba(176, 196, 222, 0.30) 0%, transparent 34%),
+      radial-gradient(ellipse at 12% 15%, rgba(255,183,197,.55) 0%, transparent 40%),
+      radial-gradient(ellipse at 88% 10%, rgba(255,218,185,.50) 0%, transparent 36%),
+      radial-gradient(ellipse at 50% 95%, rgba(212,175,55,.28) 0%, transparent 48%),
       #f6efe4;
   }
-
-  /* 和紙纖維紋理 */
-  .bg::before {
-    content: "";
-    position: absolute;
-    inset: 0;
-    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='3'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.06'/%3E%3C/svg%3E");
-    opacity: 0.5;
-  }
-
-  /* 青海波花紋 */
   .seigaiha {
-    position: fixed;
-    left: 0; right: 0; bottom: 0;
-    height: 220px;
-    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='60' viewBox='0 0 120 60'%3E%3Cg fill='none' stroke='%23b0c4de' stroke-width='1.5' opacity='0.5'%3E%3Cpath d='M0 60 A60 60 0 0 1 120 60'/%3E%3Cpath d='M0 60 A45 45 0 0 1 90 60'/%3E%3Cpath d='M30 60 A45 45 0 0 1 120 60'/%3E%3Cpath d='M0 60 A30 30 0 0 1 60 60'/%3E%3Cpath d='M60 60 A30 30 0 0 1 120 60'/%3E%3C/g%3E%3C/svg%3E");
+    position: fixed; left: 0; right: 0; bottom: 0; height: 200px; z-index: -2; opacity: .7;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='60' viewBox='0 0 120 60'%3E%3Cg fill='none' stroke='%23b0c4de' stroke-width='1.5' opacity='0.5'%3E%3Cpath d='M0 60 A60 60 0 0 1 120 60'/%3E%3Cpath d='M0 60 A45 45 0 0 1 90 60'/%3E%3Cpath d='M30 60 A45 45 0 0 1 120 60'/%3E%3C/g%3E%3C/svg%3E");
     background-repeat: repeat-x;
-    z-index: -2;
-    opacity: 0.75;
   }
-
-  /* 富士山 */
-  .fuji {
-    position: fixed; left: 50%; top: 90px; transform: translateX(-50%);
-    width: 460px; max-width: 75vw; z-index: -2; opacity: 0.15; pointer-events: none;
-  }
-
-  /* 鳥居（右上） */
-  .torii {
-    position: fixed; right: 3%; top: 40px;
-    width: 130px; z-index: -2; opacity: 0.13; pointer-events: none;
-  }
-
-  /* 櫻花花瓣飄落 */
-  .petal {
-    position: fixed;
-    top: -30px;
-    color: #ffb7c5;
-    font-size: 18px;
-    z-index: -1;
-    pointer-events: none;
-    animation: fall linear infinite;
-    opacity: 0.75;
-  }
-  @keyframes fall {
-    0% { transform: translateY(-30px) rotate(0deg); opacity: 0; }
-    10% { opacity: 0.8; }
-    90% { opacity: 0.8; }
-    100% { transform: translateY(105vh) rotate(360deg); opacity: 0; }
-  }
-
-  /* 屏風金框 */
   .frame {
-    position: fixed; inset: 0;
-    border: 10px solid transparent;
+    position: fixed; inset: 0; border: 10px solid transparent; z-index: -1; pointer-events: none; opacity: .5;
     border-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='100' height='100'%3E%3Cpath d='M0 0 L100 0 L100 100 L0 100 Z' fill='none' stroke='%23d4af37' stroke-width='3'/%3E%3C/svg%3E") 30 stretch;
-    z-index: -1; pointer-events: none; opacity: 0.5;
   }
+  .container { max-width: 900px; margin: 0 auto; padding: 22px 20px 100px; }
+  header { text-align: center; margin-bottom: 20px; }
+  header h1 { font-size: clamp(1.7rem,5vw,2.3rem); color: #8b0000; margin: 0; letter-spacing: 2px; }
+  header p { color: #8b6b52; font-size: .92rem; margin: 6px 0 0; }
+  .toolbar { display: flex; justify-content: center; gap: 10px; flex-wrap: wrap; margin-bottom: 20px; }
+  button { font-family: inherit; font-weight: bold; cursor: pointer; border-radius: 6px; min-height: 44px; padding: 10px 18px; font-size: .92rem; border: 2px solid #8b4513; background: rgba(255,255,255,.9); color: #8b4513; }
+  button:hover { opacity: .88; }
+  .btn-primary { background: #8b0000; color: #fff; border-color: #8b0000; }
+  .btn-kana { background: #ebf5fb; color: #1a5276; border-color: #1a5276; }
+  .btn-submit { background: #8b0000; color: #fff; border-color: #8b0000; flex: 1; }
+  .btn-submit:disabled { opacity: .5; cursor: not-allowed; }
+  .status { text-align: center; color: #8b4513; font-size: .9rem; margin-bottom: 18px; }
 
-  .container { max-width: 900px; margin: 0 auto; padding: 22px 20px 120px; }
-
-  header { text-align: center; margin-bottom: 18px; }
-  header h1 {
-    font-size: clamp(1.7rem, 5vw, 2.4rem); color: #8b0000; margin: 0;
-    text-shadow: 1px 1px 0 #fff, 2px 2px 0 rgba(180,120,50,.15); letter-spacing: 3px;
-  }
-  header p { color: #8b6b52; font-size: clamp(.82rem, 2.6vw, .95rem); margin-top: 6px; }
-  .ornament { text-align: center; color: #b8860b; font-size: 1.4rem; letter-spacing: 12px; margin-bottom: 4px; opacity: .75; }
-
-  /* 工具列 */
-  .toolbar {
-    display: flex; justify-content: center; gap: 10px; flex-wrap: wrap; margin-bottom: 20px;
-  }
-  .btn-tool {
-    padding: 10px 18px; font-size: .9rem; border: 2px solid #8b4513;
-    background: rgba(255,255,255,.85); color: #8b4513; border-radius: 24px;
-    cursor: pointer; font-family: inherit; font-weight: bold; min-height: 44px;
-  }
-  .btn-tool:hover { background: #fff8e8; }
-  .wrong-count { background: #8b0000; color: #fff; padding: 1px 8px; border-radius: 10px; margin-left: 4px; }
-
-  /* 進度條 */
-  .progress {
-    background: #f5e6d3; border: 2px solid #8b4513; border-radius: 8px;
-    height: 30px; margin: 0 auto 24px; max-width: 340px; overflow: hidden; position: relative;
-  }
-  .progress-fill { background: linear-gradient(90deg,#d4af37,#b8860b); height: 100%; width: 0; transition: width .4s; }
-  .progress-text { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; font-weight: bold; color: #5c4033; font-size: .9rem; }
-
-  /* 題目卡 */
   .quiz-card {
     background: rgba(255,255,255,.94); border: 2px solid #c19a6b; border-radius: 12px;
-    padding: clamp(14px,3vw,24px); margin-bottom: 22px;
-    box-shadow: 0 6px 14px rgba(120,80,40,.12); position: relative; overflow: hidden;
+    padding: clamp(14px,3vw,22px); margin-bottom: 20px;
+    box-shadow: 0 6px 14px rgba(120,80,40,.12);
   }
-  .quiz-card::before { content: "🌸"; position: absolute; top: 10px; right: 12px; font-size: 1.3rem; opacity: .7; }
-  .quiz-number { display: inline-block; background: #8b0000; color: #fff; padding: 5px 14px; border-radius: 20px; font-size: .85rem; font-weight: bold; margin-bottom: 12px; }
-  .target-row { display: flex; align-items: baseline; flex-wrap: wrap; gap: 6px 10px; margin-bottom: 14px; }
-  .target-word { font-size: clamp(1.5rem,5vw,2rem); font-weight: bold; color: #8b0000; }
-  .target-reading { font-size: clamp(.95rem,3vw,1.1rem); color: #d2691e; font-style: normal; }
-  .target-pos { font-size: .8rem; background: #f5e6d3; color: #8b4513; padding: 3px 10px; border-radius: 4px; }
-  .question-text { font-size: clamp(.92rem,2.8vw,1.05rem); margin-bottom: 16px; color: #444; line-height: 1.6; }
-
+  .quiz-num { display: inline-block; background: #8b0000; color: #fff; padding: 4px 12px; border-radius: 20px; font-size: .85rem; font-weight: bold; margin-bottom: 10px; }
+  .target { font-size: clamp(1.5rem,5vw,1.9rem); color: #8b0000; font-weight: bold; }
+  .target-reading { font-size: 1rem; color: #d2691e; margin-left: 8px; font-style: normal; }
+  .target-pos { font-size: .8rem; background: #f5e6d3; color: #8b4513; padding: 2px 8px; border-radius: 4px; margin-left: 8px; }
+  .instruction { font-size: .95rem; color: #444; margin: 12px 0; line-height: 1.6; }
   .options label {
     display: flex; align-items: flex-start; background: #fff; border: 1.5px solid #dcc5a3;
-    border-radius: 8px; padding: 12px 14px; margin: 8px 0; cursor: pointer;
-    font-size: clamp(.92rem,2.7vw,1rem); line-height: 1.55; min-height: 48px;
+    border-radius: 8px; padding: 10px 12px; margin: 7px 0; cursor: pointer;
+    line-height: 1.6; font-size: clamp(.92rem,2.7vw,1rem); min-height: 46px;
   }
   .options label:hover { border-color: #8b0000; background: #fff8e8; }
-  .options input[type="radio"] { margin-right: 12px; margin-top: 4px; accent-color: #8b0000; width: 18px; height: 18px; flex-shrink: 0; }
+  .options input[type="radio"] { margin-right: 10px; margin-top: 4px; accent-color: #8b0000; width: 18px; height: 18px; flex-shrink: 0; }
+  .kana-line { font-size: .85rem; color: #b9770e; background: #fff9ec; border-left: 3px solid #d4af37; padding: 4px 10px; margin: 2px 0 8px 28px; display: none; word-break: break-word; }
+  .kana-line.show { display: block; }
+  .btn-row { display: flex; gap: 10px; margin-top: 14px; flex-wrap: wrap; }
+  .btn-row button { flex: 1; min-width: 130px; }
 
-  /* 振り仮名（漢字上方標假名）— N3 問題5 模式 */
-  ruby { ruby-position: over; }
-  ruby rt {
-    font-size: 0.55em;
-    color: #d2691e;
-    font-weight: normal;
-    letter-spacing: 0;
-    line-height: 1;
-  }
-  /* 目標詞底線 */
-  .tw { text-decoration: underline; text-decoration-color: #1a5276; text-decoration-thickness: 2px; text-underline-offset: 3px; }
-  ruby.tw rt { text-decoration: none; }
-
-  .btn-row { display: flex; gap: 10px; margin-top: 16px; flex-wrap: wrap; }
-  button { padding: 12px 24px; font-size: .98rem; border: none; border-radius: 6px; cursor: pointer; font-family: inherit; font-weight: bold; min-height: 46px; }
-  button:active { transform: scale(.98); }
-  .btn-submit { background: #8b0000; color: #fff; flex: 1; min-width: 120px; }
-  .btn-submit:disabled { opacity: .5; cursor: not-allowed; }
-  .btn-next { background: #5c4033; color: #fff; display: none; flex: 1; min-width: 120px; }
-
-  .result-area { margin-top: 16px; padding: clamp(12px,2.5vw,18px); background: #fdf6e3; border: 2px solid #dcc5a3; border-radius: 10px; display: none; animation: fadeIn .5s; }
-  @keyframes fadeIn { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
-  .result-judge { font-size: clamp(1.1rem,3.5vw,1.35rem); font-weight: bold; margin-bottom: 10px; }
-  .judge-ok { color: #1e8449; } .judge-ng { color: #c0392b; }
-  .core-explanation { background: #fff; border-left: 5px solid #8b4513; padding: 12px 14px; margin: 10px 0; font-size: .95rem; line-height: 1.7; }
-  .option-detail { border: 1px solid #dcc5a3; border-radius: 8px; padding: 12px 14px; margin: 8px 0; background: #fff; }
-  .option-detail .opt-head { display: flex; justify-content: space-between; gap: 8px; font-weight: bold; margin-bottom: 6px; flex-wrap: wrap; }
-  .opt-judge-ok { color: #1e8449; } .opt-judge-ng { color: #c0392b; }
-  .opt-reading { font-size: .85rem; color: #6b5b45; margin: 4px 0; }
-  .opt-trans { font-size: .9rem; color: #34495e; margin: 4px 0; }
-  .opt-reason { margin-top: 6px; font-size: .9rem; line-height: 1.6; }
-  .opt-correct-hint { font-size: .85rem; color: #7f8c8d; margin-top: 4px; font-style: italic; line-height: 1.5; }
-
-  .score-banner { text-align: center; font-size: clamp(1.2rem,4vw,1.6rem); font-weight: bold; padding: 18px; border-radius: 10px; margin: 24px 0; display: none; }
+  .result { margin-top: 14px; padding: 14px; background: #fdf6e3; border: 2px solid #dcc5a3; border-radius: 10px; display: none; }
+  .verdict { font-size: 1.2rem; font-weight: bold; margin-bottom: 10px; }
+  .ok { color: #1e8449; } .ng { color: #c0392b; }
+  .core { background: #fff; border-left: 5px solid #8b4513; padding: 10px 12px; margin: 8px 0; line-height: 1.7; font-size: .94rem; }
+  .opt-detail { background: #fff; border: 1px solid #dcc5a3; border-radius: 8px; padding: 10px 12px; margin: 8px 0; font-size: .92rem; line-height: 1.65; }
+  .opt-head { display: flex; justify-content: space-between; font-weight: bold; margin-bottom: 5px; flex-wrap: wrap; gap: 6px; }
+  .opt-kana { color: #b9770e; font-size: .85rem; margin: 3px 0; }
+  .opt-trans { color: #34495e; margin: 3px 0; }
+  .opt-reason { margin-top: 5px; }
+  .score-banner { text-align: center; font-size: 1.35rem; font-weight: bold; padding: 16px; border-radius: 10px; margin: 20px 0; display: none; }
   .score-good { background: #d4edda; color: #155724; border: 2px solid #28a745; }
   .score-bad { background: #f8d7da; color: #721c24; border: 2px solid #dc3545; }
-  .hint { text-align: center; color: #8b4513; font-size: .85rem; margin-top: 16px; line-height: 1.6; }
-
-  /* 錯題本面板 */
-  .wrong-panel {
-    display: none; background: rgba(255,255,255,.97); border: 3px solid #8b0000;
-    border-radius: 12px; padding: clamp(14px,3vw,22px); margin-bottom: 24px;
-    box-shadow: 0 6px 18px rgba(120,0,0,.15); animation: fadeIn .4s;
-  }
-  .wrong-panel h2 { color: #8b0000; margin: 0 0 12px; font-size: 1.4rem; }
-  .wrong-panel .panel-actions { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 14px; }
-  .btn-small { padding: 8px 14px; font-size: .85rem; min-height: 38px; border-radius: 20px; }
-  .btn-primary { background: #8b0000; color: #fff; }
-  .btn-ghost { background: #f5e6d3; color: #8b4513; border: 1px solid #c19a6b; }
-  .wrong-item { border: 1px solid #dcc5a3; border-radius: 8px; padding: 12px; margin: 8px 0; background: #fffaf0; }
-  .wrong-item .wi-head { display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; }
-  .wrong-item .wi-target { font-size: 1.2rem; font-weight: bold; color: #8b0000; }
-  .wrong-item .wi-reading { color: #d2691e; }
-  .wrong-item .wi-sentence { font-size: .9rem; margin: 8px 0; color: #444; line-height: 1.5; }
-  .wrong-empty { text-align: center; color: #8b6b52; padding: 24px; font-size: 1rem; }
-
   @media (max-width: 600px) {
-    .container { padding: 16px 12px 100px; }
-    .frame { border-width: 6px; }
-    .fuji { top: 70px; opacity: .12; }
-    .torii { width: 90px; opacity: .1; }
-    .ornament { letter-spacing: 6px; }
+    .container { padding: 14px 10px 80px; }
     .btn-row button { flex: 1 1 100%; }
+    .kana-line { margin-left: 0; }
   }
 </style>
 </head>
 <body>
-
-<div class="bg"></div>
-<div class="seigaiha"></div>
-<div class="frame"></div>
-
-<svg class="fuji" viewBox="0 0 420 160" xmlns="http://www.w3.org/2000/svg">
-  <path d="M20 150 L170 30 Q200 8 230 30 L380 150 Z" fill="#8b0000"/>
-  <path d="M158 52 Q200 20 242 52 L222 42 Q200 28 178 42 Z" fill="#fff"/>
-</svg>
-
-<svg class="torii" viewBox="0 0 100 120" xmlns="http://www.w3.org/2000/svg">
-  <path d="M5 15 Q50 5 95 15 L95 25 Q50 16 5 25 Z" fill="#8b0000"/>
-  <rect x="12" y="30" width="76" height="8" fill="#8b0000"/>
-  <rect x="20" y="30" width="10" height="90" fill="#8b0000"/>
-  <rect x="70" y="30" width="10" height="90" fill="#8b0000"/>
-</svg>
-
+<div class="bg"></div><div class="seigaiha"></div><div class="frame"></div>
 <div class="container">
   <header>
-    <div class="ornament">✿ ❀ ✿</div>
-    <h1>JLPT N3 問題5</h1>
-    <p>用法／語法 1・2・3・4 中選出一個最能正確使用該詞語的句子</p>
+    <h1>JLPT N3 問題 5（用法）</h1>
+    <p>有下列詞語的用法題，請從 1・2・3・4 中選出最自然正確的一句</p>
   </header>
-
   <div class="toolbar">
-    <button class="btn-tool" onclick="toggleWrongPanel()">📕 錯題本<span class="wrong-count" id="wrong-count">0</span></button>
-    <button class="btn-tool" onclick="startQuiz()">🔄 重新出一輪</button>
+    <button class="btn-primary" id="btn-next-round">🔄 重新開始（換新 5 題）</button>
+    <button class="btn-kana" id="btn-kana-all">👁 顯示全部假名</button>
   </div>
-
-  <div class="wrong-panel" id="wrong-panel">
-    <h2>📕 錯題本</h2>
-    <div class="panel-actions">
-      <button class="btn-small btn-primary" onclick="practiceWrong()">✏️ 練習錯題</button>
-      <button class="btn-small btn-ghost" onclick="clearWrong()">🗑️ 清空錯題本</button>
-      <button class="btn-small btn-ghost" onclick="toggleWrongPanel()">✖ 關閉</button>
-    </div>
-    <div id="wrong-list"></div>
-  </div>
-
-  <div class="progress">
-    <div class="progress-fill" id="progress-fill"></div>
-    <div class="progress-text" id="progress-text">已作答 0 / 5 題</div>
-  </div>
-
+  <div class="status" id="status">載入題庫中…</div>
   <div id="quiz-container"></div>
   <div id="score-banner" class="score-banner"></div>
-  <div class="hint">每題可任意順序作答，選完後點擊該題的「送出」查看解析；答錯的題目會自動存入錯題本。</div>
 </div>
 
 <script>
-const BANK_PATH = 'jlpt_n3_usage_bank.json';
+const BANK_PATH = 'n3_usage_bank.json';
+const STORAGE_KEY = 'jlpt_n3_200_used';
 const QUIZ_SIZE = 5;
-const WRONG_KEY = 'jlpt_n3_wrong';
 
-let bank = [], currentQuiz = [], answers = {}, graded = {};
+let bank = [], currentQuiz = [], graded = {}, answers = {}, kanaShown = {};
 
-/* 建立飄落櫻花 */
-(function createPetals() {
-  for (let i = 0; i < 14; i++) {
-    const p = document.createElement('div');
-    p.className = 'petal';
-    p.textContent = '🌸';
-    p.style.left = Math.random() * 100 + 'vw';
-    p.style.fontSize = (12 + Math.random() * 12) + 'px';
-    p.style.animationDuration = (8 + Math.random() * 8) + 's';
-    p.style.animationDelay = (-Math.random() * 10) + 's';
-    document.body.appendChild(p);
-  }
-})();
-
-/* 錯題本操作 */
-function getWrong() {
-  try { return JSON.parse(localStorage.getItem(WRONG_KEY) || '[]'); } catch (e) { return []; }
-}
-function saveWrong(ids) { localStorage.setItem(WRONG_KEY, JSON.stringify(ids)); updateWrongCount(); }
-function updateWrongCount() { document.getElementById('wrong-count').textContent = getWrong().length; }
-
-function addWrong(id) {
-  const w = getWrong();
-  if (!w.includes(id)) { w.push(id); saveWrong(w); }
-}
-function removeWrong(id) { saveWrong(getWrong().filter(x => x !== id)); renderWrongList(); }
-
-function toggleWrongPanel() {
-  const panel = document.getElementById('wrong-panel');
-  const show = panel.style.display !== 'block';
-  panel.style.display = show ? 'block' : 'none';
-  if (show) renderWrongList();
-}
-
-function renderWrongList() {
-  const w = getWrong();
-  const box = document.getElementById('wrong-list');
-  if (w.length === 0) {
-    box.innerHTML = '<div class="wrong-empty">目前沒有錯題，加油！🌸</div>';
-    return;
-  }
-  box.innerHTML = '';
-  w.forEach(id => {
-    const q = bank.find(x => x.id === id);
-    if (!q) return;
-    const item = document.createElement('div');
-    item.className = 'wrong-item';
-    const ci = q.correct_index;
-    item.innerHTML = `
-      <div class="wi-head">
-        <span class="wi-target">${q.target}<span class="wi-reading">（${q.reading}）</span></span>
-        <button class="btn-small btn-ghost" onclick="removeWrong(${id})">移除</button>
-      </div>
-      <div class="wi-sentence">✅ ${q.options[ci].ruby_html || q.options[ci].sentence}</div>
-    `;
-    box.appendChild(item);
-  });
-}
-
-function clearWrong() {
-  if (confirm('確定清空錯題本嗎？')) { saveWrong([]); renderWrongList(); }
-}
-
-async function loadBank() {
-  try {
-    const res = await fetch(BANK_PATH, { cache: 'no-cache' });
-    if (!res.ok) throw new Error('無法讀取題庫');
-    bank = await res.json();
-    updateWrongCount();
-    startQuiz();
-  } catch (err) {
-    document.getElementById('quiz-container').innerHTML =
-      '<div style="text-align:center;color:#c0392b;padding:40px;">題庫載入失敗，請確認 jlpt_n3_usage_bank.json 與 index.html 在同一目錄。<br>錯誤：' + err.message + '</div>';
-    console.error(err);
-  }
-}
+function getUsed() { try { return JSON.parse(localStorage.getItem(STORAGE_KEY) || '[]'); } catch (e) { return []; } }
+function saveUsed(ids) { localStorage.setItem(STORAGE_KEY, JSON.stringify(ids)); }
 
 function pickQuiz() {
-  const shuffled = [...bank].sort(() => Math.random() - 0.5);
-  return shuffled.slice(0, QUIZ_SIZE);
+  const used = getUsed();
+  let available = bank.filter(q => !used.includes(q.id));
+  if (available.length < QUIZ_SIZE) { available = bank.slice(); saveUsed([]); }
+  const chosen = available.sort(() => Math.random() - .5).slice(0, QUIZ_SIZE).sort((a,b) => a.id - b.id);
+  saveUsed([...getUsed(), ...chosen.map(q => q.id)]);
+  return chosen;
 }
 
-function startQuiz() {
-  currentQuiz = pickQuiz();
-  answers = {}; graded = {};
+function render() {
+  const box = document.getElementById('quiz-container');
+  box.innerHTML = '';
+  graded = {}; answers = {}; kanaShown = {};
   document.getElementById('score-banner').style.display = 'none';
-  renderQuiz();
-}
+  document.getElementById('btn-kana-all').textContent = '👁 顯示全部假名';
 
-/* 練習錯題：由錯題本抽题（不足5題則全取） */
-function practiceWrong() {
-  const w = getWrong();
-  const pool = bank.filter(q => w.includes(q.id));
-  if (pool.length === 0) { alert('錯題本目前是空的！'); return; }
-  currentQuiz = [...pool].sort(() => Math.random() - 0.5).slice(0, QUIZ_SIZE);
-  answers = {}; graded = {};
-  document.getElementById('score-banner').style.display = 'none';
-  document.getElementById('wrong-panel').style.display = 'none';
-  renderQuiz();
-  window.scrollTo({ top: 0, behavior: 'smooth' });
-}
-
-function renderQuiz() {
-  const container = document.getElementById('quiz-container');
-  container.innerHTML = '';
   currentQuiz.forEach((q, idx) => {
     const card = document.createElement('div');
     card.className = 'quiz-card';
     card.id = 'card-' + idx;
-    let optionsHtml = '';
-    q.options.forEach((opt, oi) => {
-      const disp = opt.ruby_html || opt.sentence;
-      optionsHtml += `<label><input type="radio" name="q${idx}" value="${oi + 1}"><span>${oi + 1}. ${disp}</span></label>`;
-    });
+    const opts = q.options.map((o, oi) => `
+      <label><input type="radio" name="q${idx}" value="${oi+1}"><span>${oi+1}. ${o.sentence}</span></label>
+      <div class="kana-line" id="kana-${idx}-${oi}">假名：${o.sentence_reading}</div>
+    `).join('');
     card.innerHTML = `
-      <div class="quiz-number">第 ${idx + 1} 題</div>
-      <div class="target-row">
-        <span class="target-word">${q.target}</span>
-        <span class="target-reading">（${q.reading}）</span>
-        <span class="target-pos">${q.pos}</span>
-      </div>
-      <div class="question-text">次の言葉の使い方として最もよいものを、1・2・3・4から一つ選びなさい。</div>
-      <div class="options">${optionsHtml}</div>
+      <div class="quiz-num">第 ${idx + 1} 題</div>
+      <div><span class="target">${q.target}</span><span class="target-reading">（${q.reading}）</span><span class="target-pos">${q.pos}</span></div>
+      <div class="instruction">次の言葉の使い方として最もよいものを、1・2・3・4から一つ選びなさい。</div>
+      <div class="options">${opts}</div>
       <div class="btn-row">
-        <button class="btn-submit" onclick="submitAnswer(${idx})">送出</button>
-        <button class="btn-next" id="btn-next-${idx}" onclick="showAnalysis(${idx})">查看解析</button>
+        <button class="btn-kana" id="btn-kana-${idx}" onclick="toggleKana(${idx})">顯示假名</button>
+        <button class="btn-submit" id="btn-submit-${idx}" onclick="submit(${idx})">送出</button>
       </div>
-      <div class="result-area" id="result-${idx}"></div>`;
-    container.appendChild(card);
+      <div class="result" id="result-${idx}"></div>`;
+    box.appendChild(card);
   });
-  updateProgress();
+  updateStatus();
 }
 
-function updateProgress() {
+function updateStatus() {
   const done = Object.keys(graded).length;
-  document.getElementById('progress-fill').style.width = Math.round(done / currentQuiz.length * 100) + '%';
-  document.getElementById('progress-text').textContent = `已作答 ${done} / ${currentQuiz.length} 題`;
+  document.getElementById('status').textContent = `[假名已隱藏]　已作答 ${done} / ${QUIZ_SIZE} 題　・　已練習 ${getUsed().length} / ${bank.length} 題`;
 }
 
-function submitAnswer(idx) {
+function toggleKana(idx) {
+  kanaShown[idx] = !kanaShown[idx];
+  for (let i = 0; i < 4; i++) {
+    document.getElementById(`kana-${idx}-${i}`).classList.toggle('show', kanaShown[idx]);
+  }
+  document.getElementById(`btn-kana-${idx}`).textContent = kanaShown[idx] ? '隱藏假名' : '顯示假名';
+  const all = currentQuiz.every((_, j) => kanaShown[j]);
+  document.getElementById('btn-kana-all').textContent = all ? '🙈 隱藏全部假名' : '👁 顯示全部假名';
+}
+
+function toggleKanaAll() {
+  const next = !currentQuiz.every((_, j) => kanaShown[j]);
+  currentQuiz.forEach((_, j) => { if (!!kanaShown[j] !== next) toggleKana(j); });
+}
+
+function submit(idx) {
   if (graded[idx]) return;
   const q = currentQuiz[idx];
-  const checked = document.querySelector(`input[name="q${idx}"]:checked`);
-  const userAns = checked ? parseInt(checked.value, 10) : null;
+  const sel = document.querySelector(`input[name="q${idx}"]:checked`);
+  const userAns = sel ? parseInt(sel.value, 10) : null;
   answers[idx] = userAns;
   document.querySelectorAll(`input[name="q${idx}"]`).forEach(r => r.disabled = true);
+  document.getElementById(`btn-submit-${idx}`).disabled = true;
 
-  const correctIdx = q.correct_index;
-  const isCorrect = userAns === correctIdx + 1;
+  const ci = q.correct_index;
+  const isCorrect = userAns === ci + 1;
   graded[idx] = true;
 
-  /* 答錯自動加入錯題本；答對則從錯題本移除 */
-  if (isCorrect) removeWrongFromStore(q.id);
-  else addWrong(q.id);
+  let html = `<div class="verdict ${isCorrect ? 'ok' : 'ng'}">${isCorrect ? '⭕ 正確' : '❌ 錯誤'}　｜　你的答案：${userAns || '未作答'}　／　正確答案：${ci + 1}</div>
+    <div class="core"><strong>📖 單字讀音・詞性與核心用法：</strong><br>${q.target}（${q.reading}）｜${q.pos}<br>${q.core_explanation}</div>
+    <div style="margin-top:8px;"><strong>📝 全選項逐句解析（附假名與繁體中文翻譯）：</strong></div>`;
 
-  const correctSentence = q.options[correctIdx].sentence;
-  let html = `
-    <div class="result-judge ${isCorrect ? 'judge-ok' : 'judge-ng'}">
-      ${isCorrect ? '⭕ 正確' : '❌ 錯誤'}｜你的答案：${userAns || '未作答'}｜正確答案：${correctIdx + 1}
-    </div>
-    <div class="core-explanation"><strong>📖 單字與文法核心用法解析：</strong><br>${q.core_explanation}</div>
-    <div style="margin-top:10px;"><strong>📝 全選項逐句解析：</strong></div>`;
-
-  q.options.forEach((opt, j) => {
-    const isAnswer = j === correctIdx;
-    const expl = (q.option_explanations && q.option_explanations[j]) || {};
-    const judge = expl.judgment || (isAnswer ? '⭕ 正確' : '❌ 錯誤');
-    const reason = expl.reason || '';
-    const cls = isAnswer ? 'opt-judge-ok' : 'opt-judge-ng';
-    let hintHtml = '';
-    if (!isAnswer) {
-      const correctReading = q.options[correctIdx].sentence_reading || '';
-      hintHtml = `<div class="opt-correct-hint">正確表達應為：「${correctSentence}」（${correctReading}）。</div>`;
-    }
-    html += `
-      <div class="option-detail">
-        <div class="opt-head"><span>選項 ${j + 1}</span><span class="${cls}">${judge}</span></div>
-        <div style="margin-bottom:4px;">${opt.ruby_html || opt.sentence}</div>
-        <div class="opt-reading">假名標註：${opt.sentence_reading || ''}</div>
-        <div class="opt-trans">中文翻譯：${opt.translation || ''}</div>
-        <div class="opt-reason"><strong>解析：</strong>【${judge}】${reason}</div>
-        ${hintHtml}
-      </div>`;
+  q.options.forEach((o, j) => {
+    const isAns = j === ci;
+    const ex = q.option_explanations[j] || {};
+    const judge = isAns ? '⭕ 正確' : '❌ 錯誤';
+    const cls = isAns ? 'ok' : 'ng';
+    html += `<div class="opt-detail">
+      <div class="opt-head"><span>選項 ${j + 1}：${o.sentence}</span><span class="${cls}">${judge}</span></div>
+      <div class="opt-kana">假名標註：${o.sentence_reading}</div>
+      <div class="opt-trans">中文翻譯：${o.translation}</div>
+      <div class="opt-reason"><strong>解析：</strong>${ex.reason || ''}</div>
+    </div>`;
   });
 
   document.getElementById('result-' + idx).innerHTML = html;
   document.getElementById('result-' + idx).style.display = 'block';
-  document.getElementById('btn-next-' + idx).style.display = 'inline-block';
-  document.getElementById('btn-next-' + idx).textContent = '關閉解析';
-  document.getElementById('btn-next-' + idx).onclick = () => toggleAnalysis(idx);
-  updateProgress();
-  if (Object.keys(graded).length === currentQuiz.length) showFinalScore();
+  updateStatus();
+  if (Object.keys(graded).length === QUIZ_SIZE) showScore();
 }
 
-function removeWrongFromStore(id) {
-  const w = getWrong();
-  if (w.includes(id)) saveWrong(w.filter(x => x !== id));
+function showScore() {
+  let ok = 0;
+  currentQuiz.forEach((q, i) => { if (answers[i] === q.correct_index + 1) ok++; });
+  const b = document.getElementById('score-banner');
+  b.className = 'score-banner ' + (ok >= 3 ? 'score-good' : 'score-bad');
+  b.textContent = `本輪得分：${ok} / ${QUIZ_SIZE}`;
+  b.style.display = 'block';
+  b.scrollIntoView({ behavior: 'smooth', block: 'center' });
 }
 
-function toggleAnalysis(idx) {
-  const r = document.getElementById('result-' + idx);
-  const b = document.getElementById('btn-next-' + idx);
-  if (r.style.display === 'block') { r.style.display = 'none'; b.textContent = '查看解析'; b.onclick = () => showAnalysis(idx); }
-  else { r.style.display = 'block'; b.textContent = '關閉解析'; b.onclick = () => toggleAnalysis(idx); }
+function init() {
+  fetch(BANK_PATH, { cache: 'no-cache' })
+    .then(r => { if (!r.ok) throw new Error('題庫讀取失敗'); return r.json(); })
+    .then(d => { bank = d; currentQuiz = pickQuiz(); render(); })
+    .catch(e => { document.getElementById('status').textContent = '載入失敗：' + e.message; });
 }
-function showAnalysis(idx) { toggleAnalysis(idx); }
-
-function showFinalScore() {
-  let correct = 0;
-  currentQuiz.forEach((q, i) => { if (answers[i] === q.correct_index + 1) correct++; });
-  const banner = document.getElementById('score-banner');
-  banner.className = `score-banner ${correct >= Math.ceil(currentQuiz.length/2) ? 'score-good' : 'score-bad'}`;
-  banner.textContent = `本輪得分：${correct} / ${currentQuiz.length}`;
-  banner.style.display = 'block';
-  banner.scrollIntoView({ behavior: 'smooth', block: 'center' });
-}
-
-loadBank();
+document.getElementById('btn-next-round').onclick = () => { currentQuiz = pickQuiz(); render(); window.scrollTo({top:0,behavior:'smooth'}); };
+document.getElementById('btn-kana-all').onclick = toggleKanaAll;
+init();
 </script>
 </body>
 </html>
