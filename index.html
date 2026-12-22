@@ -29,28 +29,35 @@
   }
   /* 麻葉紋（.asanoha）淡雅點綴 */
   .asanoha {
-    position: fixed; inset: 0; z-index: -3; pointer-events: none; opacity: .15;
+    position: fixed; inset: 0; z-index: -3; pointer-events: none; opacity: .24;
     background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='60' viewBox='0 0 60 60'%3E%3Cg fill='none' stroke='%23a68a64' stroke-width='1'%3E%3Cpath d='M30 0 L30 60 M0 30 L60 30 M0 0 L60 60 M60 0 L0 60'/%3E%3Cpath d='M30 0 L15 15 L30 30 L45 15 Z M30 30 L15 45 L30 60 L45 45 Z M0 30 L15 15 L30 30 L15 45 Z M30 30 L45 15 L60 30 L45 45 Z'/%3E%3C/g%3E%3C/svg%3E");
   }
   /* 青海波（底部） */
   .seigaiha {
-    position: fixed; left: 0; right: 0; bottom: 0; height: 210px; z-index: -3; opacity: .52;
+    position: fixed; left: 0; right: 0; bottom: 0; height: 250px; z-index: -3; opacity: .72;
     background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='60' viewBox='0 0 120 60'%3E%3Cg fill='none' stroke='%238fb3cc' stroke-width='1.4'%3E%3Cpath d='M0 60 A60 60 0 0 1 120 60'/%3E%3Cpath d='M0 60 A45 45 0 0 1 90 60'/%3E%3Cpath d='M30 60 A45 45 0 0 1 120 60'/%3E%3Cpath d='M0 60 A30 30 0 0 1 60 60'/%3E%3Cpath d='M60 60 A30 30 0 0 1 120 60'/%3E%3C/g%3E%3C/svg%3E");
     background-repeat: repeat-x;
   }
+  /* 和風屏風金框 */
+  .frame {
+    position: fixed; inset: 0; border: 12px solid transparent; z-index: -1; pointer-events: none; opacity: .62;
+    border-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='100' height='100'%3E%3Cpath d='M0 0 L100 0 L100 100 L0 100 Z' fill='none' stroke='%23c8a46a' stroke-width='4'/%3E%3C/svg%3E") 30 stretch;
+  }
   /* 富士山剪影 */
-  .fuji { position: fixed; left: 50%; bottom: 90px; transform: translateX(-50%); width: 460px; max-width: 78vw; z-index: -2; opacity: .18; pointer-events: none; }
+  .fuji { position: fixed; left: 50%; bottom: 90px; transform: translateX(-50%); width: 500px; max-width: 82vw; z-index: -2; opacity: .28; pointer-events: none; }
   /* 鳥居剪影（左上） */
-  .torii { position: fixed; left: 3%; top: 38px; width: 120px; z-index: -2; opacity: .16; pointer-events: none; }
+  .torii { position: fixed; left: 3%; top: 38px; width: 135px; z-index: -2; opacity: .26; pointer-events: none; }
   /* 祭典燈籠（右上） */
-  .lantern { position: fixed; right: 3.5%; top: 26px; width: 66px; z-index: -2; opacity: .26; pointer-events: none; }
-  /* 花火（右下淡雅） */
-  .hanabi { position: fixed; right: 5%; bottom: 40px; width: 165px; z-index: -2; opacity: .20; pointer-events: none; }
-  /* 飄落櫻花（低密度、低透明度） */
-  .petal { position: fixed; top: -24px; color: #efb8c3; font-size: 15px; z-index: -1; pointer-events: none; animation: fall linear infinite; opacity: .58; }
+  .lantern { position: fixed; right: 3.5%; top: 26px; width: 72px; z-index: -2; opacity: .38; pointer-events: none; }
+  /* 花火（右下） */
+  .hanabi { position: fixed; right: 5%; bottom: 40px; width: 185px; z-index: -2; opacity: .30; pointer-events: none; }
+  /* 櫻花枝（左下） */
+  .sakura-branch { position: fixed; left: -10px; bottom: 20px; width: 220px; z-index: -2; opacity: .28; pointer-events: none; }
+  /* 飄落櫻花 */
+  .petal { position: fixed; top: -24px; color: #e8a7b5; font-size: 16px; z-index: -1; pointer-events: none; animation: fall linear infinite; opacity: .72; }
   @keyframes fall {
     0% { transform: translateY(-24px) rotate(0deg); opacity: 0; }
-    12% { opacity: .58; } 88% { opacity: .58; }
+    12% { opacity: .72; } 88% { opacity: .72; }
     100% { transform: translateY(104vh) rotate(320deg); opacity: 0; }
   }
   /* 答題卡片和風角落裝飾（不干擾例句） */
@@ -180,14 +187,15 @@
     .nav { justify-content: center; }
     .btn-row button, .home-card { flex: 1 1 100%; }
     .kana-line { margin-left: 0; }
-    .fuji, .torii, .lantern, .hanabi { opacity: .12; }
+    .fuji, .torii, .lantern, .hanabi, .sakura-branch { opacity: .18; }
     .quiz-card::after { font-size: 1.1rem; }
+    .frame { border-width: 7px; }
   }
 </style>
 </head>
 <body>
 
-<div class="bg"></div><div class="asanoha"></div><div class="seigaiha"></div>
+<div class="bg"></div><div class="asanoha"></div><div class="seigaiha"></div><div class="frame"></div>
 
 <!-- 富士山 -->
 <svg class="fuji" viewBox="0 0 420 160" xmlns="http://www.w3.org/2000/svg">
@@ -216,6 +224,24 @@
     <path d="M75 75 L95 22 M75 75 L128 55 M75 75 L128 95 M75 75 L95 128 M75 75 L55 128 M75 75 L22 95 M75 75 L22 55 M75 75 L55 22" stroke-width="1"/>
   </g>
   <circle cx="75" cy="75" r="4" fill="#d9b47e"/>
+</svg>
+
+<!-- 櫻花枝 -->
+<svg class="sakura-branch" viewBox="0 0 220 160" xmlns="http://www.w3.org/2000/svg">
+  <g fill="none" stroke="#a67c5b" stroke-width="3" stroke-linecap="round">
+    <path d="M0 150 Q60 120 140 80 Q180 60 215 30"/>
+    <path d="M80 112 Q100 85 120 60"/>
+    <path d="M140 80 Q160 95 195 100"/>
+  </g>
+  <g fill="#e6a8b6">
+    <circle cx="118" cy="58" r="9"/><circle cx="138" cy="78" r="11"/>
+    <circle cx="192" cy="98" r="9"/><circle cx="212" cy="28" r="10"/>
+    <circle cx="98" cy="88" r="8"/><circle cx="160" cy="65" r="7"/>
+  </g>
+  <g fill="#f6d3d9">
+    <circle cx="118" cy="58" r="3"/><circle cx="138" cy="78" r="3.5"/>
+    <circle cx="192" cy="98" r="3"/><circle cx="212" cy="28" r="3"/>
+  </g>
 </svg>
 
 <div class="container">
@@ -324,10 +350,45 @@ function showScreen(name) {
 }
 
 /* ---------- 例句渲染（含目標詞底線） ---------- */
-function markedSentence(o) {
+function fallbackSpan(sentence, target, pos) {
+  /* 題庫缺 target_span 時的備援：找出目標詞在句中的範圍 */
+  const isKana = c => /[\u3040-\u309f]/.test(c);
+  const particles = 'をがにはでともへや';
+  const stops = ['ください','いきます','います','てもらいました','てあげました',
+    'てきました','ておきました','てしまいました','ました','ません','ます',
+    'ので','のに','ながら','から','まで','より','ない','そう','よう'];
+  if (pos === '名詞' || pos === '副詞' || pos.includes('な形容詞') || pos.includes('サ変')) {
+    let i = sentence.indexOf(target);
+    if (i >= 0) return { start: i, end: i + target.length };
+    const kanji = target.replace(/[\u3040-\u309f]+$/, '');
+    i = sentence.indexOf(kanji);
+    return i >= 0 ? { start: i, end: i + kanji.length } : null;
+  }
+  const stem = target.length > 1 && isKana(target[target.length - 1]) ? target.slice(0, -1) : target;
+  let i = sentence.indexOf(stem);
+  if (i < 0) {
+    const kanji = target.match(/^[\u4e00-\u9fff]+/);
+    if (kanji) i = sentence.indexOf(kanji[0]);
+  }
+  if (i < 0) return null;
+  let end = i + stem.length;
+  while (end < sentence.length) {
+    const c = sentence[end];
+    if (!isKana(c) || '、。，．！？「」'.includes(c)) break;
+    if (c === 'で' && sentence[end - 1] === 'ん') { end++; continue; }
+    if (particles.includes(c)) break;
+    if (c === 'て' || c === 'た' || c === 'だ') { end++; continue; }
+    if (stops.some(t => sentence.startsWith(t, end))) break;
+    end++;
+  }
+  return { start: i, end: end };
+}
+
+function markedSentence(o, target, pos) {
   const s = o.sentence;
-  const sp = o.target_span;
-  if (!sp || sp.start < 0 || sp.end > s.length) return s;
+  let sp = o.target_span;
+  if (!sp || sp.start < 0 || sp.end > s.length) sp = fallbackSpan(s, target, pos);
+  if (!sp) return s;
   return s.slice(0, sp.start) +
     '<span class="target-word-underline">' + s.slice(sp.start, sp.end) + '</span>' +
     s.slice(sp.end);
@@ -378,7 +439,7 @@ function renderQuiz(statusText) {
     card.className = 'quiz-card';
     card.id = 'card-' + idx;
     const opts = q.options.map((o, oi) => `
-      <label><input type="radio" name="q${idx}" value="${oi+1}"><span>${oi+1}. ${markedSentence(o)}</span></label>
+      <label><input type="radio" name="q${idx}" value="${oi+1}"><span>${oi+1}. ${markedSentence(o, q.target, q.pos)}</span></label>
       <div class="kana-line" id="kana-${idx}-${oi}">假名：${o.sentence_reading}</div>
     `).join('');
     card.innerHTML = `
@@ -427,7 +488,7 @@ function analysisHTML(q, userAns) {
     const isAns = j === ci;
     const ex = q.option_explanations[j] || {};
     html += `<div class="opt-detail">
-      <div class="opt-head"><span>選項 ${j + 1}：${markedSentence(o)}</span><span class="${isAns ? 'ok' : 'ng'}">${isAns ? '⭕ 正確' : '❌ 錯誤'}</span></div>
+      <div class="opt-head"><span>選項 ${j + 1}：${markedSentence(o, q.target, q.pos)}</span><span class="${isAns ? 'ok' : 'ng'}">${isAns ? '⭕ 正確' : '❌ 錯誤'}</span></div>
       <div class="opt-kana">假名標註：${o.sentence_reading}</div>
       <div class="opt-trans">中文翻譯：${o.translation}</div>
       <div class="opt-reason"><strong>解析：</strong>${ex.reason || ''}</div>
@@ -490,7 +551,7 @@ function renderWrongBook() {
     item.className = 'wrong-item';
     item.id = 'wrong-item-' + q.id;
     const opts = q.options.map((o, oi) => `
-      <label><input type="radio" name="w${q.id}" value="${oi+1}"><span>${oi+1}. ${markedSentence(o)}</span></label>
+      <label><input type="radio" name="w${q.id}" value="${oi+1}"><span>${oi+1}. ${markedSentence(o, q.target, q.pos)}</span></label>
       <div class="kana-line" id="wkana-${q.id}-${oi}">假名：${o.sentence_reading}</div>
     `).join('');
     item.innerHTML = `
@@ -531,7 +592,7 @@ function removeWrongAndRefresh(id) { removeWrong(id); renderWrongBook(); }
 
 /* ---------- 初始化 ---------- */
 (function createPetals() {
-  for (let i = 0; i < 12; i++) {
+  for (let i = 0; i < 16; i++) {
     const p = document.createElement('div');
     p.className = 'petal'; p.textContent = '🌸';
     p.style.left = Math.random() * 100 + 'vw';
